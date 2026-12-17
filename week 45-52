@@ -1,0 +1,5158 @@
+[
+ {
+  "week": 45,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 1",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "complement",
+    "ipa": "/ˈkɑːmplɪment/",
+    "m": "(v, n) bổ sung cho hoàn hảo (≠ compliment: khen)",
+    "ex": "The wine complements the meal perfectly.",
+    "exVi": "Rượu vang làm bữa ăn trọn vẹn hơn.",
+    "lv": 3
+   },
+   {
+    "w": "compliment",
+    "ipa": "/ˈkɑːmplɪment/",
+    "m": "(n, v) lời khen; khen (≠ complement)",
+    "ex": "The manager complimented her on the report.",
+    "exVi": "Quản lý khen cô ấy về bản báo cáo.",
+    "lv": 2
+   },
+   {
+    "w": "stationary",
+    "ipa": "/ˈsteɪʃəneri/",
+    "m": "(adj) đứng yên (≠ stationery: văn phòng phẩm)",
+    "ex": "Traffic remained stationary for an hour.",
+    "exVi": "Xe cộ đứng yên suốt một giờ.",
+    "lv": 3
+   },
+   {
+    "w": "principal",
+    "ipa": "/ˈprɪnsəpl/",
+    "m": "(adj, n) chính, chủ yếu; hiệu trưởng (≠ principle)",
+    "ex": "Cost was the principal reason for the change.",
+    "exVi": "Chi phí là lý do chính của sự thay đổi.",
+    "lv": 3
+   },
+   {
+    "w": "principle",
+    "ipa": "/ˈprɪnsəpl/",
+    "m": "(n) nguyên tắc (≠ principal)",
+    "ex": "Honesty is a basic principle of our business.",
+    "exVi": "Trung thực là nguyên tắc cơ bản của chúng tôi.",
+    "lv": 2
+   },
+   {
+    "w": "personal",
+    "ipa": "/ˈpɜːrsənl/",
+    "m": "(adj) cá nhân (≠ personnel: nhân sự)",
+    "ex": "Please do not use company phones for personal calls.",
+    "exVi": "Vui lòng không dùng điện thoại công ty cho việc riêng.",
+    "lv": 1
+   },
+   {
+    "w": "adapt",
+    "ipa": "/əˈdæpt/",
+    "m": "(v) thích nghi; điều chỉnh (≠ adopt)",
+    "ex": "We adapted the product for the Asian market.",
+    "exVi": "Chúng tôi điều chỉnh sản phẩm cho thị trường châu Á.",
+    "lv": 2
+   },
+   {
+    "w": "adopt",
+    "ipa": "/əˈdɑːpt/",
+    "m": "(v) chấp nhận, áp dụng (≠ adapt)",
+    "ex": "The board adopted the new policy.",
+    "exVi": "Hội đồng đã thông qua chính sách mới.",
+    "lv": 2
+   },
+   {
+    "w": "council",
+    "ipa": "/ˈkaʊnsl/",
+    "m": "(n) hội đồng (≠ counsel)",
+    "ex": "The city council approved the plan.",
+    "exVi": "Hội đồng thành phố đã duyệt kế hoạch.",
+    "lv": 2
+   },
+   {
+    "w": "counsel",
+    "ipa": "/ˈkaʊnsl/",
+    "m": "(n, v) lời khuyên; luật sư; tư vấn (≠ council)",
+    "ex": "She sought legal counsel before signing.",
+    "exVi": "Cô ấy hỏi ý kiến luật sư trước khi ký.",
+    "lv": 3
+   },
+   {
+    "w": "precede",
+    "ipa": "/prɪˈsiːd/",
+    "m": "(v) đi trước, diễn ra trước (≠ proceed)",
+    "ex": "A short speech will precede the dinner.",
+    "exVi": "Một bài phát biểu ngắn sẽ diễn ra trước bữa tối.",
+    "lv": 3
+   },
+   {
+    "w": "proceed",
+    "ipa": "/proʊˈsiːd/",
+    "m": "(v) tiếp tục, tiến hành (≠ precede)",
+    "ex": "Please proceed to Gate 12.",
+    "exVi": "Vui lòng di chuyển đến Cổng 12.",
+    "lv": 2
+   },
+   {
+    "w": "proceeds",
+    "ipa": "/ˈproʊsiːdz/",
+    "m": "(n) tiền thu được (luôn số nhiều)",
+    "ex": "All proceeds will go to charity.",
+    "exVi": "Toàn bộ tiền thu được sẽ dành cho từ thiện.",
+    "lv": 3
+   },
+   {
+    "w": "respectively",
+    "ipa": "/rɪˈspektɪvli/",
+    "m": "(adv) lần lượt, theo thứ tự tương ứng (≠ respectfully)",
+    "ex": "Sales rose by 5% and 8% in May and June, respectively.",
+    "exVi": "Doanh số tăng lần lượt 5% và 8% trong tháng 5 và 6.",
+    "lv": 3
+   },
+   {
+    "w": "respectfully",
+    "ipa": "/rɪˈspektfəli/",
+    "m": "(adv) một cách tôn trọng (≠ respectively)",
+    "ex": "We respectfully request your attendance.",
+    "exVi": "Chúng tôi trân trọng mời quý vị tham dự.",
+    "lv": 3
+   },
+   {
+    "w": "ensure",
+    "ipa": "/ɪnˈʃʊr/",
+    "m": "(v) đảm bảo (sự việc) – ensure that…",
+    "ex": "Please ensure that all doors are locked.",
+    "exVi": "Vui lòng đảm bảo mọi cửa đã khóa.",
+    "lv": 2
+   },
+   {
+    "w": "assure",
+    "ipa": "/əˈʃʊr/",
+    "m": "(v) cam đoan với ai – assure sb that…",
+    "ex": "I assure you the order will arrive on time.",
+    "exVi": "Tôi cam đoan đơn hàng sẽ đến đúng hạn.",
+    "lv": 2
+   },
+   {
+    "w": "insure",
+    "ipa": "/ɪnˈʃʊr/",
+    "m": "(v) mua bảo hiểm cho",
+    "ex": "The shipment is insured for $50,000.",
+    "exVi": "Lô hàng được bảo hiểm 50.000 đô.",
+    "lv": 2
+   },
+   {
+    "w": "excess",
+    "ipa": "/ɪkˈses/",
+    "m": "(n, adj) phần vượt quá, dư thừa (≠ access)",
+    "ex": "Excess baggage costs $50 per bag.",
+    "exVi": "Hành lý quá cước tính 50 đô mỗi kiện.",
+    "lv": 2
+   },
+   {
+    "w": "advice",
+    "ipa": "/ədˈvaɪs/",
+    "m": "(n, không đếm được) lời khuyên (≠ advise: v)",
+    "ex": "Thank you for your advice.",
+    "exVi": "Cảm ơn lời khuyên của bạn.",
+    "lv": 1
+   },
+   {
+    "w": "advise",
+    "ipa": "/ədˈvaɪz/",
+    "m": "(v) khuyên; thông báo (≠ advice: n)",
+    "ex": "Passengers are advised to arrive early.",
+    "exVi": "Hành khách được khuyến cáo đến sớm.",
+    "lv": 2
+   },
+   {
+    "w": "devise",
+    "ipa": "/dɪˈvaɪz/",
+    "m": "(v) nghĩ ra, đặt ra (≠ device: n thiết bị)",
+    "ex": "The team devised a new sales plan.",
+    "exVi": "Nhóm đã nghĩ ra kế hoạch bán hàng mới.",
+    "lv": 3
+   },
+   {
+    "w": "affordable",
+    "ipa": "/əˈfɔːrdəbl/",
+    "m": "(adj) giá phải chăng",
+    "ex": "We offer affordable housing for staff.",
+    "exVi": "Chúng tôi có nhà ở giá phải chăng cho nhân viên.",
+    "lv": 1
+   },
+   {
+    "w": "accessible",
+    "ipa": "/əkˈsesəbl/",
+    "m": "(adj) dễ tiếp cận; dùng được cho người khuyết tật",
+    "ex": "The building is accessible by wheelchair.",
+    "exVi": "Tòa nhà có lối cho xe lăn.",
+    "lv": 2
+   },
+   {
+    "w": "eligible",
+    "ipa": "/ˈelɪdʒəbl/",
+    "m": "(adj) đủ điều kiện (eligible for/to V)",
+    "ex": "Full-time staff are eligible for the bonus.",
+    "exVi": "Nhân viên toàn thời gian đủ điều kiện nhận thưởng.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Hai người đang chất các thùng hàng lên xe tải tại bến bốc dỡ.",
+    "q": "",
+    "opts": [
+     "They're loading boxes onto a truck.",
+     "Some boxes are stacked on a shelf.",
+     "They're opening a window.",
+     "The truck is being repaired."
+    ],
+    "ans": 0,
+    "trans": "(A) They're loading boxes onto a truck.\n(B) Some boxes are stacked on a shelf.\n(C) They're opening a window.\n(D) The truck is being repaired.",
+    "vi": "Mô tả đúng hành động (loading). Bẫy (D): có 'truck' nhưng sai hành động.",
+    "lv": 1
+   },
+   {
+    "part": 2,
+    "q": "Why don't we ask Ms. Chen for her advice?",
+    "opts": [
+     "She's out of the office this week.",
+     "At the advice desk.",
+     "Yes, it's very nice."
+    ],
+    "ans": 0,
+    "trans": "Why don't we ask Ms. Chen for her advice?\n(A) She's out of the office this week.\n(B) At the advice desk.\n(C) Yes, it's very nice.",
+    "vi": "Gợi ý → phản hồi gián tiếp (cô ấy vắng). Bẫy (B) lặp từ.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Which proposal did the council adopt?",
+    "opts": [
+     "The second one, I believe.",
+     "She adapted it quickly.",
+     "A city council meeting."
+    ],
+    "ans": 0,
+    "trans": "Which proposal did the council adopt?\n(A) The second one, I believe.\n(B) She adapted it quickly.\n(C) A city council meeting.",
+    "vi": "Which → chọn cái nào. Bẫy âm gần adopt/adapted.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Why will construction not begin until spring?",
+    "opts": [
+     "The weather is bad.",
+     "Funding is not available.",
+     "The design is unfinished.",
+     "Permits are missing."
+    ],
+    "ans": 2,
+    "trans": "W: The council has approved our plan to build a park next to the office.\nM: That's great news. When does construction start?\nW: Not until the spring, because the final design still needs to be completed.",
+    "vi": "'the final design still needs to be completed'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will the man send?",
+    "opts": [
+     "A payment",
+     "A contract",
+     "A floor plan",
+     "A list of items"
+    ],
+    "ans": 3,
+    "trans": "M: I'm calling to ask whether my bags are insured during the move.\nW: Yes, all items are insured up to ten thousand dollars.\nM: Good. I have some expensive equipment, so I'll send you a list.",
+    "vi": "'I'll send you a list'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What problem does the man mention?",
+    "opts": [
+     "Prices are too high.",
+     "Customers can't find products.",
+     "The website is slow.",
+     "The checkout page doesn't work on older phones."
+    ],
+    "ans": 3,
+    "trans": "W: Several customers complimented our new website.\nM: But some say the checkout page isn't accessible on older phones.\nW: Let's ask the developers to fix that before the holiday sale.",
+    "vi": "'isn't accessible on older phones'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "Where will the money from the event go?",
+    "opts": [
+     "To the sponsors",
+     "To a school",
+     "To a hospital",
+     "To the city council"
+    ],
+    "ans": 2,
+    "trans": "M: Good afternoon, and welcome to the annual Harbor Charity Run.\nM: Before we proceed to the starting line, I'd like to thank our sponsors.\nM: All proceeds from today's event will go to the city children's hospital.\nM: Runners, please make sure your number is attached to the front of your shirt.",
+    "vi": "'All proceeds ... will go to the city children's hospital'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What are runners asked to do?",
+    "opts": [
+     "Attach their number to their shirt",
+     "Wear a hat",
+     "Thank the sponsors",
+     "Pay an entry fee"
+    ],
+    "ans": 0,
+    "trans": "M: Good afternoon, and welcome to the annual Harbor Charity Run.\nM: Before we proceed to the starting line, I'd like to thank our sponsors.\nM: All proceeds from today's event will go to the city children's hospital.\nM: Runners, please make sure your number is attached to the front of your shirt.",
+    "vi": "'make sure your number is attached to the front of your shirt'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Why is the speaker calling?",
+    "opts": [
+     "A bag exceeds the weight limit.",
+     "A flight was canceled.",
+     "A hotel is full.",
+     "A payment failed."
+    ],
+    "ans": 0,
+    "trans": "W: Hi, this is Maria from Pacific Travel.\nW: I'm calling about your flight to Lima on Friday.\nW: Your bag is over the weight limit, so you'll need to pay an excess baggage fee of forty dollars at check-in.\nW: Alternatively, you can pay online today for a reduced fee of twenty-five dollars.",
+    "vi": "'Your bag is over the weight limit'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "How can the listener save money?",
+    "opts": [
+     "By packing less",
+     "By checking in early",
+     "By paying online today",
+     "By flying on Thursday"
+    ],
+    "ans": 2,
+    "trans": "W: Hi, this is Maria from Pacific Travel.\nW: I'm calling about your flight to Lima on Friday.\nW: Your bag is over the weight limit, so you'll need to pay an excess baggage fee of forty dollars at check-in.\nW: Alternatively, you can pay online today for a reduced fee of twenty-five dollars.",
+    "vi": "'pay online today for a reduced fee'.",
+    "lv": 3
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "The new office furniture ______ the modern design of the lobby.",
+    "opts": [
+     "compliments",
+     "complements",
+     "completes to",
+     "complies"
+    ],
+    "ans": 1,
+    "exp": "complement = bổ sung hài hòa. compliment = khen.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "All staff are ______ to attend the safety training before Friday.",
+    "opts": [
+     "advice",
+     "advisable",
+     "advising",
+     "advised"
+    ],
+    "ans": 3,
+    "exp": "be advised to V = được khuyến cáo.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The company has ______ a new policy on remote work.",
+    "opts": [
+     "adoption",
+     "adept",
+     "adapted",
+     "adopted"
+    ],
+    "ans": 3,
+    "exp": "adopt a policy = áp dụng chính sách.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Revenue and profit rose by 12% and 7%, ______.",
+    "opts": [
+     "respectable",
+     "respective",
+     "respectively",
+     "respectfully"
+    ],
+    "ans": 2,
+    "exp": "respectively = lần lượt tương ứng.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "I can ______ you that your information will remain confidential.",
+    "opts": [
+     "assure",
+     "secure",
+     "insure",
+     "ensure"
+    ],
+    "ans": 0,
+    "exp": "assure + người + that.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Only employees with two years of service are ______ for the program.",
+    "opts": [
+     "eligible",
+     "legible",
+     "eligibility",
+     "elect"
+    ],
+    "ans": 0,
+    "exp": "eligible for. Bẫy: legible (đọc được).",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The CEO's speech will ______ the awards ceremony.",
+    "opts": [
+     "process",
+     "precede",
+     "proceed",
+     "proceeds"
+    ],
+    "ans": 1,
+    "exp": "precede = diễn ra trước (ngoại động từ + tân ngữ). proceed là nội động (proceed to/with).",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Lack of funding is the ______ obstacle to expansion.",
+    "opts": [
+     "principle",
+     "principled",
+     "principally",
+     "principal"
+    ],
+    "ans": 3,
+    "exp": "principal (adj) = chính.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Mr. Lin's request for extra leave was approved ______ the manager's busy schedule.",
+    "opts": [
+     "although",
+     "despite",
+     "even",
+     "however"
+    ],
+    "ans": 1,
+    "exp": "despite + N.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ of the two candidates has the experience required.",
+    "opts": [
+     "Both",
+     "Neither",
+     "None",
+     "Either of"
+    ],
+    "ans": 1,
+    "exp": "Neither of the two + động từ số ít (has). None dùng cho >2; Both cần 'have'.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The training materials have been ______ for use by new employees.",
+    "opts": [
+     "adept",
+     "adopted",
+     "adapted",
+     "adaptive"
+    ],
+    "ans": 2,
+    "exp": "adapt for = điều chỉnh cho phù hợp.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "To: All Employees\nFrom: Human Resources\n\nWe are pleased to announce that all full-time employees are now [1] for our new education assistance program. The program covers up to $3,000 per year in tuition costs. [2]. To apply, please submit the form on the HR website [3] the start of your course. We strongly [4] you to apply early, as funding is limited.",
+    "blank": 1,
+    "q": "all full-time employees are now ______ for our new education assistance program.",
+    "opts": [
+     "capable",
+     "able",
+     "entitled",
+     "eligible"
+    ],
+    "ans": 3,
+    "exp": "eligible for + N. entitled to; able/capable khác cấu trúc.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Employees\nFrom: Human Resources\n\nWe are pleased to announce that all full-time employees are now [1] for our new education assistance program. The program covers up to $3,000 per year in tuition costs. [2]. To apply, please submit the form on the HR website [3] the start of your course. We strongly [4] you to apply early, as funding is limited.",
+    "blank": 2,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [2].",
+    "opts": [
+     "The cafeteria will close early on Friday.",
+     "Our company was founded in 1998.",
+     "Courses must be related to the employee's current or future role.",
+     "Parking permits must be renewed annually."
+    ],
+    "ans": 2,
+    "exp": "Tiếp tục mô tả điều kiện chương trình → hợp lý.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Employees\nFrom: Human Resources\n\nWe are pleased to announce that all full-time employees are now [1] for our new education assistance program. The program covers up to $3,000 per year in tuition costs. [2]. To apply, please submit the form on the HR website [3] the start of your course. We strongly [4] you to apply early, as funding is limited.",
+    "blank": 3,
+    "q": "please submit the form on the HR website ______ the start of your course.",
+    "opts": [
+     "prior",
+     "prior to",
+     "before to",
+     "in advance"
+    ],
+    "ans": 1,
+    "exp": "prior to + N = trước.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Employees\nFrom: Human Resources\n\nWe are pleased to announce that all full-time employees are now [1] for our new education assistance program. The program covers up to $3,000 per year in tuition costs. [2]. To apply, please submit the form on the HR website [3] the start of your course. We strongly [4] you to apply early, as funding is limited.",
+    "blank": 4,
+    "q": "We strongly ______ you to apply early, as funding is limited.",
+    "opts": [
+     "advice",
+     "advise",
+     "advisory",
+     "advisable"
+    ],
+    "ans": 1,
+    "exp": "advise sb to V (động từ).",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn đôi: Thông báo + E-mail",
+   "title": "Tuần 45 · Library Book Sale",
+   "text": "[Văn bản 1: Thông báo] Westbrook Library Book Sale\nWESTBROOK PUBLIC LIBRARY — ANNUAL BOOK SALE\nFriday, Oct. 11 (members only), 4–8 P.M.\nSaturday, Oct. 12 (open to all), 9 A.M.–5 P.M.\n\nHardcovers $2 · Paperbacks $1 · Children's books 50¢\nAll proceeds support the library's literacy program.\nVolunteers are needed to sort books on Oct. 9 and 10. Contact Ms. Ruiz at ext. 14.\n\n[Văn bản 2: E-mail] Volunteer offer\nFrom: Daniel Cho\nTo: Ana Ruiz\nDate: Sept. 30\n\nDear Ms. Ruiz,\n\nI'd like to volunteer for the book sale. I can help on October 10 but not October 9, as I have a work trip. I'm not a library member yet, but I'd love to shop at the members-only sale. Is it possible to join on the day of the event?\n\nDaniel Cho",
+   "qs": [
+    {
+     "q": "What is the purpose of the notice?",
+     "opts": [
+      "To introduce a new program",
+      "To change library hours",
+      "To announce a book sale",
+      "To recruit library staff"
+     ],
+     "ans": 2,
+     "exp": "Thông báo hội sách thường niên.",
+     "lv": 1
+    },
+    {
+     "q": "How will the money raised be used?",
+     "opts": [
+      "To buy new computers",
+      "To pay volunteers",
+      "To support a literacy program",
+      "To renovate the library"
+     ],
+     "ans": 2,
+     "exp": "'All proceeds support the library's literacy program'.",
+     "lv": 2
+    },
+    {
+     "q": "When will Mr. Cho most likely sort books?",
+     "opts": [
+      "October 12",
+      "October 11",
+      "October 10",
+      "October 9"
+     ],
+     "ans": 2,
+     "exp": "Liên kết: tình nguyện 9–10/10 (VB1) + chỉ rảnh 10/10 (VB2).",
+     "lv": 3
+    },
+    {
+     "q": "What does Mr. Cho want to know?",
+     "opts": [
+      "How much books cost",
+      "Whether volunteers are paid",
+      "Where the sale is held",
+      "Whether he can join the library on the day of the members-only sale"
+     ],
+     "ans": 3,
+     "exp": "Hỏi có thể đăng ký thành viên ngay hôm đó không → để mua ở buổi 11/10 dành cho thành viên.",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông báo",
+     "title": "Westbrook Library Book Sale",
+     "text": "WESTBROOK PUBLIC LIBRARY — ANNUAL BOOK SALE\nFriday, Oct. 11 (members only), 4–8 P.M.\nSaturday, Oct. 12 (open to all), 9 A.M.–5 P.M.\n\nHardcovers $2 · Paperbacks $1 · Children's books 50¢\nAll proceeds support the library's literacy program.\nVolunteers are needed to sort books on Oct. 9 and 10. Contact Ms. Ruiz at ext. 14."
+    },
+    {
+     "type": "E-mail",
+     "title": "Volunteer offer",
+     "text": "From: Daniel Cho\nTo: Ana Ruiz\nDate: Sept. 30\n\nDear Ms. Ruiz,\n\nI'd like to volunteer for the book sale. I can help on October 10 but not October 9, as I have a work trip. I'm not a library member yet, but I'd love to shop at the members-only sale. Is it possible to join on the day of the event?\n\nDaniel Cho"
+    }
+   ]
+  }
+ },
+ {
+  "week": 46,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 2",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "alternate",
+    "ipa": "/ˈɔːltərnət/ (adj)",
+    "m": "(adj, v) luân phiên; thay thế (≠ alternative)",
+    "ex": "The meetings are held on alternate Mondays.",
+    "exVi": "Các cuộc họp diễn ra cách tuần vào thứ Hai.",
+    "lv": 3
+   },
+   {
+    "w": "alternative",
+    "ipa": "/ɔːlˈtɜːrnətɪv/",
+    "m": "(n, adj) phương án thay thế",
+    "ex": "We need an alternative supplier.",
+    "exVi": "Chúng ta cần nhà cung cấp thay thế.",
+    "lv": 2
+   },
+   {
+    "w": "continual",
+    "ipa": "/kənˈtɪnjuəl/",
+    "m": "(adj) liên tục lặp lại (có ngắt quãng) (≠ continuous)",
+    "ex": "Continual interruptions slowed our work.",
+    "exVi": "Bị ngắt lời liên tục làm chậm công việc.",
+    "lv": 3
+   },
+   {
+    "w": "continuous",
+    "ipa": "/kənˈtɪnjuəs/",
+    "m": "(adj) liên tục không ngắt quãng",
+    "ex": "The machine runs in continuous operation.",
+    "exVi": "Máy chạy liên tục không ngừng.",
+    "lv": 2
+   },
+   {
+    "w": "credible",
+    "ipa": "/ˈkredəbl/",
+    "m": "(adj) đáng tin (≠ creditable: đáng khen)",
+    "ex": "The report is based on credible sources.",
+    "exVi": "Báo cáo dựa trên nguồn đáng tin.",
+    "lv": 3
+   },
+   {
+    "w": "creditable",
+    "ipa": "/ˈkredɪtəbl/",
+    "m": "(adj) đáng khen ngợi",
+    "ex": "The team gave a creditable performance.",
+    "exVi": "Nhóm có màn thể hiện đáng khen.",
+    "lv": 3
+   },
+   {
+    "w": "economic",
+    "ipa": "/ˌiːkəˈnɑːmɪk/",
+    "m": "(adj) thuộc kinh tế (≠ economical)",
+    "ex": "Economic growth slowed this year.",
+    "exVi": "Tăng trưởng kinh tế chậm lại năm nay.",
+    "lv": 2
+   },
+   {
+    "w": "economical",
+    "ipa": "/ˌiːkəˈnɑːmɪkl/",
+    "m": "(adj) tiết kiệm (≠ economic)",
+    "ex": "Small cars are more economical to run.",
+    "exVi": "Xe nhỏ tiết kiệm chi phí vận hành hơn.",
+    "lv": 2
+   },
+   {
+    "w": "imply",
+    "ipa": "/ɪmˈplaɪ/",
+    "m": "(v) ngụ ý (người nói) (≠ infer)",
+    "ex": "What does the speaker imply?",
+    "exVi": "Người nói ngụ ý điều gì?",
+    "lv": 2
+   },
+   {
+    "w": "infer",
+    "ipa": "/ɪnˈfɜːr/",
+    "m": "(v) suy ra (người nghe/đọc) (≠ imply)",
+    "ex": "What can be inferred from the e-mail?",
+    "exVi": "Có thể suy ra điều gì từ email?",
+    "lv": 3
+   },
+   {
+    "w": "moral",
+    "ipa": "/ˈmɔːrəl/",
+    "m": "(adj) thuộc đạo đức (≠ morale)",
+    "ex": "Companies have a moral duty to be honest.",
+    "exVi": "Công ty có nghĩa vụ đạo đức phải trung thực.",
+    "lv": 2
+   },
+   {
+    "w": "morale",
+    "ipa": "/məˈræl/",
+    "m": "(n) tinh thần (tập thể)",
+    "ex": "The bonus improved staff morale.",
+    "exVi": "Khoản thưởng nâng tinh thần nhân viên.",
+    "lv": 3
+   },
+   {
+    "w": "sensible",
+    "ipa": "/ˈsensəbl/",
+    "m": "(adj) hợp lý, khôn ngoan (≠ sensitive)",
+    "ex": "That's a sensible decision.",
+    "exVi": "Đó là quyết định hợp lý.",
+    "lv": 2
+   },
+   {
+    "w": "sensitive",
+    "ipa": "/ˈsensətɪv/",
+    "m": "(adj) nhạy cảm",
+    "ex": "This is sensitive client information.",
+    "exVi": "Đây là thông tin khách hàng nhạy cảm.",
+    "lv": 2
+   },
+   {
+    "w": "successful",
+    "ipa": "/səkˈsesfl/",
+    "m": "(adj) thành công (≠ successive)",
+    "ex": "The launch was very successful.",
+    "exVi": "Buổi ra mắt rất thành công.",
+    "lv": 1
+   },
+   {
+    "w": "successive",
+    "ipa": "/səkˈsesɪv/",
+    "m": "(adj) liên tiếp",
+    "ex": "Profits rose for five successive years.",
+    "exVi": "Lợi nhuận tăng năm năm liên tiếp.",
+    "lv": 3
+   },
+   {
+    "w": "industrial",
+    "ipa": "/ɪnˈdʌstriəl/",
+    "m": "(adj) thuộc công nghiệp (≠ industrious)",
+    "ex": "The factory is in an industrial zone.",
+    "exVi": "Nhà máy nằm trong khu công nghiệp.",
+    "lv": 2
+   },
+   {
+    "w": "industrious",
+    "ipa": "/ɪnˈdʌstriəs/",
+    "m": "(adj) cần cù, siêng năng",
+    "ex": "She is an industrious employee.",
+    "exVi": "Cô ấy là nhân viên cần cù.",
+    "lv": 3
+   },
+   {
+    "w": "dependable",
+    "ipa": "/dɪˈpendəbl/",
+    "m": "(adj) đáng tin cậy",
+    "ex": "We need a dependable delivery service.",
+    "exVi": "Chúng ta cần dịch vụ giao hàng đáng tin cậy.",
+    "lv": 2
+   },
+   {
+    "w": "dependent",
+    "ipa": "/dɪˈpendənt/",
+    "m": "(adj) phụ thuộc (dependent on)",
+    "ex": "Sales are dependent on the weather.",
+    "exVi": "Doanh số phụ thuộc vào thời tiết.",
+    "lv": 2
+   },
+   {
+    "w": "comprehensive",
+    "ipa": "/ˌkɑːmprɪˈhensɪv/",
+    "m": "(adj) toàn diện (≠ comprehensible)",
+    "ex": "The guide offers comprehensive information.",
+    "exVi": "Cẩm nang cung cấp thông tin toàn diện.",
+    "lv": 2
+   },
+   {
+    "w": "comprehensible",
+    "ipa": "/ˌkɑːmprɪˈhensəbl/",
+    "m": "(adj) có thể hiểu được",
+    "ex": "Make the manual comprehensible to beginners.",
+    "exVi": "Hãy làm sổ tay dễ hiểu với người mới.",
+    "lv": 3
+   },
+   {
+    "w": "considerable",
+    "ipa": "/kənˈsɪdərəbl/",
+    "m": "(adj) đáng kể (≠ considerate)",
+    "ex": "The project required considerable effort.",
+    "exVi": "Dự án đòi hỏi nỗ lực đáng kể.",
+    "lv": 2
+   },
+   {
+    "w": "considerate",
+    "ipa": "/kənˈsɪdərət/",
+    "m": "(adj) chu đáo, biết nghĩ cho người khác",
+    "ex": "Please be considerate of other passengers.",
+    "exVi": "Vui lòng lưu ý tới hành khách khác.",
+    "lv": 3
+   },
+   {
+    "w": "confident",
+    "ipa": "/ˈkɑːnfɪdənt/",
+    "m": "(adj) tự tin, tin chắc (≠ confidential)",
+    "ex": "We are confident that sales will improve.",
+    "exVi": "Chúng tôi tin chắc doanh số sẽ cải thiện.",
+    "lv": 1
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Một người phụ nữ đang điều chỉnh màn hình máy tính trên bàn làm việc.",
+    "q": "",
+    "opts": [
+     "She's moving a desk.",
+     "The monitor is being repaired.",
+     "She's typing on a phone.",
+     "She's adjusting a monitor."
+    ],
+    "ans": 3,
+    "trans": "(A) She's moving a desk.\n(B) The monitor is being repaired.\n(C) She's typing on a phone.\n(D) She's adjusting a monitor.",
+    "vi": "Mô tả đúng hành động adjusting.",
+    "lv": 1
+   },
+   {
+    "part": 2,
+    "q": "Is there an alternative route to the airport?",
+    "opts": [
+     "The flight alternates daily.",
+     "You could take Highway 5.",
+     "Yes, the root of the problem."
+    ],
+    "ans": 1,
+    "trans": "Is there an alternative route to the airport?\n(A) The flight alternates daily.\n(B) You could take Highway 5.\n(C) Yes, the root of the problem.",
+    "vi": "Hỏi đường khác → gợi ý tuyến. Bẫy âm route/root.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "How did the staff react to the new schedule?",
+    "opts": [
+     "On the second schedule.",
+     "At the moral level.",
+     "Morale has actually improved."
+    ],
+    "ans": 2,
+    "trans": "How did the staff react to the new schedule?\n(A) On the second schedule.\n(B) At the moral level.\n(C) Morale has actually improved.",
+    "vi": "How → phản ứng. Bẫy: morale/moral.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Why do customers like the new model?",
+    "opts": [
+     "It is cheaper to buy.",
+     "It is larger.",
+     "It is faster.",
+     "It uses less fuel."
+    ],
+    "ans": 3,
+    "trans": "W: Our sales have grown for three successive quarters.\nM: That's impressive. What's the main reason?\nW: The new economical model. Customers like that it uses less fuel.",
+    "vi": "'uses less fuel' = economical.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will the man do?",
+    "opts": [
+     "Repair the printer",
+     "Change the schedule",
+     "Buy paper",
+     "Contact a supplier"
+    ],
+    "ans": 3,
+    "trans": "M: The printer is in continuous use all morning, and it keeps overheating.\nW: Maybe we should rent a second one for the busy season.\nM: Good idea. I'll call the supplier for a price.",
+    "vi": "'I'll call the supplier for a price'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Wearing headphones",
+     "Ending the call",
+     "Working from home",
+     "Using Room 4"
+    ],
+    "ans": 3,
+    "trans": "W: Could you be a bit more considerate during calls? The noise is distracting.\nM: Sorry. Is there a quiet room I could use?\nW: Room 4 is free all afternoon.",
+    "vi": "'Room 4 is free all afternoon' → gợi ý dùng phòng 4 (suy luận).",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "Who is Paul Hart?",
+    "opts": [
+     "An economist",
+     "A radio host",
+     "A banker",
+     "An energy executive"
+    ],
+    "ans": 0,
+    "trans": "W: Welcome back to Business Hour.\nW: Today's guest, economist Dr. Paul Hart, will discuss the economic outlook for next year.\nW: He believes that interest rates will remain stable, but warns that energy prices could rise considerably.\nW: Listeners can send their questions to our website during the program.",
+    "vi": "'economist Dr. Paul Hart'.",
+    "lv": 1
+   },
+   {
+    "part": 4,
+    "q": "What does Dr. Hart warn about?",
+    "opts": [
+     "Higher interest rates",
+     "Rising energy prices",
+     "Falling exports",
+     "Job losses"
+    ],
+    "ans": 1,
+    "trans": "W: Welcome back to Business Hour.\nW: Today's guest, economist Dr. Paul Hart, will discuss the economic outlook for next year.\nW: He believes that interest rates will remain stable, but warns that energy prices could rise considerably.\nW: Listeners can send their questions to our website during the program.",
+    "vi": "'warns that energy prices could rise considerably'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Why is a different meeting space needed?",
+    "opts": [
+     "The conference room is being renovated.",
+     "The library is closing.",
+     "A client is visiting.",
+     "The team is growing."
+    ],
+    "ans": 0,
+    "trans": "M: Attention, all staff.\nM: We are looking for alternate meeting space while the conference room is being renovated.\nM: Starting Monday, team meetings will be held in the library on the second floor.\nM: Please book it in advance using the online calendar.",
+    "vi": "'while the conference room is being renovated'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What should listeners do to use the library?",
+    "opts": [
+     "Send an e-mail",
+     "Ask the librarian",
+     "Book it online",
+     "Get a key"
+    ],
+    "ans": 2,
+    "trans": "M: Attention, all staff.\nM: We are looking for alternate meeting space while the conference room is being renovated.\nM: Starting Monday, team meetings will be held in the library on the second floor.\nM: Please book it in advance using the online calendar.",
+    "vi": "'book it in advance using the online calendar'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "Hiring temporary staff is more ______ than paying overtime.",
+    "opts": [
+     "economic",
+     "economical",
+     "economy",
+     "economize"
+    ],
+    "ans": 1,
+    "exp": "economical = tiết kiệm chi phí.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The bonus program has greatly improved employee ______.",
+    "opts": [
+     "moral",
+     "morale",
+     "morally",
+     "moralize"
+    ],
+    "ans": 1,
+    "exp": "morale (n) = tinh thần tập thể.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Profits have increased for four ______ years.",
+    "opts": [
+     "success",
+     "successive",
+     "successful",
+     "succession"
+    ],
+    "ans": 1,
+    "exp": "successive = liên tiếp.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Our success is highly ______ on customer loyalty.",
+    "opts": [
+     "dependent",
+     "dependable",
+     "dependence",
+     "depending"
+    ],
+    "ans": 0,
+    "exp": "dependent on = phụ thuộc vào.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "From the e-mail, we can ______ that the meeting was canceled.",
+    "opts": [
+     "defer",
+     "infer",
+     "refer",
+     "imply"
+    ],
+    "ans": 1,
+    "exp": "infer = suy ra (người đọc). imply = ngụ ý (người viết).",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The guide is written in clear, ______ language.",
+    "opts": [
+     "comprehensive",
+     "comprehend",
+     "comprehension",
+     "comprehensible"
+    ],
+    "ans": 3,
+    "exp": "comprehensible = dễ hiểu.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Ms. Park is ______ that the project will finish on time.",
+    "opts": [
+     "confidential",
+     "confidently",
+     "confidence",
+     "confident"
+    ],
+    "ans": 3,
+    "exp": "be confident that = tin chắc rằng.",
+    "lv": 1,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The plant has been in ______ operation since 1998, never stopping.",
+    "opts": [
+     "continuous",
+     "continue",
+     "continuity",
+     "continual"
+    ],
+    "ans": 0,
+    "exp": "continuous = liên tục không ngắt quãng ('never stopping').",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "We are looking for an ______ venue in case of rain.",
+    "opts": [
+     "alternative",
+     "alternatively",
+     "alternate to",
+     "alternation"
+    ],
+    "ans": 0,
+    "exp": "alternative (adj) = thay thế.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ the train was late, Mr. Ito arrived at the meeting on time.",
+    "opts": [
+     "Because",
+     "Despite",
+     "Although",
+     "Unless"
+    ],
+    "ans": 2,
+    "exp": "Although + mệnh đề (đối lập).",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The new software makes data entry ______ faster than before.",
+    "opts": [
+     "considerate",
+     "very",
+     "considerably",
+     "considerable"
+    ],
+    "ans": 2,
+    "exp": "Bổ nghĩa so sánh hơn 'faster' → considerably.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Lowe,\n\nThank you for your [1] application for the position of Project Coordinator. We were impressed by your experience. [2], we have decided to offer the position to a candidate whose background more closely matches our needs. [3]. We will keep your résumé on file and contact you if a suitable position [4] available in the future.\n\nSincerely,\nAmy Grant, HR Manager",
+    "blank": 1,
+    "q": "Thank you for your ______ application for the position of Project Coordinator.",
+    "opts": [
+     "recent",
+     "recency",
+     "recentness",
+     "recently"
+    ],
+    "ans": 0,
+    "exp": "Trước danh từ → tính từ recent.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Lowe,\n\nThank you for your [1] application for the position of Project Coordinator. We were impressed by your experience. [2], we have decided to offer the position to a candidate whose background more closely matches our needs. [3]. We will keep your résumé on file and contact you if a suitable position [4] available in the future.\n\nSincerely,\nAmy Grant, HR Manager",
+    "blank": 2,
+    "q": "______, we have decided to offer the position to a candidate whose background more closely matches our needs.",
+    "opts": [
+     "However",
+     "Moreover",
+     "Therefore",
+     "Similarly"
+    ],
+    "ans": 0,
+    "exp": "Đối lập với lời khen trước đó → However.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Lowe,\n\nThank you for your [1] application for the position of Project Coordinator. We were impressed by your experience. [2], we have decided to offer the position to a candidate whose background more closely matches our needs. [3]. We will keep your résumé on file and contact you if a suitable position [4] available in the future.\n\nSincerely,\nAmy Grant, HR Manager",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "This was a difficult decision, as we received many strong applications.",
+     "Your interview has been scheduled for Monday.",
+     "Please sign the attached contract.",
+     "Your first day will be June 1."
+    ],
+    "ans": 0,
+    "exp": "Thư từ chối → câu chia sẻ khó khăn quyết định. Loại các câu mâu thuẫn.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Lowe,\n\nThank you for your [1] application for the position of Project Coordinator. We were impressed by your experience. [2], we have decided to offer the position to a candidate whose background more closely matches our needs. [3]. We will keep your résumé on file and contact you if a suitable position [4] available in the future.\n\nSincerely,\nAmy Grant, HR Manager",
+    "blank": 4,
+    "q": "contact you if a suitable position ______ available in the future.",
+    "opts": [
+     "will become",
+     "becoming",
+     "becomes",
+     "became"
+    ],
+    "ans": 2,
+    "exp": "Mệnh đề if (điều kiện loại 1) dùng HTĐ.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Quảng cáo + E-mail + E-mail",
+   "title": "Tuần 46 · Brightpath Coworking",
+   "text": "[Văn bản 1: Quảng cáo] Brightpath Coworking\nBRIGHTPATH COWORKING — MEMBERSHIP PLANS\nFlex: 10 days/month — $150\nDedicated Desk: unlimited access, your own desk — $320/month\nPrivate Office (up to 4 people): $1,100/month\nAll plans include Wi-Fi, coffee, and meeting room credits (Flex: 2 hrs, Desk: 5 hrs, Office: 15 hrs per month).\nSign up for 6 months and get the first month free.\n\n[Văn bản 2: E-mail] Membership question\nFrom: Kenji Sato\nTo: hello@brightpath.com\nDate: Jan. 5\n\nHello,\n\nMy startup has three employees, and we currently work from home. We'd like a space where we can leave our equipment overnight and meet clients about 10 hours a month. We plan to stay at least six months. Could you recommend a plan?\n\nKenji Sato\n\n[Văn bản 3: E-mail] RE: Membership question\nFrom: Lena Vogt, Brightpath\nTo: Kenji Sato\nDate: Jan. 6\n\nDear Mr. Sato,\n\nBased on your needs, I'd recommend our Private Office plan. It has enough room for your team, lockable doors for your equipment, and more than enough meeting room time. If you sign up by January 31, the six-month offer applies. Would you like to visit this week?\n\nLena Vogt",
+   "qs": [
+    {
+     "q": "What is included in all plans?",
+     "opts": [
+      "Wi-Fi and coffee",
+      "A private office",
+      "Unlimited meeting rooms",
+      "Mail handling"
+     ],
+     "ans": 0,
+     "exp": "'All plans include Wi-Fi, coffee...'.",
+     "lv": 1
+    },
+    {
+     "q": "What does Mr. Sato need?",
+     "opts": [
+      "Desks for ten people",
+      "A short-term rental",
+      "Free parking",
+      "Space to leave equipment and meet clients"
+     ],
+     "ans": 3,
+     "exp": "Để đồ qua đêm + gặp khách 10 giờ/tháng.",
+     "lv": 2
+    },
+    {
+     "q": "Why would the Dedicated Desk plan not suit Mr. Sato?",
+     "opts": [
+      "Its meeting room credit is too small.",
+      "It does not include Wi-Fi.",
+      "It is too expensive.",
+      "It is only for 10 days."
+     ],
+     "ans": 0,
+     "exp": "Liên kết: cần 10 giờ họp, Dedicated Desk chỉ 5 giờ (VB1).",
+     "lv": 3
+    },
+    {
+     "q": "How much will Mr. Sato's company most likely pay for the first six months?",
+     "opts": [
+      "$1,100",
+      "$6,600",
+      "$5,500",
+      "$1,920"
+     ],
+     "ans": 2,
+     "exp": "Private Office $1,100 × 6, tháng đầu miễn phí → $1,100 × 5 = $5,500. Liên kết VB1 + VB3.",
+     "lv": 3
+    },
+    {
+     "q": "What does Ms. Vogt invite Mr. Sato to do?",
+     "opts": [
+      "Sign a contract today",
+      "Visit the space",
+      "Send payment",
+      "Call her manager"
+     ],
+     "ans": 1,
+     "exp": "'Would you like to visit this week?'.",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Quảng cáo",
+     "title": "Brightpath Coworking",
+     "text": "BRIGHTPATH COWORKING — MEMBERSHIP PLANS\nFlex: 10 days/month — $150\nDedicated Desk: unlimited access, your own desk — $320/month\nPrivate Office (up to 4 people): $1,100/month\nAll plans include Wi-Fi, coffee, and meeting room credits (Flex: 2 hrs, Desk: 5 hrs, Office: 15 hrs per month).\nSign up for 6 months and get the first month free."
+    },
+    {
+     "type": "E-mail",
+     "title": "Membership question",
+     "text": "From: Kenji Sato\nTo: hello@brightpath.com\nDate: Jan. 5\n\nHello,\n\nMy startup has three employees, and we currently work from home. We'd like a space where we can leave our equipment overnight and meet clients about 10 hours a month. We plan to stay at least six months. Could you recommend a plan?\n\nKenji Sato"
+    },
+    {
+     "type": "E-mail",
+     "title": "RE: Membership question",
+     "text": "From: Lena Vogt, Brightpath\nTo: Kenji Sato\nDate: Jan. 6\n\nDear Mr. Sato,\n\nBased on your needs, I'd recommend our Private Office plan. It has enough room for your team, lockable doors for your equipment, and more than enough meeting room time. If you sign up by January 31, the six-month offer applies. Would you like to visit this week?\n\nLena Vogt"
+    }
+   ]
+  }
+ },
+ {
+  "week": 47,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 3",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "desirable",
+    "ipa": "/dɪˈzaɪərəbl/",
+    "m": "(adj) đáng mong muốn; được ưa chuộng",
+    "ex": "Experience in sales is desirable but not required.",
+    "exVi": "Có kinh nghiệm bán hàng là lợi thế, không bắt buộc.",
+    "lv": 2
+   },
+   {
+    "w": "informative",
+    "ipa": "/ɪnˈfɔːrmətɪv/",
+    "m": "(adj) nhiều thông tin bổ ích (≠ informed)",
+    "ex": "The seminar was very informative.",
+    "exVi": "Buổi hội thảo rất bổ ích.",
+    "lv": 2
+   },
+   {
+    "w": "informed",
+    "ipa": "/ɪnˈfɔːrmd/",
+    "m": "(adj) được thông báo, nắm thông tin",
+    "ex": "Please keep me informed of any changes.",
+    "exVi": "Vui lòng báo tôi mọi thay đổi.",
+    "lv": 2
+   },
+   {
+    "w": "interested",
+    "ipa": "/ˈɪntrəstɪd/",
+    "m": "(adj) quan tâm (người) (≠ interesting)",
+    "ex": "Are you interested in the position?",
+    "exVi": "Bạn có quan tâm vị trí này không?",
+    "lv": 1
+   },
+   {
+    "w": "interesting",
+    "ipa": "/ˈɪntrəstɪŋ/",
+    "m": "(adj) thú vị (vật)",
+    "ex": "The speaker made an interesting point.",
+    "exVi": "Diễn giả nêu một ý thú vị.",
+    "lv": 1
+   },
+   {
+    "w": "reliant",
+    "ipa": "/rɪˈlaɪənt/",
+    "m": "(adj) phụ thuộc vào (reliant on)",
+    "ex": "The firm is reliant on one supplier.",
+    "exVi": "Công ty phụ thuộc vào một nhà cung cấp.",
+    "lv": 3
+   },
+   {
+    "w": "responsible",
+    "ipa": "/rɪˈspɑːnsəbl/",
+    "m": "(adj) chịu trách nhiệm (responsible for)",
+    "ex": "Who is responsible for the budget?",
+    "exVi": "Ai chịu trách nhiệm ngân sách?",
+    "lv": 1
+   },
+   {
+    "w": "responsive",
+    "ipa": "/rɪˈspɑːnsɪv/",
+    "m": "(adj) phản hồi nhanh (responsive to)",
+    "ex": "The company is responsive to customer needs.",
+    "exVi": "Công ty phản hồi nhanh với nhu cầu khách.",
+    "lv": 3
+   },
+   {
+    "w": "satisfactory",
+    "ipa": "/ˌsætɪsˈfæktəri/",
+    "m": "(adj) đạt yêu cầu (vật/kết quả) (≠ satisfied)",
+    "ex": "Her work has been satisfactory.",
+    "exVi": "Công việc của cô ấy đạt yêu cầu.",
+    "lv": 2
+   },
+   {
+    "w": "satisfied",
+    "ipa": "/ˈsætɪsfaɪd/",
+    "m": "(adj) hài lòng (người)",
+    "ex": "We are satisfied with the results.",
+    "exVi": "Chúng tôi hài lòng với kết quả.",
+    "lv": 1
+   },
+   {
+    "w": "appreciable",
+    "ipa": "/əˈpriːʃəbl/",
+    "m": "(adj) đáng kể (≠ appreciative)",
+    "ex": "There has been an appreciable rise in sales.",
+    "exVi": "Doanh số tăng đáng kể.",
+    "lv": 3
+   },
+   {
+    "w": "appreciative",
+    "ipa": "/əˈpriːʃətɪv/",
+    "m": "(adj) biết ơn, trân trọng (appreciative of)",
+    "ex": "We are appreciative of your support.",
+    "exVi": "Chúng tôi trân trọng sự ủng hộ của bạn.",
+    "lv": 3
+   },
+   {
+    "w": "beneficial",
+    "ipa": "/ˌbenɪˈfɪʃl/",
+    "m": "(adj) có lợi (≠ beneficiary: người hưởng lợi)",
+    "ex": "Exercise is beneficial to health.",
+    "exVi": "Tập thể dục có lợi cho sức khỏe.",
+    "lv": 2
+   },
+   {
+    "w": "beneficiary",
+    "ipa": "/ˌbenɪˈfɪʃieri/",
+    "m": "(n) người hưởng lợi",
+    "ex": "She is the beneficiary of the insurance policy.",
+    "exVi": "Cô ấy là người thụ hưởng hợp đồng bảo hiểm.",
+    "lv": 3
+   },
+   {
+    "w": "collaborative",
+    "ipa": "/kəˈlæbərətɪv/",
+    "m": "(adj) mang tính hợp tác",
+    "ex": "The project was a collaborative effort.",
+    "exVi": "Dự án là nỗ lực hợp tác.",
+    "lv": 2
+   },
+   {
+    "w": "competent",
+    "ipa": "/ˈkɑːmpɪtənt/",
+    "m": "(adj) có năng lực (người) (≠ competitive)",
+    "ex": "He is a competent accountant.",
+    "exVi": "Anh ấy là kế toán có năng lực.",
+    "lv": 2
+   },
+   {
+    "w": "competitive",
+    "ipa": "/kəmˈpetətɪv/",
+    "m": "(adj) cạnh tranh",
+    "ex": "We offer competitive prices.",
+    "exVi": "Chúng tôi có giá cạnh tranh.",
+    "lv": 1
+   },
+   {
+    "w": "deficient",
+    "ipa": "/dɪˈfɪʃnt/",
+    "m": "(adj) thiếu hụt, khiếm khuyết",
+    "ex": "The report was deficient in detail.",
+    "exVi": "Báo cáo thiếu chi tiết.",
+    "lv": 3
+   },
+   {
+    "w": "exhaustive",
+    "ipa": "/ɪɡˈzɔːstɪv/",
+    "m": "(adj) toàn diện, thấu đáo (≠ exhausted: mệt lả)",
+    "ex": "The team conducted an exhaustive search.",
+    "exVi": "Nhóm tìm kiếm rất kỹ lưỡng.",
+    "lv": 3
+   },
+   {
+    "w": "exhausted",
+    "ipa": "/ɪɡˈzɔːstɪd/",
+    "m": "(adj) kiệt sức; cạn kiệt",
+    "ex": "Supplies were exhausted by noon.",
+    "exVi": "Vật tư hết sạch trước trưa.",
+    "lv": 2
+   },
+   {
+    "w": "extensive",
+    "ipa": "/ɪkˈstensɪv/",
+    "m": "(adj) rộng, sâu rộng (≠ intensive)",
+    "ex": "She has extensive experience in finance.",
+    "exVi": "Cô có kinh nghiệm sâu rộng về tài chính.",
+    "lv": 2
+   },
+   {
+    "w": "intensive",
+    "ipa": "/ɪnˈtensɪv/",
+    "m": "(adj) chuyên sâu, cường độ cao",
+    "ex": "The course is a two-week intensive program.",
+    "exVi": "Khóa học là chương trình cấp tốc hai tuần.",
+    "lv": 2
+   },
+   {
+    "w": "imaginary",
+    "ipa": "/ɪˈmædʒɪneri/",
+    "m": "(adj) tưởng tượng, không có thật (≠ imaginative)",
+    "ex": "The ad uses an imaginary city.",
+    "exVi": "Quảng cáo dùng một thành phố tưởng tượng.",
+    "lv": 3
+   },
+   {
+    "w": "imaginative",
+    "ipa": "/ɪˈmædʒɪnətɪv/",
+    "m": "(adj) giàu trí tưởng tượng, sáng tạo",
+    "ex": "The designers came up with imaginative ideas.",
+    "exVi": "Nhà thiết kế đưa ra ý tưởng sáng tạo.",
+    "lv": 3
+   },
+   {
+    "w": "illegible",
+    "ipa": "/ɪˈledʒəbl/",
+    "m": "(adj) khó đọc, không đọc được (≠ eligible)",
+    "ex": "The signature on the form was illegible.",
+    "exVi": "Chữ ký trên mẫu đơn không đọc được.",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Một số chiếc ghế được xếp thành hàng trong một khán phòng trống.",
+    "q": "",
+    "opts": [
+     "A man is stacking chairs.",
+     "The room is being cleaned.",
+     "People are sitting in an auditorium.",
+     "Some chairs have been arranged in rows."
+    ],
+    "ans": 3,
+    "trans": "(A) A man is stacking chairs.\n(B) The room is being cleaned.\n(C) People are sitting in an auditorium.\n(D) Some chairs have been arranged in rows.",
+    "vi": "Không có người → câu bị động hiện trạng 'have been arranged'.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Was the training session informative?",
+    "opts": [
+     "In session B.",
+     "Please inform me later.",
+     "Very. I learned a lot."
+    ],
+    "ans": 2,
+    "trans": "Was the training session informative?\n(A) In session B.\n(B) Please inform me later.\n(C) Very. I learned a lot.",
+    "vi": "Yes/No → trả lời gián tiếp 'Very'. Bẫy: inform/informative.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Who's responsible for ordering supplies?",
+    "opts": [
+     "Yes, I responded.",
+     "That would be Ms. Carter.",
+     "A supply closet."
+    ],
+    "ans": 1,
+    "trans": "Who's responsible for ordering supplies?\n(A) Yes, I responded.\n(B) That would be Ms. Carter.\n(C) A supply closet.",
+    "vi": "Who → tên người. Bẫy: responded.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Sending a survey",
+     "Adding a chat service",
+     "Extending hours",
+     "Hiring a manager"
+    ],
+    "ans": 1,
+    "trans": "W: Customers say our support team isn't very responsive.\nM: The average reply time is two days. That's too slow.\nW: Let's add a chat service so we can answer questions immediately.",
+    "vi": "'add a chat service'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What problem did the man find?",
+    "opts": [
+     "The count was wrong.",
+     "Some spare parts are missing.",
+     "Staff were absent.",
+     "The warehouse flooded."
+    ],
+    "ans": 1,
+    "trans": "M: I'm exhausted. The inventory count took all night.\nW: Was it at least satisfactory?\nM: Mostly, but we found that we're deficient in some spare parts.",
+    "vi": "'deficient in some spare parts' = thiếu phụ tùng.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman say about the course?",
+    "opts": [
+     "It is free for everyone.",
+     "It is online.",
+     "It starts tomorrow.",
+     "The company will pay for it."
+    ],
+    "ans": 3,
+    "trans": "W: Are you interested in the intensive Spanish course?\nM: Yes, but it's four hours a day for two weeks.\nW: The company will cover the cost, and you can take the time off work.",
+    "vi": "'The company will cover the cost'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker say about cutting prices?",
+    "opts": [
+     "It attracts investors.",
+     "It is rarely beneficial long-term.",
+     "It improves quality.",
+     "It is always necessary."
+    ],
+    "ans": 1,
+    "trans": "M: Thank you for joining this webinar on competitive pricing.\nM: Many companies cut prices to win customers, but this is rarely beneficial in the long run.\nM: Instead, I'll show you how to communicate value so customers are satisfied paying more.\nM: At the end, you'll receive a checklist by e-mail.",
+    "vi": "'rarely beneficial in the long run'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What will listeners receive?",
+    "opts": [
+     "A certificate",
+     "A book",
+     "A checklist",
+     "A discount code"
+    ],
+    "ans": 2,
+    "trans": "M: Thank you for joining this webinar on competitive pricing.\nM: Many companies cut prices to win customers, but this is rarely beneficial in the long run.\nM: Instead, I'll show you how to communicate value so customers are satisfied paying more.\nM: At the end, you'll receive a checklist by e-mail.",
+    "vi": "'you'll receive a checklist by e-mail'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What is the problem with the application?",
+    "opts": [
+     "It was sent late.",
+     "A signature can't be read.",
+     "The amount is wrong.",
+     "A page is missing."
+    ],
+    "ans": 1,
+    "trans": "W: Hello, Mr. Ruiz. It's Clara from the bank.\nW: I'm sorry, but we can't process your loan application yet.\nW: The signature on page three is illegible.\nW: Could you stop by and sign a new copy before Friday?",
+    "vi": "'The signature ... is illegible'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What is Mr. Ruiz asked to do?",
+    "opts": [
+     "Sign a new copy",
+     "Call another bank",
+     "Pay a fee",
+     "Send ID"
+    ],
+    "ans": 0,
+    "trans": "W: Hello, Mr. Ruiz. It's Clara from the bank.\nW: I'm sorry, but we can't process your loan application yet.\nW: The signature on page three is illegible.\nW: Could you stop by and sign a new copy before Friday?",
+    "vi": "'sign a new copy before Friday'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "Customers were ______ with the speed of the repair.",
+    "opts": [
+     "satisfied",
+     "satisfactory",
+     "satisfying",
+     "satisfaction"
+    ],
+    "ans": 0,
+    "exp": "Người cảm thấy hài lòng → satisfied.",
+    "lv": 1,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Ms. Ito has ______ experience in international law.",
+    "opts": [
+     "extensive",
+     "expensive",
+     "extended",
+     "intensive"
+    ],
+    "ans": 0,
+    "exp": "extensive experience.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The manager is ______ for approving all travel requests.",
+    "opts": [
+     "responsibly",
+     "response",
+     "responsive",
+     "responsible"
+    ],
+    "ans": 3,
+    "exp": "responsible for.",
+    "lv": 1,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Your input was ______ to the success of the project.",
+    "opts": [
+     "beneficial",
+     "benefited",
+     "beneficiary",
+     "benefit"
+    ],
+    "ans": 0,
+    "exp": "be beneficial to.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The auditors conducted an ______ review of all transactions.",
+    "opts": [
+     "exhausted",
+     "exhaustive",
+     "exhaust",
+     "exhausting"
+    ],
+    "ans": 1,
+    "exp": "exhaustive = kỹ lưỡng toàn diện.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "We are most ______ of your continued business.",
+    "opts": [
+     "appreciative",
+     "appreciation",
+     "appreciable",
+     "appreciated"
+    ],
+    "ans": 0,
+    "exp": "appreciative of = trân trọng.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The firm has become less ______ on imported materials.",
+    "opts": [
+     "reliant",
+     "reliable",
+     "reliance",
+     "rely"
+    ],
+    "ans": 0,
+    "exp": "reliant on.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "All candidates must be ______ in at least one foreign language.",
+    "opts": [
+     "competitive",
+     "competent",
+     "competence",
+     "competently"
+    ],
+    "ans": 1,
+    "exp": "competent in = thành thạo.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Please keep the client ______ of our progress.",
+    "opts": [
+     "informed",
+     "informing",
+     "information",
+     "informative"
+    ],
+    "ans": 0,
+    "exp": "keep sb informed = thông báo thường xuyên.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ submitted after the deadline will not be considered.",
+    "opts": [
+     "Apply",
+     "Applied",
+     "Applications",
+     "Applicants"
+    ],
+    "ans": 2,
+    "exp": "Chủ ngữ là vật được nộp → Applications.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The museum's new exhibit is both educational and ______.",
+    "opts": [
+     "imaginative",
+     "imagine",
+     "imaginary",
+     "imagination"
+    ],
+    "ans": 0,
+    "exp": "Song song tính từ; sáng tạo → imaginative.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "Dear Customers,\n\nStarting March 1, Greenleaf Market will extend its opening hours. [1] stores will now open at 7 A.M. instead of 8 A.M. This change is a response to feedback from shoppers who [2] to buy groceries before work. [3]. We are [4] of your continued support and look forward to serving you.\n\nThe Greenleaf Team",
+    "blank": 1,
+    "q": "______ stores will now open at 7 A.M. instead of 8 A.M.",
+    "opts": [
+     "All",
+     "Each",
+     "Every",
+     "Much"
+    ],
+    "ans": 0,
+    "exp": "All + N số nhiều (stores). Every/Each + N số ít.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Customers,\n\nStarting March 1, Greenleaf Market will extend its opening hours. [1] stores will now open at 7 A.M. instead of 8 A.M. This change is a response to feedback from shoppers who [2] to buy groceries before work. [3]. We are [4] of your continued support and look forward to serving you.\n\nThe Greenleaf Team",
+    "blank": 2,
+    "q": "feedback from shoppers who ______ to buy groceries before work.",
+    "opts": [
+     "preference",
+     "prefers",
+     "prefer",
+     "preferring"
+    ],
+    "ans": 2,
+    "exp": "who thay cho 'shoppers' (số nhiều) → prefer.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Customers,\n\nStarting March 1, Greenleaf Market will extend its opening hours. [1] stores will now open at 7 A.M. instead of 8 A.M. This change is a response to feedback from shoppers who [2] to buy groceries before work. [3]. We are [4] of your continued support and look forward to serving you.\n\nThe Greenleaf Team",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "Prices on all items will double.",
+     "Closing times will remain the same.",
+     "We no longer sell fresh produce.",
+     "Our stores will close permanently."
+    ],
+    "ans": 1,
+    "exp": "Bổ sung thông tin về giờ đóng cửa → hợp lý; các câu khác mâu thuẫn hoặc lạc đề.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Customers,\n\nStarting March 1, Greenleaf Market will extend its opening hours. [1] stores will now open at 7 A.M. instead of 8 A.M. This change is a response to feedback from shoppers who [2] to buy groceries before work. [3]. We are [4] of your continued support and look forward to serving you.\n\nThe Greenleaf Team",
+    "blank": 4,
+    "q": "We are ______ of your continued support.",
+    "opts": [
+     "appreciation",
+     "appreciating",
+     "appreciable",
+     "appreciative"
+    ],
+    "ans": 3,
+    "exp": "be appreciative of.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn đôi: Tin tuyển dụng + E-mail",
+   "title": "Tuần 47 · Coral Media job",
+   "text": "[Văn bản 1: Tin tuyển dụng] Marketing Assistant\nCORAL MEDIA — MARKETING ASSISTANT (Full-time)\nResponsibilities: managing social media accounts, writing product descriptions, supporting event planning.\nRequirements: degree in marketing or communications; at least one year of related experience.\nDesirable: knowledge of video editing software.\nApply by May 20 with a résumé and two writing samples to jobs@coralmedia.com.\n\n[Văn bản 2: E-mail] Application\nFrom: Priya Nair\nTo: jobs@coralmedia.com\nDate: May 18\n\nDear Hiring Manager,\n\nI'd like to apply for the Marketing Assistant position. I graduated in communications last year and have since worked for 14 months as a social media coordinator at a travel agency. I also completed an intensive video editing course in March.\n\nI've attached my résumé and one writing sample. I'll send the second sample tomorrow, as I'm waiting for my former employer's permission to share it.\n\nPriya Nair",
+   "qs": [
+    {
+     "q": "What is NOT listed as a responsibility of the job?",
+     "opts": [
+      "Writing product descriptions",
+      "Supporting events",
+      "Managing a budget",
+      "Managing social media"
+     ],
+     "ans": 2,
+     "exp": "Không có quản lý ngân sách.",
+     "lv": 2
+    },
+    {
+     "q": "What is indicated about Ms. Nair?",
+     "opts": [
+      "She works at Coral Media.",
+      "She lives abroad.",
+      "She has no degree.",
+      "She meets the experience requirement."
+     ],
+     "ans": 3,
+     "exp": "14 tháng kinh nghiệm ≥ 1 năm (liên kết).",
+     "lv": 3
+    },
+    {
+     "q": "What desirable skill does Ms. Nair have?",
+     "opts": [
+      "Accounting",
+      "Video editing",
+      "Web design",
+      "Event planning"
+     ],
+     "ans": 1,
+     "exp": "VB1: video editing là 'desirable'; VB2: đã học khóa dựng video.",
+     "lv": 3
+    },
+    {
+     "q": "Why will Ms. Nair send a second document later?",
+     "opts": [
+      "She needs permission to share it.",
+      "She forgot it.",
+      "Her computer broke.",
+      "The deadline was extended."
+     ],
+     "ans": 0,
+     "exp": "'waiting for my former employer's permission'.",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Tin tuyển dụng",
+     "title": "Marketing Assistant",
+     "text": "CORAL MEDIA — MARKETING ASSISTANT (Full-time)\nResponsibilities: managing social media accounts, writing product descriptions, supporting event planning.\nRequirements: degree in marketing or communications; at least one year of related experience.\nDesirable: knowledge of video editing software.\nApply by May 20 with a résumé and two writing samples to jobs@coralmedia.com."
+    },
+    {
+     "type": "E-mail",
+     "title": "Application",
+     "text": "From: Priya Nair\nTo: jobs@coralmedia.com\nDate: May 18\n\nDear Hiring Manager,\n\nI'd like to apply for the Marketing Assistant position. I graduated in communications last year and have since worked for 14 months as a social media coordinator at a travel agency. I also completed an intensive video editing course in March.\n\nI've attached my résumé and one writing sample. I'll send the second sample tomorrow, as I'm waiting for my former employer's permission to share it.\n\nPriya Nair"
+    }
+   ]
+  }
+ },
+ {
+  "week": 48,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 4",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "memorable",
+    "ipa": "/ˈmemərəbl/",
+    "m": "(adj) đáng nhớ (≠ memorial: tưởng niệm)",
+    "ex": "The gala was a memorable event.",
+    "exVi": "Buổi dạ tiệc là sự kiện đáng nhớ.",
+    "lv": 2
+   },
+   {
+    "w": "memorial",
+    "ipa": "/məˈmɔːriəl/",
+    "m": "(n, adj) đài tưởng niệm; để tưởng nhớ",
+    "ex": "A memorial was built for the founder.",
+    "exVi": "Một đài tưởng niệm được xây cho nhà sáng lập.",
+    "lv": 3
+   },
+   {
+    "w": "noticeable",
+    "ipa": "/ˈnoʊtɪsəbl/",
+    "m": "(adj) dễ nhận thấy (≠ notable: đáng chú ý, nổi bật)",
+    "ex": "There was a noticeable drop in complaints.",
+    "exVi": "Khiếu nại giảm rõ rệt.",
+    "lv": 2
+   },
+   {
+    "w": "notable",
+    "ipa": "/ˈnoʊtəbl/",
+    "m": "(adj) đáng chú ý, nổi tiếng",
+    "ex": "Several notable guests attended.",
+    "exVi": "Nhiều khách nổi tiếng đã tham dự.",
+    "lv": 3
+   },
+   {
+    "w": "observant",
+    "ipa": "/əbˈzɜːrvənt/",
+    "m": "(adj) tinh ý, hay quan sát (≠ observance: sự tuân thủ)",
+    "ex": "An observant clerk noticed the error.",
+    "exVi": "Một nhân viên tinh ý đã phát hiện lỗi.",
+    "lv": 3
+   },
+   {
+    "w": "observance",
+    "ipa": "/əbˈzɜːrvəns/",
+    "m": "(n) sự tuân thủ; sự kỷ niệm (ngày lễ)",
+    "ex": "The office is closed in observance of the holiday.",
+    "exVi": "Văn phòng đóng cửa nhân dịp lễ.",
+    "lv": 3
+   },
+   {
+    "w": "persistent",
+    "ipa": "/pərˈsɪstənt/",
+    "m": "(adj) dai dẳng; kiên trì",
+    "ex": "Persistent rain delayed construction.",
+    "exVi": "Mưa dai dẳng làm chậm việc xây dựng.",
+    "lv": 3
+   },
+   {
+    "w": "preferable",
+    "ipa": "/ˈprefrəbl/",
+    "m": "(adj) thích hơn, tốt hơn (preferable to)",
+    "ex": "Morning meetings are preferable to evening ones.",
+    "exVi": "Họp buổi sáng tốt hơn buổi tối.",
+    "lv": 2
+   },
+   {
+    "w": "preferential",
+    "ipa": "/ˌprefəˈrenʃl/",
+    "m": "(adj) ưu đãi",
+    "ex": "Members receive preferential rates.",
+    "exVi": "Thành viên được giá ưu đãi.",
+    "lv": 3
+   },
+   {
+    "w": "prospective",
+    "ipa": "/prəˈspektɪv/",
+    "m": "(adj) tiềm năng, sắp tới (≠ perspective: góc nhìn)",
+    "ex": "We met with prospective clients.",
+    "exVi": "Chúng tôi gặp khách hàng tiềm năng.",
+    "lv": 3
+   },
+   {
+    "w": "perspective",
+    "ipa": "/pərˈspektɪv/",
+    "m": "(n) góc nhìn, quan điểm",
+    "ex": "Let's look at it from the customer's perspective.",
+    "exVi": "Hãy nhìn từ góc độ khách hàng.",
+    "lv": 2
+   },
+   {
+    "w": "punctuality",
+    "ipa": "/ˌpʌŋktʃuˈæləti/",
+    "m": "(n) sự đúng giờ",
+    "ex": "Punctuality is important in this job.",
+    "exVi": "Đúng giờ là quan trọng trong công việc này.",
+    "lv": 2
+   },
+   {
+    "w": "regrettable",
+    "ipa": "/rɪˈɡretəbl/",
+    "m": "(adj) đáng tiếc (sự việc) (≠ regretful: người hối tiếc)",
+    "ex": "The delay was regrettable.",
+    "exVi": "Sự chậm trễ thật đáng tiếc.",
+    "lv": 3
+   },
+   {
+    "w": "regretful",
+    "ipa": "/rɪˈɡretfl/",
+    "m": "(adj) hối tiếc (người)",
+    "ex": "He was regretful about missing the meeting.",
+    "exVi": "Anh ấy tiếc vì lỡ cuộc họp.",
+    "lv": 3
+   },
+   {
+    "w": "respectable",
+    "ipa": "/rɪˈspektəbl/",
+    "m": "(adj) đáng kính; khá (≠ respective: tương ứng)",
+    "ex": "The firm earned a respectable profit.",
+    "exVi": "Công ty có lợi nhuận khá.",
+    "lv": 3
+   },
+   {
+    "w": "respective",
+    "ipa": "/rɪˈspektɪv/",
+    "m": "(adj) riêng của mỗi người, tương ứng",
+    "ex": "Return to your respective offices.",
+    "exVi": "Hãy về văn phòng riêng của mình.",
+    "lv": 3
+   },
+   {
+    "w": "seasoned",
+    "ipa": "/ˈsiːznd/",
+    "m": "(adj) dày dạn kinh nghiệm (≠ seasonal)",
+    "ex": "We need a seasoned negotiator.",
+    "exVi": "Chúng ta cần người đàm phán dày dạn.",
+    "lv": 3
+   },
+   {
+    "w": "attentive",
+    "ipa": "/əˈtentɪv/",
+    "m": "(adj) chu đáo, chăm chú",
+    "ex": "The hotel staff were very attentive.",
+    "exVi": "Nhân viên khách sạn rất chu đáo.",
+    "lv": 2
+   },
+   {
+    "w": "understandable",
+    "ipa": "/ˌʌndərˈstændəbl/",
+    "m": "(adj) dễ hiểu, có thể thông cảm",
+    "ex": "Her concern is understandable.",
+    "exVi": "Mối lo của cô ấy là dễ hiểu.",
+    "lv": 2
+   },
+   {
+    "w": "understanding",
+    "ipa": "/ˌʌndərˈstændɪŋ/",
+    "m": "(adj, n) thông cảm; sự hiểu biết",
+    "ex": "Thank you for your understanding.",
+    "exVi": "Cảm ơn sự thông cảm của bạn.",
+    "lv": 1
+   },
+   {
+    "w": "historic",
+    "ipa": "/hɪˈstɔːrɪk/",
+    "m": "(adj) mang tính lịch sử, quan trọng (≠ historical: thuộc về lịch sử)",
+    "ex": "The merger was a historic moment.",
+    "exVi": "Vụ sáp nhập là khoảnh khắc lịch sử.",
+    "lv": 3
+   },
+   {
+    "w": "historical",
+    "ipa": "/hɪˈstɔːrɪkl/",
+    "m": "(adj) thuộc lịch sử",
+    "ex": "The museum holds historical records.",
+    "exVi": "Bảo tàng lưu giữ tư liệu lịch sử.",
+    "lv": 2
+   },
+   {
+    "w": "favorite",
+    "ipa": "/ˈfeɪvərɪt/",
+    "m": "(adj, n) yêu thích nhất",
+    "ex": "This is our customers' favorite product.",
+    "exVi": "Đây là sản phẩm khách yêu thích nhất.",
+    "lv": 1
+   },
+   {
+    "w": "occupant",
+    "ipa": "/ˈɑːkjəpənt/",
+    "m": "(n) người ở/sử dụng (phòng, tòa nhà)",
+    "ex": "The building's occupants were evacuated.",
+    "exVi": "Người trong tòa nhà đã được sơ tán.",
+    "lv": 3
+   },
+   {
+    "w": "occupancy",
+    "ipa": "/ˈɑːkjəpənsi/",
+    "m": "(n) tỷ lệ lấp đầy; sự sử dụng",
+    "ex": "Hotel occupancy reached 90 percent.",
+    "exVi": "Tỷ lệ lấp đầy khách sạn đạt 90%.",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Một tấm biển ghi giờ mở cửa được treo trên cửa kính của một cửa hàng.",
+    "q": "",
+    "opts": [
+     "Some signs are being painted.",
+     "A woman is opening the door.",
+     "The store is crowded.",
+     "A sign is posted on a glass door."
+    ],
+    "ans": 3,
+    "trans": "(A) Some signs are being painted.\n(B) A woman is opening the door.\n(C) The store is crowded.\n(D) A sign is posted on a glass door.",
+    "vi": "Không có người → mô tả vị trí vật.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Would morning or afternoon be preferable for the interview?",
+    "opts": [
+     "Yes, I prefer it.",
+     "Either works for me.",
+     "The interview went well."
+    ],
+    "ans": 1,
+    "trans": "Would morning or afternoon be preferable for the interview?\n(A) Yes, I prefer it.\n(B) Either works for me.\n(C) The interview went well.",
+    "vi": "Câu hỏi lựa chọn → 'Either' (cái nào cũng được). Bẫy: Yes với câu lựa chọn.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Why is the office closed on Monday?",
+    "opts": [
+     "Close to the bank.",
+     "He's very observant.",
+     "In observance of the national holiday."
+    ],
+    "ans": 2,
+    "trans": "Why is the office closed on Monday?\n(A) Close to the bank.\n(B) He's very observant.\n(C) In observance of the national holiday.",
+    "vi": "Why → lý do. Bẫy: observant; close (gần).",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman propose?",
+    "opts": [
+     "Hiring staff",
+     "Renovating rooms",
+     "Closing some floors",
+     "Offering special rates to companies"
+    ],
+    "ans": 3,
+    "trans": "W: Hotel occupancy was only sixty percent last month.\nM: That's lower than usual for this season.\nW: Let's offer preferential rates to corporate clients to fill more rooms.",
+    "vi": "'offer preferential rates to corporate clients'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the man do?",
+    "opts": [
+     "Cancel the visit",
+     "Move the date",
+     "Lower the price",
+     "Ask the occupants for permission"
+    ],
+    "ans": 3,
+    "trans": "M: The prospective buyers want to see the building on Saturday.\nW: The current occupants won't move out until next month, though.\nM: I'll ask the occupants if a short visit is OK.",
+    "vi": "'ask the occupants if a short visit is OK'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Who will replace the sales manager?",
+    "opts": [
+     "An outside candidate",
+     "The woman",
+     "Kevin",
+     "No one"
+    ],
+    "ans": 2,
+    "trans": "W: Our seasoned sales manager is retiring next month.\nM: That's a big loss. Who'll replace her?\nW: We're promoting Kevin. He's worked closely with her for five years.",
+    "vi": "'We're promoting Kevin'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What was the building originally?",
+    "opts": [
+     "A hotel",
+     "A flour mill",
+     "A school",
+     "A bank"
+    ],
+    "ans": 1,
+    "trans": "W: Welcome to the Old Mill Museum.\nW: This historic building was a working flour mill for over 150 years.\nW: Today's tour will take about an hour.\nW: Please stay with the group, and be attentive when climbing the stairs, as they are steep.",
+    "vi": "'was a working flour mill'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Why should listeners be careful?",
+    "opts": [
+     "Machines are running.",
+     "The floor is wet.",
+     "The lights are dim.",
+     "The stairs are steep."
+    ],
+    "ans": 3,
+    "trans": "W: Welcome to the Old Mill Museum.\nW: This historic building was a working flour mill for over 150 years.\nW: Today's tour will take about an hour.\nW: Please stay with the group, and be attentive when climbing the stairs, as they are steep.",
+    "vi": "'stairs ... are steep'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What mistake was made?",
+    "opts": [
+     "A customer was charged twice.",
+     "A delivery was late.",
+     "An order was lost.",
+     "The wrong item was sent."
+    ],
+    "ans": 0,
+    "trans": "M: Good morning. I'm calling about the regrettable mistake on your recent invoice.\nM: You were charged twice for the same order.\nM: We've already issued a refund, which should appear in your account within three days.\nM: Thank you for your understanding.",
+    "vi": "'charged twice for the same order'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "When should the refund appear?",
+    "opts": [
+     "Next month",
+     "Within three days",
+     "In a week",
+     "Today"
+    ],
+    "ans": 1,
+    "trans": "M: Good morning. I'm calling about the regrettable mistake on your recent invoice.\nM: You were charged twice for the same order.\nM: We've already issued a refund, which should appear in your account within three days.\nM: Thank you for your understanding.",
+    "vi": "'within three days'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "There has been a ______ improvement in customer satisfaction.",
+    "opts": [
+     "noticing",
+     "noticeably",
+     "noticeable",
+     "notice"
+    ],
+    "ans": 2,
+    "exp": "Trước danh từ → tính từ noticeable.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "We need a ______ engineer to lead the project.",
+    "opts": [
+     "seasoned",
+     "season",
+     "seasonal",
+     "seasoning"
+    ],
+    "ans": 0,
+    "exp": "seasoned = dày dạn kinh nghiệm.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The office will be closed in ______ of the holiday.",
+    "opts": [
+     "observer",
+     "observance",
+     "observant",
+     "observation"
+    ],
+    "ans": 1,
+    "exp": "in observance of = nhân dịp, để kỷ niệm.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "We met with several ______ investors last week.",
+    "opts": [
+     "prospectus",
+     "prospect",
+     "prospective",
+     "perspective"
+    ],
+    "ans": 2,
+    "exp": "prospective = tiềm năng.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Ms. Ali and Mr. Ono were promoted to their ______ positions last month.",
+    "opts": [
+     "respectful",
+     "respecting",
+     "respective",
+     "respectable"
+    ],
+    "ans": 2,
+    "exp": "respective = tương ứng của mỗi người.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The signing of the trade agreement was a ______ event.",
+    "opts": [
+     "historic",
+     "history",
+     "historical",
+     "historian"
+    ],
+    "ans": 0,
+    "exp": "historic = có tính bước ngoặt lịch sử.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Working from home is often ______ to a long commute.",
+    "opts": [
+     "preferred",
+     "preferable",
+     "preference",
+     "preferential"
+    ],
+    "ans": 1,
+    "exp": "be preferable to = tốt hơn.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The ______ of the building must leave during the fire drill.",
+    "opts": [
+     "occupied",
+     "occupants",
+     "occupy",
+     "occupancy"
+    ],
+    "ans": 1,
+    "exp": "Người trong tòa nhà → occupants.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ the persistent rain, the outdoor event went ahead as planned.",
+    "opts": [
+     "Although",
+     "Because",
+     "Despite",
+     "Since"
+    ],
+    "ans": 2,
+    "exp": "Despite + N.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The new manager is known for her ______ to detail.",
+    "opts": [
+     "attentively",
+     "attend",
+     "attentive",
+     "attention"
+    ],
+    "ans": 3,
+    "exp": "attention to detail (danh từ sau 'her').",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The audience found the speech both informative and ______.",
+    "opts": [
+     "memorize",
+     "memorial",
+     "memorable",
+     "memory"
+    ],
+    "ans": 2,
+    "exp": "memorable = đáng nhớ.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE TO TENANTS\n\nPlease be advised that the elevators in Tower B will be [1] on Saturday, June 8, from 8 A.M. to 4 P.M. During this time, occupants should use the stairs or the elevators in Tower A, [2] are connected to Tower B by a walkway on the second floor. [3]. We apologize for this inconvenience and thank you for your [4].",
+    "blank": 1,
+    "q": "the elevators in Tower B will be ______ on Saturday.",
+    "opts": [
+     "to service",
+     "service",
+     "serviced",
+     "servicing"
+    ],
+    "ans": 2,
+    "exp": "Bị động will be V3 (được bảo trì).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE TO TENANTS\n\nPlease be advised that the elevators in Tower B will be [1] on Saturday, June 8, from 8 A.M. to 4 P.M. During this time, occupants should use the stairs or the elevators in Tower A, [2] are connected to Tower B by a walkway on the second floor. [3]. We apologize for this inconvenience and thank you for your [4].",
+    "blank": 2,
+    "q": "the elevators in Tower A, ______ are connected to Tower B by a walkway.",
+    "opts": [
+     "where",
+     "that",
+     "which",
+     "who"
+    ],
+    "ans": 2,
+    "exp": "MĐQH không xác định cho vật → which.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE TO TENANTS\n\nPlease be advised that the elevators in Tower B will be [1] on Saturday, June 8, from 8 A.M. to 4 P.M. During this time, occupants should use the stairs or the elevators in Tower A, [2] are connected to Tower B by a walkway on the second floor. [3]. We apologize for this inconvenience and thank you for your [4].",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "Tower A will be demolished next year.",
+     "The building was constructed in 1985.",
+     "All tenants must renew their leases.",
+     "Deliveries scheduled for that day should be moved to another date if possible."
+    ],
+    "ans": 3,
+    "exp": "Hệ quả thực tế của việc thang máy tạm dừng → mạch lạc.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE TO TENANTS\n\nPlease be advised that the elevators in Tower B will be [1] on Saturday, June 8, from 8 A.M. to 4 P.M. During this time, occupants should use the stairs or the elevators in Tower A, [2] are connected to Tower B by a walkway on the second floor. [3]. We apologize for this inconvenience and thank you for your [4].",
+    "blank": 4,
+    "q": "We apologize for this inconvenience and thank you for your ______.",
+    "opts": [
+     "understanding",
+     "understandable",
+     "understand",
+     "understood"
+    ],
+    "ans": 0,
+    "exp": "Sau 'your' → danh từ understanding.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Lịch trình + E-mail + E-mail",
+   "title": "Tuần 48 · Sales Conference",
+   "text": "[Văn bản 1: Lịch trình] Regional Sales Conference\nNORTHEAST REGIONAL SALES CONFERENCE — Hotel Avalon, Boston\nDay 1 (Thu., Sept. 12)\n9:00 Welcome speech — Linda Moss, VP of Sales\n10:00 Workshop A: Winning Prospective Clients — Tom Reed\n13:00 Workshop B: Digital Sales Tools — Aisha Kahn\nDay 2 (Fri., Sept. 13)\n9:00 Panel: Customer Perspectives\n11:00 Awards ceremony\nAttendees staying at the hotel receive a 20% preferential room rate (code NESALES).\n\n[Văn bản 2: E-mail] Schedule change\nFrom: Conference Team\nTo: All attendees\nDate: Sept. 6\n\nPlease note a change: Tom Reed is unable to attend due to a family matter. His workshop will be led by seasoned sales trainer Gloria Park and moved to Day 2 at 1:00 P.M. All other sessions remain the same.\n\n[Văn bản 3: E-mail] Room booking\nFrom: Ben Ortiz\nTo: reservations@hotelavalon.com\nDate: Sept. 7\n\nHello,\n\nI'll be attending the sales conference and would like a room for September 11 and 12. I forgot to use the conference code when I booked online last week (confirmation #A7781). Could the discount be applied? I plan to attend the client workshop and leave right after it ends, so I won't need the room on the 13th.\n\nBen Ortiz",
+   "qs": [
+    {
+     "q": "Who will give the welcome speech?",
+     "opts": [
+      "Gloria Park",
+      "Linda Moss",
+      "Tom Reed",
+      "Aisha Kahn"
+     ],
+     "ans": 1,
+     "exp": "Lịch: 9:00 Welcome speech — Linda Moss.",
+     "lv": 1
+    },
+    {
+     "q": "Why was the schedule changed?",
+     "opts": [
+      "The hotel was overbooked.",
+      "A session was canceled.",
+      "A speaker cannot attend.",
+      "The awards were postponed."
+     ],
+     "ans": 2,
+     "exp": "Tom Reed không thể tham dự.",
+     "lv": 2
+    },
+    {
+     "q": "Who will lead the workshop on winning prospective clients?",
+     "opts": [
+      "Linda Moss",
+      "Aisha Kahn",
+      "Gloria Park",
+      "Tom Reed"
+     ],
+     "ans": 2,
+     "exp": "Liên kết VB1 (Workshop A) + VB2 (Gloria Park thay).",
+     "lv": 2
+    },
+    {
+     "q": "When will Mr. Ortiz most likely leave the conference?",
+     "opts": [
+      "On September 13 at 9 A.M.",
+      "On September 12 after 10 A.M.",
+      "On September 11",
+      "On September 13 in the afternoon"
+     ],
+     "ans": 3,
+     "exp": "Liên kết 3 VB: ông rời đi ngay sau workshop khách hàng (VB3); workshop do Tom Reed phụ trách (VB1) đã dời sang 1 P.M. ngày 13/9 (VB2) → chiều 13/9. Bẫy: giờ cũ 10:00 ngày 12.",
+     "lv": 3
+    },
+    {
+     "q": "What does Mr. Ortiz request?",
+     "opts": [
+      "An extra night",
+      "A different room",
+      "A discount on his room",
+      "A refund"
+     ],
+     "ans": 2,
+     "exp": "'Could the discount be applied?' (mã giảm 20%).",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Lịch trình",
+     "title": "Regional Sales Conference",
+     "text": "NORTHEAST REGIONAL SALES CONFERENCE — Hotel Avalon, Boston\nDay 1 (Thu., Sept. 12)\n9:00 Welcome speech — Linda Moss, VP of Sales\n10:00 Workshop A: Winning Prospective Clients — Tom Reed\n13:00 Workshop B: Digital Sales Tools — Aisha Kahn\nDay 2 (Fri., Sept. 13)\n9:00 Panel: Customer Perspectives\n11:00 Awards ceremony\nAttendees staying at the hotel receive a 20% preferential room rate (code NESALES)."
+    },
+    {
+     "type": "E-mail",
+     "title": "Schedule change",
+     "text": "From: Conference Team\nTo: All attendees\nDate: Sept. 6\n\nPlease note a change: Tom Reed is unable to attend due to a family matter. His workshop will be led by seasoned sales trainer Gloria Park and moved to Day 2 at 1:00 P.M. All other sessions remain the same."
+    },
+    {
+     "type": "E-mail",
+     "title": "Room booking",
+     "text": "From: Ben Ortiz\nTo: reservations@hotelavalon.com\nDate: Sept. 7\n\nHello,\n\nI'll be attending the sales conference and would like a room for September 11 and 12. I forgot to use the conference code when I booked online last week (confirmation #A7781). Could the discount be applied? I plan to attend the client workshop and leave right after it ends, so I won't need the room on the 13th.\n\nBen Ortiz"
+    }
+   ]
+  }
+ },
+ {
+  "week": 49,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 5",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "raise",
+    "ipa": "/reɪz/",
+    "m": "(v, n) nâng, tăng (có tân ngữ); khoản tăng lương (≠ rise)",
+    "ex": "The company will raise salaries in July.",
+    "exVi": "Công ty sẽ tăng lương vào tháng 7.",
+    "lv": 2
+   },
+   {
+    "w": "rise",
+    "ipa": "/raɪz/",
+    "m": "(v, n) tăng lên (không tân ngữ) – rise/rose/risen",
+    "ex": "Prices rose sharply last year.",
+    "exVi": "Giá tăng mạnh năm ngoái.",
+    "lv": 2
+   },
+   {
+    "w": "lay",
+    "ipa": "/leɪ/",
+    "m": "(v) đặt, để (có tân ngữ) – lay/laid/laid (≠ lie)",
+    "ex": "Please lay the documents on my desk.",
+    "exVi": "Vui lòng đặt tài liệu lên bàn tôi.",
+    "lv": 3
+   },
+   {
+    "w": "lie",
+    "ipa": "/laɪ/",
+    "m": "(v) nằm; nằm ở (không tân ngữ) – lie/lay/lain",
+    "ex": "The problem lies in the design.",
+    "exVi": "Vấn đề nằm ở thiết kế.",
+    "lv": 3
+   },
+   {
+    "w": "emigrate",
+    "ipa": "/ˈemɪɡreɪt/",
+    "m": "(v) di cư ra nước ngoài (≠ immigrate: nhập cư vào)",
+    "ex": "His family emigrated from Korea.",
+    "exVi": "Gia đình anh ấy di cư khỏi Hàn Quốc.",
+    "lv": 3
+   },
+   {
+    "w": "immigrate",
+    "ipa": "/ˈɪmɪɡreɪt/",
+    "m": "(v) nhập cư (vào một nước)",
+    "ex": "She immigrated to Canada in 2015.",
+    "exVi": "Cô ấy nhập cư vào Canada năm 2015.",
+    "lv": 3
+   },
+   {
+    "w": "eminent",
+    "ipa": "/ˈemɪnənt/",
+    "m": "(adj) lỗi lạc, nổi tiếng (≠ imminent: sắp xảy ra)",
+    "ex": "An eminent economist will speak.",
+    "exVi": "Một nhà kinh tế lỗi lạc sẽ phát biểu.",
+    "lv": 3
+   },
+   {
+    "w": "imminent",
+    "ipa": "/ˈɪmɪnənt/",
+    "m": "(adj) sắp xảy ra",
+    "ex": "An announcement is imminent.",
+    "exVi": "Một thông báo sắp được đưa ra.",
+    "lv": 3
+   },
+   {
+    "w": "everyday",
+    "ipa": "/ˈevrideɪ/",
+    "m": "(adj) hằng ngày, thông thường (đứng trước N)",
+    "ex": "These are everyday office tasks.",
+    "exVi": "Đây là việc văn phòng thường ngày.",
+    "lv": 2
+   },
+   {
+    "w": "every day",
+    "ipa": "/ˈevri deɪ/",
+    "m": "(adv phr) mỗi ngày",
+    "ex": "I check my e-mail every day.",
+    "exVi": "Tôi kiểm tra email mỗi ngày.",
+    "lv": 1
+   },
+   {
+    "w": "farther",
+    "ipa": "/ˈfɑːrðər/",
+    "m": "(adj, adv) xa hơn (khoảng cách vật lý)",
+    "ex": "The new office is farther from the station.",
+    "exVi": "Văn phòng mới xa ga hơn.",
+    "lv": 2
+   },
+   {
+    "w": "further",
+    "ipa": "/ˈfɜːrðər/",
+    "m": "(adj, adv, v) thêm, hơn nữa; thúc đẩy",
+    "ex": "For further information, call us.",
+    "exVi": "Để biết thêm thông tin, hãy gọi cho chúng tôi.",
+    "lv": 2
+   },
+   {
+    "w": "lend",
+    "ipa": "/lend/",
+    "m": "(v) cho mượn (≠ borrow)",
+    "ex": "Can you lend me your charger?",
+    "exVi": "Bạn cho tôi mượn sạc được không?",
+    "lv": 1
+   },
+   {
+    "w": "borrow",
+    "ipa": "/ˈbɑːroʊ/",
+    "m": "(v) mượn (≠ lend)",
+    "ex": "May I borrow your pen?",
+    "exVi": "Tôi mượn bút được không?",
+    "lv": 1
+   },
+   {
+    "w": "quite",
+    "ipa": "/kwaɪt/",
+    "m": "(adv) khá; hoàn toàn (≠ quiet)",
+    "ex": "The report is quite long.",
+    "exVi": "Báo cáo khá dài.",
+    "lv": 1
+   },
+   {
+    "w": "quiet",
+    "ipa": "/ˈkwaɪət/",
+    "m": "(adj) yên tĩnh",
+    "ex": "Please keep the library quiet.",
+    "exVi": "Vui lòng giữ thư viện yên tĩnh.",
+    "lv": 1
+   },
+   {
+    "w": "already",
+    "ipa": "/ɔːlˈredi/",
+    "m": "(adv) đã… rồi (≠ all ready: tất cả đã sẵn sàng)",
+    "ex": "The meeting has already started.",
+    "exVi": "Cuộc họp đã bắt đầu rồi.",
+    "lv": 1
+   },
+   {
+    "w": "all ready",
+    "ipa": "/ɔːl ˈredi/",
+    "m": "(phr) tất cả đều sẵn sàng",
+    "ex": "The packages are all ready to ship.",
+    "exVi": "Các kiện hàng đều sẵn sàng để gửi.",
+    "lv": 2
+   },
+   {
+    "w": "altogether",
+    "ipa": "/ˌɔːltəˈɡeðər/",
+    "m": "(adv) tổng cộng; hoàn toàn (≠ all together: cùng nhau)",
+    "ex": "Altogether, 200 people attended.",
+    "exVi": "Tổng cộng 200 người tham dự.",
+    "lv": 2
+   },
+   {
+    "w": "all together",
+    "ipa": "/ɔːl təˈɡeðər/",
+    "m": "(phr) tất cả cùng nhau",
+    "ex": "Let's take the photo all together.",
+    "exVi": "Hãy chụp ảnh tất cả cùng nhau.",
+    "lv": 2
+   },
+   {
+    "w": "anyway",
+    "ipa": "/ˈeniweɪ/",
+    "m": "(adv) dù sao đi nữa (≠ any way: bất kỳ cách nào)",
+    "ex": "It was raining, but we went anyway.",
+    "exVi": "Trời mưa nhưng dù sao chúng tôi vẫn đi.",
+    "lv": 2
+   },
+   {
+    "w": "any way",
+    "ipa": "/ˈeni weɪ/",
+    "m": "(phr) bất kỳ cách nào",
+    "ex": "Is there any way to speed up delivery?",
+    "exVi": "Có cách nào giao nhanh hơn không?",
+    "lv": 2
+   },
+   {
+    "w": "maybe",
+    "ipa": "/ˈmeɪbi/",
+    "m": "(adv) có lẽ (≠ may be: có thể là – động từ)",
+    "ex": "Maybe we should reschedule.",
+    "exVi": "Có lẽ chúng ta nên dời lịch.",
+    "lv": 1
+   },
+   {
+    "w": "may be",
+    "ipa": "/meɪ biː/",
+    "m": "(v phr) có thể là",
+    "ex": "The store may be closed on Sunday.",
+    "exVi": "Cửa hàng có thể đóng cửa Chủ nhật.",
+    "lv": 2
+   },
+   {
+    "w": "sometime",
+    "ipa": "/ˈsʌmtaɪm/",
+    "m": "(adv) một lúc nào đó",
+    "ex": "Let's meet sometime next week.",
+    "exVi": "Hãy gặp nhau lúc nào đó tuần sau.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Một người đàn ông đang đặt một chiếc hộp lên quầy lễ tân.",
+    "q": "",
+    "opts": [
+     "He's lying on a bench.",
+     "He's opening a box.",
+     "He's laying a box on a counter.",
+     "The counter is being cleaned."
+    ],
+    "ans": 2,
+    "trans": "(A) He's lying on a bench.\n(B) He's opening a box.\n(C) He's laying a box on a counter.\n(D) The counter is being cleaned.",
+    "vi": "lay (đặt vật) ≠ lie (nằm). Bẫy (A) âm gần.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Can I borrow your laptop for the presentation?",
+    "opts": [
+     "Sure, I'm not using it today.",
+     "It was presented yesterday.",
+     "I'll lend it to the bank."
+    ],
+    "ans": 0,
+    "trans": "Can I borrow your laptop for the presentation?\n(A) Sure, I'm not using it today.\n(B) It was presented yesterday.\n(C) I'll lend it to the bank.",
+    "vi": "Yêu cầu → đồng ý. Bẫy (C) lend; (B) presented.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Is the new office farther from the station?",
+    "opts": [
+     "For further details.",
+     "About five minutes more on foot.",
+     "At the station."
+    ],
+    "ans": 1,
+    "trans": "Is the new office farther from the station?\n(A) For further details.\n(B) About five minutes more on foot.\n(C) At the station.",
+    "vi": "Trả lời khoảng cách. Bẫy farther/further.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman ask the man to include?",
+    "opts": [
+     "A banner",
+     "Name tags",
+     "Product samples",
+     "Business cards"
+    ],
+    "ans": 3,
+    "trans": "W: Have the brochures for the trade show been printed?\nM: They're all ready. I'll put them in boxes this afternoon.\nW: Great. Please also include some business cards.",
+    "vi": "'include some business cards'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Why does the man agree to pay more?",
+    "opts": [
+     "He has extra budget.",
+     "Standard delivery is unavailable.",
+     "The item is fragile.",
+     "The client needs the shipment soon."
+    ],
+    "ans": 3,
+    "trans": "M: Is there any way we can get the shipment by Thursday?\nW: Only if we upgrade to express delivery. It costs forty dollars more.\nM: That's fine. The client needs it before the weekend.",
+    "vi": "'The client needs it before the weekend'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will the speakers most likely do?",
+    "opts": [
+     "Ask for a discount",
+     "Reduce paper use",
+     "Change suppliers",
+     "Place an order early"
+    ],
+    "ans": 3,
+    "trans": "W: I heard prices will rise again next month.\nM: Then maybe we should place our paper order now.\nW: Good idea. Let's order enough for three months.",
+    "vi": "Đặt hàng sớm trước khi tăng giá.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Who is Helen Moore?",
+    "opts": [
+     "A city official",
+     "An engineer",
+     "An architect",
+     "A scientist"
+    ],
+    "ans": 2,
+    "trans": "M: Welcome to tonight's lecture.\nM: Our speaker, the eminent architect Dr. Helen Moore, has designed buildings on four continents.\nM: Tonight she'll talk about designing quiet, energy-efficient offices.\nM: Please note that the lecture is being recorded and will be available on our website.",
+    "vi": "'the eminent architect Dr. Helen Moore'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker say about the lecture?",
+    "opts": [
+     "It is free.",
+     "It is being recorded.",
+     "It is sold out.",
+     "It will end early."
+    ],
+    "ans": 1,
+    "trans": "M: Welcome to tonight's lecture.\nM: Our speaker, the eminent architect Dr. Helen Moore, has designed buildings on four continents.\nM: Tonight she'll talk about designing quiet, energy-efficient offices.\nM: Please note that the lecture is being recorded and will be available on our website.",
+    "vi": "'the lecture is being recorded'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What will happen next month?",
+    "opts": [
+     "The office will move.",
+     "Tom will start a new job.",
+     "Loan rates will rise.",
+     "A new bank will open."
+    ],
+    "ans": 2,
+    "trans": "W: Hi, Tom. It's Jessica.\nW: I just learned that the bank will raise its loan rates sometime next month.\nW: If we want the current rate, we should apply this week.\nW: I've already filled out most of the form, so could you review it tomorrow morning?",
+    "vi": "'the bank will raise its loan rates'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker ask Tom to do?",
+    "opts": [
+     "Call the bank",
+     "Find a lender",
+     "Sign a contract",
+     "Review a form"
+    ],
+    "ans": 3,
+    "trans": "W: Hi, Tom. It's Jessica.\nW: I just learned that the bank will raise its loan rates sometime next month.\nW: If we want the current rate, we should apply this week.\nW: I've already filled out most of the form, so could you review it tomorrow morning?",
+    "vi": "'could you review it tomorrow morning?'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "Fuel prices have ______ steadily over the past year.",
+    "opts": [
+     "rose",
+     "raised",
+     "raising",
+     "risen"
+    ],
+    "ans": 3,
+    "exp": "Không tân ngữ → rise; have + V3 → risen.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The company plans to ______ prices by 3 percent.",
+    "opts": [
+     "rise",
+     "raise",
+     "rose",
+     "arise"
+    ],
+    "ans": 1,
+    "exp": "Có tân ngữ (prices) → raise.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The new branch is located ______ from the city center than the old one.",
+    "opts": [
+     "farness",
+     "farther",
+     "farthest",
+     "far"
+    ],
+    "ans": 1,
+    "exp": "So sánh hơn của far (có than) → farther (khoảng cách).",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "For ______ information, please visit our website.",
+    "opts": [
+     "far",
+     "farthest",
+     "further",
+     "farther"
+    ],
+    "ans": 2,
+    "exp": "further information = thêm thông tin (cụm cố định).",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Could you ______ me your projector for tomorrow's meeting?",
+    "opts": [
+     "lend",
+     "loan out",
+     "rent from",
+     "borrow"
+    ],
+    "ans": 0,
+    "exp": "lend sb sth = cho ai mượn.",
+    "lv": 1,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The main problem ______ in the outdated software.",
+    "opts": [
+     "lain",
+     "laid",
+     "lays",
+     "lies"
+    ],
+    "ans": 3,
+    "exp": "lie in = nằm ở (không tân ngữ).",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Workers ______ new cables along the road last week.",
+    "opts": [
+     "lain",
+     "lied",
+     "lay",
+     "laid"
+    ],
+    "ans": 3,
+    "exp": "lay (ngoại động) → QKĐ laid.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "A decision on the merger is ______; it will be announced tomorrow.",
+    "opts": [
+     "eminent",
+     "imminent",
+     "immanent",
+     "imminently"
+    ],
+    "ans": 1,
+    "exp": "imminent = sắp xảy ra.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The ______ cost of the event was $12,000.",
+    "opts": [
+     "altogether",
+     "total",
+     "all together",
+     "totally"
+    ],
+    "ans": 1,
+    "exp": "Trước danh từ 'cost' → tính từ total. altogether là trạng từ.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The documents are ______ signed, so we can send them now.",
+    "opts": [
+     "all ready",
+     "already",
+     "ready all",
+     "all readily"
+    ],
+    "ans": 1,
+    "exp": "already + V3 = đã rồi.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ the weather improves, the picnic will be held outdoors.",
+    "opts": [
+     "However",
+     "Despite",
+     "Provided that",
+     "Even"
+    ],
+    "ans": 2,
+    "exp": "Provided that + mệnh đề = miễn là.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Vance,\n\nThank you for your interest in [1] a meeting room at the Plaza Business Center. [2] the room you requested is already booked on May 3, Room 210 is available. It is slightly smaller but [3] equipped with a projector and video conferencing system. [4].\n\nKind regards,\nPlaza Business Center",
+    "blank": 1,
+    "q": "Thank you for your interest in ______ a meeting room.",
+    "opts": [
+     "reserve",
+     "reserved",
+     "reservation of",
+     "reserving"
+    ],
+    "ans": 3,
+    "exp": "interest in + V-ing.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Vance,\n\nThank you for your interest in [1] a meeting room at the Plaza Business Center. [2] the room you requested is already booked on May 3, Room 210 is available. It is slightly smaller but [3] equipped with a projector and video conferencing system. [4].\n\nKind regards,\nPlaza Business Center",
+    "blank": 2,
+    "q": "______ the room you requested is already booked on May 3, Room 210 is available.",
+    "opts": [
+     "Although",
+     "Unless",
+     "Despite",
+     "Because of"
+    ],
+    "ans": 0,
+    "exp": "Đối lập + mệnh đề → Although.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Vance,\n\nThank you for your interest in [1] a meeting room at the Plaza Business Center. [2] the room you requested is already booked on May 3, Room 210 is available. It is slightly smaller but [3] equipped with a projector and video conferencing system. [4].\n\nKind regards,\nPlaza Business Center",
+    "blank": 3,
+    "q": "It is slightly smaller but ______ equipped with a projector.",
+    "opts": [
+     "full",
+     "fullness",
+     "fully",
+     "fuller"
+    ],
+    "ans": 2,
+    "exp": "Bổ nghĩa phân từ 'equipped' → trạng từ fully.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Vance,\n\nThank you for your interest in [1] a meeting room at the Plaza Business Center. [2] the room you requested is already booked on May 3, Room 210 is available. It is slightly smaller but [3] equipped with a projector and video conferencing system. [4].\n\nKind regards,\nPlaza Business Center",
+    "blank": 4,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [4].",
+    "opts": [
+     "We are closed on weekdays.",
+     "Please let us know by Friday if you would like to book it.",
+     "The projector has been removed.",
+     "Your booking for Room 305 is confirmed."
+    ],
+    "ans": 1,
+    "exp": "Kết thư: mời xác nhận đặt phòng. Loại các câu mâu thuẫn.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn đôi: Thông báo + E-mail",
+   "title": "Tuần 49 · Carpool program",
+   "text": "[Văn bản 1: Thông báo] Staff carpool program\nDALTON MANUFACTURING — NEW CARPOOL PROGRAM\nStarting April 1, employees who share a ride to work with at least one coworker will receive:\n• a reserved parking space near the main entrance\n• a $40 monthly fuel allowance per car\nTo register, submit the names of all carpool members to Facilities by March 25. Carpools must operate at least four days a week.\n\n[Văn bản 2: E-mail] Carpool registration\nFrom: Rosa Diaz\nTo: Facilities\nDate: March 27\n\nHello,\n\nMy coworker Ken Ward and I live on the same street and would like to register as a carpool. We both work Monday through Thursday. I realize the registration deadline has already passed. Is there any way we can still join the program in April?\n\nRosa Diaz",
+   "qs": [
+    {
+     "q": "What is the purpose of the notice?",
+     "opts": [
+      "To announce new parking fees",
+      "To introduce a carpool program",
+      "To hire drivers",
+      "To change work hours"
+     ],
+     "ans": 1,
+     "exp": "Chương trình đi chung xe mới.",
+     "lv": 1
+    },
+    {
+     "q": "What benefit is NOT mentioned?",
+     "opts": [
+      "Free lunch",
+      "A fuel allowance",
+      "Monthly payment per car",
+      "A reserved parking space"
+     ],
+     "ans": 0,
+     "exp": "Không có bữa trưa miễn phí.",
+     "lv": 2
+    },
+    {
+     "q": "Do Ms. Diaz and Mr. Ward meet the carpool rule?",
+     "opts": [
+      "No, they live too far apart.",
+      "Yes, but only for April.",
+      "Yes, they work four days a week.",
+      "No, they work only three days."
+     ],
+     "ans": 2,
+     "exp": "Liên kết: yêu cầu ≥4 ngày/tuần (VB1) + làm thứ Hai–thứ Năm = 4 ngày (VB2).",
+     "lv": 3
+    },
+    {
+     "q": "What problem does Ms. Diaz mention?",
+     "opts": [
+      "Her coworker quit.",
+      "She has no car.",
+      "She missed the registration deadline.",
+      "She lost a form."
+     ],
+     "ans": 2,
+     "exp": "Hạn 25/3, viết 27/3 → trễ hạn.",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông báo",
+     "title": "Staff carpool program",
+     "text": "DALTON MANUFACTURING — NEW CARPOOL PROGRAM\nStarting April 1, employees who share a ride to work with at least one coworker will receive:\n• a reserved parking space near the main entrance\n• a $40 monthly fuel allowance per car\nTo register, submit the names of all carpool members to Facilities by March 25. Carpools must operate at least four days a week."
+    },
+    {
+     "type": "E-mail",
+     "title": "Carpool registration",
+     "text": "From: Rosa Diaz\nTo: Facilities\nDate: March 27\n\nHello,\n\nMy coworker Ken Ward and I live on the same street and would like to register as a carpool. We both work Monday through Thursday. I realize the registration deadline has already passed. Is there any way we can still join the program in April?\n\nRosa Diaz"
+    }
+   ]
+  }
+ },
+ {
+  "week": 50,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 6",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "sometimes",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "m": "(adv) thỉnh thoảng (≠ some time: một khoảng thời gian)",
+    "ex": "The train is sometimes late.",
+    "exVi": "Tàu thỉnh thoảng bị trễ.",
+    "lv": 1
+   },
+   {
+    "w": "some time",
+    "ipa": "/sʌm taɪm/",
+    "m": "(phr) một khoảng thời gian",
+    "ex": "The repairs will take some time.",
+    "exVi": "Việc sửa chữa sẽ mất một thời gian.",
+    "lv": 2
+   },
+   {
+    "w": "later",
+    "ipa": "/ˈleɪtər/",
+    "m": "(adv) sau đó (≠ latter: cái sau, cái thứ hai)",
+    "ex": "I'll call you back later.",
+    "exVi": "Tôi sẽ gọi lại sau.",
+    "lv": 1
+   },
+   {
+    "w": "latter",
+    "ipa": "/ˈlætər/",
+    "m": "(n, adj) cái sau (trong hai cái)",
+    "ex": "Of the two options, the latter is cheaper.",
+    "exVi": "Trong hai phương án, cái sau rẻ hơn.",
+    "lv": 3
+   },
+   {
+    "w": "formerly",
+    "ipa": "/ˈfɔːrmərli/",
+    "m": "(adv) trước đây (≠ formally: trang trọng, chính thức)",
+    "ex": "The café was formerly a bank.",
+    "exVi": "Quán cà phê trước đây là ngân hàng.",
+    "lv": 3
+   },
+   {
+    "w": "formally",
+    "ipa": "/ˈfɔːrməli/",
+    "m": "(adv) chính thức; trang trọng",
+    "ex": "The new CEO will be formally introduced on Monday.",
+    "exVi": "CEO mới sẽ được giới thiệu chính thức thứ Hai.",
+    "lv": 3
+   },
+   {
+    "w": "assistant",
+    "ipa": "/əˈsɪstənt/",
+    "m": "(n) trợ lý (người) (≠ assistance: sự giúp đỡ)",
+    "ex": "My assistant will send you the file.",
+    "exVi": "Trợ lý của tôi sẽ gửi file cho bạn.",
+    "lv": 1
+   },
+   {
+    "w": "attendance",
+    "ipa": "/əˈtendəns/",
+    "m": "(n) sự tham dự; số người tham dự (≠ attendant)",
+    "ex": "Attendance at the meeting is mandatory.",
+    "exVi": "Tham dự cuộc họp là bắt buộc.",
+    "lv": 2
+   },
+   {
+    "w": "attendant",
+    "ipa": "/əˈtendənt/",
+    "m": "(n) nhân viên phục vụ",
+    "ex": "Ask the parking attendant for help.",
+    "exVi": "Hỏi nhân viên giữ xe để được giúp.",
+    "lv": 2
+   },
+   {
+    "w": "supervision",
+    "ipa": "/ˌsuːpərˈvɪʒn/",
+    "m": "(n) sự giám sát (≠ supervisor: người giám sát)",
+    "ex": "New staff work under close supervision.",
+    "exVi": "Nhân viên mới làm việc dưới sự giám sát chặt.",
+    "lv": 2
+   },
+   {
+    "w": "patron",
+    "ipa": "/ˈpeɪtrən/",
+    "m": "(n) khách quen; người bảo trợ (≠ patronage)",
+    "ex": "Library patrons can borrow ten books.",
+    "exVi": "Bạn đọc của thư viện được mượn mười cuốn.",
+    "lv": 3
+   },
+   {
+    "w": "patronage",
+    "ipa": "/ˈpætrənɪdʒ/",
+    "m": "(n) sự ủng hộ (của khách hàng)",
+    "ex": "Thank you for your patronage.",
+    "exVi": "Cảm ơn quý khách đã ủng hộ.",
+    "lv": 3
+   },
+   {
+    "w": "participation",
+    "ipa": "/pɑːrˌtɪsɪˈpeɪʃn/",
+    "m": "(n) sự tham gia (≠ participant: người tham gia)",
+    "ex": "Participation in the survey is voluntary.",
+    "exVi": "Tham gia khảo sát là tự nguyện.",
+    "lv": 2
+   },
+   {
+    "w": "residence",
+    "ipa": "/ˈrezɪdəns/",
+    "m": "(n) nơi cư trú (≠ resident: cư dân)",
+    "ex": "Please provide proof of residence.",
+    "exVi": "Vui lòng cung cấp giấy tờ chứng minh nơi cư trú.",
+    "lv": 2
+   },
+   {
+    "w": "resident",
+    "ipa": "/ˈrezɪdənt/",
+    "m": "(n) cư dân",
+    "ex": "Residents may park on the street.",
+    "exVi": "Cư dân được đỗ xe trên phố.",
+    "lv": 1
+   },
+   {
+    "w": "consultant",
+    "ipa": "/kənˈsʌltənt/",
+    "m": "(n) chuyên gia tư vấn (người) (≠ consultation)",
+    "ex": "We hired a consultant to review costs.",
+    "exVi": "Chúng tôi thuê chuyên gia tư vấn rà soát chi phí.",
+    "lv": 2
+   },
+   {
+    "w": "consultation",
+    "ipa": "/ˌkɑːnslˈteɪʃn/",
+    "m": "(n) buổi tư vấn; sự tham khảo",
+    "ex": "Book a free consultation online.",
+    "exVi": "Đặt buổi tư vấn miễn phí trực tuyến.",
+    "lv": 2
+   },
+   {
+    "w": "correspondence",
+    "ipa": "/ˌkɔːrəˈspɑːndəns/",
+    "m": "(n) thư từ (không đếm được) (≠ correspondent)",
+    "ex": "All correspondence should be sent to HR.",
+    "exVi": "Mọi thư từ nên gửi phòng nhân sự.",
+    "lv": 3
+   },
+   {
+    "w": "lose",
+    "ipa": "/luːz/",
+    "m": "(v) mất, thua (≠ loose: lỏng)",
+    "ex": "Don't lose your receipt.",
+    "exVi": "Đừng làm mất biên lai.",
+    "lv": 1
+   },
+   {
+    "w": "loose",
+    "ipa": "/luːs/",
+    "m": "(adj) lỏng, rời",
+    "ex": "A loose cable caused the problem.",
+    "exVi": "Một sợi cáp lỏng gây ra sự cố.",
+    "lv": 2
+   },
+   {
+    "w": "waive",
+    "ipa": "/weɪv/",
+    "m": "(v) miễn, bỏ qua (≠ wave: vẫy tay)",
+    "ex": "The bank waived the late fee.",
+    "exVi": "Ngân hàng miễn phí trễ hạn.",
+    "lv": 3
+   },
+   {
+    "w": "wave",
+    "ipa": "/weɪv/",
+    "m": "(v, n) vẫy tay; làn sóng",
+    "ex": "A wave of new orders arrived.",
+    "exVi": "Một làn sóng đơn hàng mới đến.",
+    "lv": 2
+   },
+   {
+    "w": "than",
+    "ipa": "/ðæn/",
+    "m": "(conj, prep) hơn (dùng trong so sánh) (≠ then)",
+    "ex": "Sales are higher than last year.",
+    "exVi": "Doanh số cao hơn năm ngoái.",
+    "lv": 1
+   },
+   {
+    "w": "then",
+    "ipa": "/ðen/",
+    "m": "(adv) sau đó; khi đó",
+    "ex": "Sign the form, then return it to me.",
+    "exVi": "Ký đơn, sau đó trả lại cho tôi.",
+    "lv": 1
+   },
+   {
+    "w": "complete",
+    "ipa": "/kəmˈpliːt/",
+    "m": "(v, adj) hoàn thành; đầy đủ",
+    "ex": "Please complete the form in full.",
+    "exVi": "Vui lòng điền đầy đủ mẫu đơn.",
+    "lv": 1
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Một nhân viên phục vụ đang rót nước cho khách tại nhà hàng.",
+    "q": "",
+    "opts": [
+     "Some people are leaving.",
+     "An attendant is pouring water.",
+     "A woman is reading a menu.",
+     "The tables are being set."
+    ],
+    "ans": 1,
+    "trans": "(A) Some people are leaving.\n(B) An attendant is pouring water.\n(C) A woman is reading a menu.\n(D) The tables are being set.",
+    "vi": "Mô tả đúng hành động.",
+    "lv": 1
+   },
+   {
+    "part": 2,
+    "q": "Should we take the train or drive to the conference?",
+    "opts": [
+     "I'll drive you later.",
+     "The former is faster.",
+     "It was a great conference."
+    ],
+    "ans": 1,
+    "trans": "Should we take the train or drive to the conference?\n(A) I'll drive you later.\n(B) The former is faster.\n(C) It was a great conference.",
+    "vi": "Câu lựa chọn → 'The former' (cái trước = train). Bẫy: later.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Has the new director been formally introduced yet?",
+    "opts": [
+     "He was formerly in sales.",
+     "There's an announcement this afternoon.",
+     "Please dress formally."
+    ],
+    "ans": 1,
+    "trans": "Has the new director been formally introduced yet?\n(A) He was formerly in sales.\n(B) There's an announcement this afternoon.\n(C) Please dress formally.",
+    "vi": "Trả lời gián tiếp (chiều nay). Bẫy: formerly/formally.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the woman do today?",
+    "opts": [
+     "Post a notice",
+     "Hire a consultant",
+     "Call the residents",
+     "Stop the construction"
+    ],
+    "ans": 0,
+    "trans": "W: Residents have complained about noise from the construction site.\nM: The work will take some time, but we can stop before 7 P.M.\nW: Good. I'll post a notice in the lobby today.",
+    "vi": "'I'll post a notice in the lobby today'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "How can the man find the purchase?",
+    "opts": [
+     "By checking a credit card record",
+     "By checking the camera",
+     "By calling the bank",
+     "By asking the manager"
+    ],
+    "ans": 0,
+    "trans": "M: A customer says she lost her receipt but wants to return a jacket.\nW: Can we find the purchase in our system?\nM: Yes, she paid by credit card, so I can look it up.",
+    "vi": "Thanh toán bằng thẻ → tra trong hệ thống.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "When will the woman's appointment be?",
+    "opts": [
+     "Wednesday at noon",
+     "Friday at three",
+     "Tuesday at ten",
+     "Thursday at three"
+    ],
+    "ans": 3,
+    "trans": "W: I'd like to book a consultation with a financial consultant.\nM: Sure. We have openings on Tuesday at ten or Thursday at three.\nW: The latter works better for me.",
+    "vi": "'The latter' = phương án sau (Thursday at three). Bẫy 800+.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "When will the library close?",
+    "opts": [
+     "At noon",
+     "In one hour",
+     "Tomorrow",
+     "In thirty minutes"
+    ],
+    "ans": 3,
+    "trans": "W: Attention, library patrons.\nW: The library will close in thirty minutes.\nW: Please bring all items you wish to borrow to the front desk now.\nW: Thank you for your patronage, and we look forward to seeing you tomorrow.",
+    "vi": "'close in thirty minutes'.",
+    "lv": 1
+   },
+   {
+    "part": 4,
+    "q": "What are listeners asked to do?",
+    "opts": [
+     "Leave immediately",
+     "Return books",
+     "Turn off computers",
+     "Bring items to the front desk"
+    ],
+    "ans": 3,
+    "trans": "W: Attention, library patrons.\nW: The library will close in thirty minutes.\nW: Please bring all items you wish to borrow to the front desk now.\nW: Thank you for your patronage, and we look forward to seeing you tomorrow.",
+    "vi": "'bring all items you wish to borrow to the front desk now'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Why did the bank waive the fee?",
+    "opts": [
+     "She complained online.",
+     "It was caused by a system error.",
+     "It was her birthday.",
+     "She is a new customer."
+    ],
+    "ans": 1,
+    "trans": "M: Hi, Ms. Hall. This is Leo from Bright Bank.\nM: Because of the system error last week, you were charged a late fee on your account.\nM: We've decided to waive that fee, and the amount will be returned to you within two days.\nM: We apologize for the inconvenience.",
+    "vi": "'Because of the system error'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "When will the money be returned?",
+    "opts": [
+     "In a month",
+     "Within two days",
+     "Next week",
+     "Today"
+    ],
+    "ans": 1,
+    "trans": "M: Hi, Ms. Hall. This is Leo from Bright Bank.\nM: Because of the system error last week, you were charged a late fee on your account.\nM: We've decided to waive that fee, and the amount will be returned to you within two days.\nM: We apologize for the inconvenience.",
+    "vi": "'within two days'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "The building was ______ a factory before it was converted into offices.",
+    "opts": [
+     "formerly",
+     "formal",
+     "former",
+     "formally"
+    ],
+    "ans": 0,
+    "exp": "formerly = trước đây.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Our new product is lighter ______ any competing model.",
+    "opts": [
+     "that",
+     "then",
+     "as",
+     "than"
+    ],
+    "ans": 3,
+    "exp": "So sánh hơn + than.",
+    "lv": 1,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ in the training program is required for all new hires.",
+    "opts": [
+     "Participate",
+     "Participation",
+     "Participant",
+     "Participated"
+    ],
+    "ans": 1,
+    "exp": "Chủ ngữ là sự việc → danh từ participation.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Please hand your car keys to the parking ______.",
+    "opts": [
+     "attendance",
+     "attendant",
+     "attending",
+     "attend"
+    ],
+    "ans": 1,
+    "exp": "Người phục vụ → attendant.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Thank you for your continued ______.",
+    "opts": [
+     "patronize",
+     "patrons",
+     "patron",
+     "patronage"
+    ],
+    "ans": 3,
+    "exp": "patronage = sự ủng hộ.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Of the two hotels, the ______ is closer to the convention center.",
+    "opts": [
+     "latest",
+     "latter",
+     "lately",
+     "later"
+    ],
+    "ans": 1,
+    "exp": "the latter = cái sau.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "New employees will work under the ______ of a senior manager.",
+    "opts": [
+     "supervision",
+     "supervise",
+     "supervised",
+     "supervisor"
+    ],
+    "ans": 0,
+    "exp": "under the supervision of.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "A ______ wire was found to be the cause of the outage.",
+    "opts": [
+     "loss",
+     "lose",
+     "lost",
+     "loose"
+    ],
+    "ans": 3,
+    "exp": "loose (adj) = lỏng.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "All ______ regarding the contract should be addressed to Ms. Fong.",
+    "opts": [
+     "correspondent",
+     "corresponding",
+     "correspondence",
+     "correspond"
+    ],
+    "ans": 2,
+    "exp": "correspondence (thư từ, không đếm được).",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Proof of ______ is required to apply for a library card.",
+    "opts": [
+     "residential",
+     "reside",
+     "resident",
+     "residence"
+    ],
+    "ans": 3,
+    "exp": "proof of residence.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The fee will be ______ for customers who sign up before May 1.",
+    "opts": [
+     "waive",
+     "waved",
+     "waived",
+     "waiving"
+    ],
+    "ans": 2,
+    "exp": "waive a fee → bị động be waived.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Facilities Management\n\nThe main parking garage will be closed for repairs from July 1 to July 14. [1] this period, employees may park at the City Center Garage on Pine Street. [2]. Please show your employee ID to the [3] when you enter. We apologize for the inconvenience and thank you for your [4].",
+    "blank": 1,
+    "q": "______ this period, employees may park at the City Center Garage.",
+    "opts": [
+     "Since",
+     "While",
+     "During",
+     "When"
+    ],
+    "ans": 2,
+    "exp": "During + N (this period).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Facilities Management\n\nThe main parking garage will be closed for repairs from July 1 to July 14. [1] this period, employees may park at the City Center Garage on Pine Street. [2]. Please show your employee ID to the [3] when you enter. We apologize for the inconvenience and thank you for your [4].",
+    "blank": 2,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [2].",
+    "opts": [
+     "Our cafeteria menu has changed.",
+     "Parking there will be free for company employees.",
+     "The garage was built in 1990.",
+     "Please submit timesheets on Friday."
+    ],
+    "ans": 1,
+    "exp": "Thông tin thêm về bãi đỗ thay thế → mạch lạc.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Facilities Management\n\nThe main parking garage will be closed for repairs from July 1 to July 14. [1] this period, employees may park at the City Center Garage on Pine Street. [2]. Please show your employee ID to the [3] when you enter. We apologize for the inconvenience and thank you for your [4].",
+    "blank": 3,
+    "q": "Please show your employee ID to the ______ when you enter.",
+    "opts": [
+     "attending",
+     "attendance",
+     "attend",
+     "attendant"
+    ],
+    "ans": 3,
+    "exp": "Người phục vụ (danh từ chỉ người).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Facilities Management\n\nThe main parking garage will be closed for repairs from July 1 to July 14. [1] this period, employees may park at the City Center Garage on Pine Street. [2]. Please show your employee ID to the [3] when you enter. We apologize for the inconvenience and thank you for your [4].",
+    "blank": 4,
+    "q": "thank you for your ______.",
+    "opts": [
+     "patient",
+     "patiently",
+     "patience",
+     "patients"
+    ],
+    "ans": 2,
+    "exp": "Sau 'your' → danh từ patience. Bẫy: patients (bệnh nhân).",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Quảng cáo + E-mail + E-mail",
+   "title": "Tuần 50 · Summit Fitness",
+   "text": "[Văn bản 1: Quảng cáo] Summit Fitness opening\nSUMMIT FITNESS — GRAND OPENING (formerly Harbor Gym)\nNow under new management!\n• Membership: $45/month, or $480/year\n• Free personal training consultation for all new members\n• Residents of the Harbor Towers apartments: 15% off any membership\nOpening day: Saturday, Oct. 5 — free classes all day!\n\n[Văn bản 2: E-mail] Membership inquiry\nFrom: Omar Haddad\nTo: info@summitfitness.com\nDate: Oct. 2\n\nHello,\n\nI live in Harbor Towers and am interested in a yearly membership. I was a member of Harbor Gym before it closed, and I still have three months left on my old membership. Will those months be transferred to Summit Fitness?\n\nOmar Haddad\n\n[Văn bản 3: E-mail] RE: Membership inquiry\nFrom: Nina Brooks, Summit Fitness\nTo: Omar Haddad\nDate: Oct. 3\n\nDear Mr. Haddad,\n\nUnfortunately, as Summit Fitness is a new company, we cannot honor Harbor Gym memberships. However, former Harbor Gym members who join by October 31 will receive one extra month free in addition to any other discounts. I hope to see you on opening day!\n\nNina Brooks",
+   "qs": [
+    {
+     "q": "What is indicated about Summit Fitness?",
+     "opts": [
+      "It offers only yearly plans.",
+      "It is closed on Saturdays.",
+      "It has several locations.",
+      "It replaced a previous gym."
+     ],
+     "ans": 3,
+     "exp": "'formerly Harbor Gym'.",
+     "lv": 2
+    },
+    {
+     "q": "What will all new members receive?",
+     "opts": [
+      "A free training consultation",
+      "A free T-shirt",
+      "Free parking",
+      "A locker"
+     ],
+     "ans": 0,
+     "exp": "'Free personal training consultation for all new members'.",
+     "lv": 2
+    },
+    {
+     "q": "How much would Mr. Haddad pay for a yearly membership?",
+     "opts": [
+      "$408",
+      "$540",
+      "$450",
+      "$480"
+     ],
+     "ans": 0,
+     "exp": "Liên kết: $480 × 0.85 (cư dân Harbor Towers giảm 15%) = $408.",
+     "lv": 3
+    },
+    {
+     "q": "Why can't Mr. Haddad's old membership be transferred?",
+     "opts": [
+      "He lives too far away.",
+      "He canceled it.",
+      "It has expired.",
+      "Summit Fitness is a different company."
+     ],
+     "ans": 3,
+     "exp": "'as Summit Fitness is a new company'.",
+     "lv": 2
+    },
+    {
+     "q": "What will Mr. Haddad receive if he joins by October 31?",
+     "opts": [
+      "Free classes for a year",
+      "A full refund",
+      "An extra free month",
+      "A 50% discount"
+     ],
+     "ans": 2,
+     "exp": "Liên kết VB2 (từng là hội viên Harbor Gym) + VB3 (thêm 1 tháng miễn phí).",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Quảng cáo",
+     "title": "Summit Fitness opening",
+     "text": "SUMMIT FITNESS — GRAND OPENING (formerly Harbor Gym)\nNow under new management!\n• Membership: $45/month, or $480/year\n• Free personal training consultation for all new members\n• Residents of the Harbor Towers apartments: 15% off any membership\nOpening day: Saturday, Oct. 5 — free classes all day!"
+    },
+    {
+     "type": "E-mail",
+     "title": "Membership inquiry",
+     "text": "From: Omar Haddad\nTo: info@summitfitness.com\nDate: Oct. 2\n\nHello,\n\nI live in Harbor Towers and am interested in a yearly membership. I was a member of Harbor Gym before it closed, and I still have three months left on my old membership. Will those months be transferred to Summit Fitness?\n\nOmar Haddad"
+    },
+    {
+     "type": "E-mail",
+     "title": "RE: Membership inquiry",
+     "text": "From: Nina Brooks, Summit Fitness\nTo: Omar Haddad\nDate: Oct. 3\n\nDear Mr. Haddad,\n\nUnfortunately, as Summit Fitness is a new company, we cannot honor Harbor Gym memberships. However, former Harbor Gym members who join by October 31 will receive one extra month free in addition to any other discounts. I hope to see you on opening day!\n\nNina Brooks"
+    }
+   ]
+  }
+ },
+ {
+  "week": 51,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề tổng hợp số 7",
+  "grammarTopic": "Part 5–6 tốc độ (từ dễ nhầm)",
+  "vocab": [
+   {
+    "w": "accept",
+    "ipa": "/əkˈsept/",
+    "m": "(v) chấp nhận (≠ except: ngoại trừ)",
+    "ex": "We accept all major credit cards.",
+    "exVi": "Chúng tôi chấp nhận mọi thẻ tín dụng phổ biến.",
+    "lv": 1
+   },
+   {
+    "w": "except",
+    "ipa": "/ɪkˈsept/",
+    "m": "(prep) ngoại trừ",
+    "ex": "The office is open every day except Sunday.",
+    "exVi": "Văn phòng mở cửa mọi ngày trừ Chủ nhật.",
+    "lv": 1
+   },
+   {
+    "w": "cite",
+    "ipa": "/saɪt/",
+    "m": "(v) trích dẫn, viện dẫn (≠ site, sight)",
+    "ex": "The report cites several studies.",
+    "exVi": "Báo cáo trích dẫn nhiều nghiên cứu.",
+    "lv": 3
+   },
+   {
+    "w": "site",
+    "ipa": "/saɪt/",
+    "m": "(n) địa điểm, công trường; trang web",
+    "ex": "The construction site is closed today.",
+    "exVi": "Công trường đóng cửa hôm nay.",
+    "lv": 1
+   },
+   {
+    "w": "sight",
+    "ipa": "/saɪt/",
+    "m": "(n) cảnh tượng; thị lực",
+    "ex": "The tower is a famous sight in the city.",
+    "exVi": "Tòa tháp là cảnh nổi tiếng của thành phố.",
+    "lv": 2
+   },
+   {
+    "w": "discreet",
+    "ipa": "/dɪˈskriːt/",
+    "m": "(adj) kín đáo, thận trọng (≠ discrete: riêng biệt)",
+    "ex": "Please be discreet about the merger.",
+    "exVi": "Vui lòng kín đáo về vụ sáp nhập.",
+    "lv": 3
+   },
+   {
+    "w": "discrete",
+    "ipa": "/dɪˈskriːt/",
+    "m": "(adj) riêng biệt, tách rời",
+    "ex": "The project has three discrete phases.",
+    "exVi": "Dự án có ba giai đoạn riêng biệt.",
+    "lv": 3
+   },
+   {
+    "w": "elicit",
+    "ipa": "/ɪˈlɪsɪt/",
+    "m": "(v) gợi ra, khơi gợi (≠ illicit: bất hợp pháp)",
+    "ex": "The survey elicited useful feedback.",
+    "exVi": "Khảo sát thu được phản hồi hữu ích.",
+    "lv": 3
+   },
+   {
+    "w": "illicit",
+    "ipa": "/ɪˈlɪsɪt/",
+    "m": "(adj) bất hợp pháp",
+    "ex": "Customs seized illicit goods.",
+    "exVi": "Hải quan thu giữ hàng bất hợp pháp.",
+    "lv": 3
+   },
+   {
+    "w": "envelop",
+    "ipa": "/ɪnˈveləp/",
+    "m": "(v) bao phủ (≠ envelope: phong bì)",
+    "ex": "Fog enveloped the airport.",
+    "exVi": "Sương mù bao phủ sân bay.",
+    "lv": 3
+   },
+   {
+    "w": "envelope",
+    "ipa": "/ˈenvəloʊp/",
+    "m": "(n) phong bì",
+    "ex": "Put the check in the envelope.",
+    "exVi": "Bỏ séc vào phong bì.",
+    "lv": 1
+   },
+   {
+    "w": "persecute",
+    "ipa": "/ˈpɜːrsɪkjuːt/",
+    "m": "(v) ngược đãi (≠ prosecute: truy tố)",
+    "ex": "No one should be persecuted for their beliefs.",
+    "exVi": "Không ai nên bị ngược đãi vì niềm tin của mình.",
+    "lv": 3
+   },
+   {
+    "w": "prosecute",
+    "ipa": "/ˈprɑːsɪkjuːt/",
+    "m": "(v) truy tố",
+    "ex": "Trespassers will be prosecuted.",
+    "exVi": "Người xâm phạm sẽ bị truy tố.",
+    "lv": 3
+   },
+   {
+    "w": "prescribe",
+    "ipa": "/prɪˈskraɪb/",
+    "m": "(v) kê đơn; quy định (≠ proscribe: cấm)",
+    "ex": "The doctor prescribed rest.",
+    "exVi": "Bác sĩ chỉ định nghỉ ngơi.",
+    "lv": 3
+   },
+   {
+    "w": "proscribe",
+    "ipa": "/proʊˈskraɪb/",
+    "m": "(v) cấm (chính thức)",
+    "ex": "The rules proscribe smoking on site.",
+    "exVi": "Quy định cấm hút thuốc tại công trường.",
+    "lv": 3
+   },
+   {
+    "w": "biannual",
+    "ipa": "/baɪˈænjuəl/",
+    "m": "(adj) hai lần một năm (≠ biennial: hai năm một lần)",
+    "ex": "We hold biannual sales meetings.",
+    "exVi": "Chúng tôi họp bán hàng hai lần mỗi năm.",
+    "lv": 3
+   },
+   {
+    "w": "biennial",
+    "ipa": "/baɪˈeniəl/",
+    "m": "(adj) hai năm một lần",
+    "ex": "The biennial trade fair is held in Milan.",
+    "exVi": "Hội chợ hai năm một lần tổ chức ở Milan.",
+    "lv": 3
+   },
+   {
+    "w": "disinterested",
+    "ipa": "/dɪsˈɪntrəstɪd/",
+    "m": "(adj) khách quan, vô tư (≠ uninterested: không quan tâm)",
+    "ex": "We need a disinterested third party.",
+    "exVi": "Chúng ta cần một bên thứ ba khách quan.",
+    "lv": 3
+   },
+   {
+    "w": "uninterested",
+    "ipa": "/ʌnˈɪntrəstɪd/",
+    "m": "(adj) không quan tâm",
+    "ex": "Customers seemed uninterested in the offer.",
+    "exVi": "Khách hàng có vẻ không quan tâm ưu đãi.",
+    "lv": 2
+   },
+   {
+    "w": "averse",
+    "ipa": "/əˈvɜːrs/",
+    "m": "(adj) không thích, ngại (averse to) (≠ adverse: bất lợi)",
+    "ex": "The CEO is averse to taking risks.",
+    "exVi": "CEO ngại rủi ro.",
+    "lv": 3
+   },
+   {
+    "w": "adverse",
+    "ipa": "/ædˈvɜːrs/",
+    "m": "(adj) bất lợi",
+    "ex": "Adverse weather delayed the flight.",
+    "exVi": "Thời tiết xấu làm chậm chuyến bay.",
+    "lv": 3
+   },
+   {
+    "w": "precedent",
+    "ipa": "/ˈpresɪdənt/",
+    "m": "(n) tiền lệ",
+    "ex": "The ruling set a precedent.",
+    "exVi": "Phán quyết tạo ra tiền lệ.",
+    "lv": 3
+   },
+   {
+    "w": "comprise",
+    "ipa": "/kəmˈpraɪz/",
+    "m": "(v) bao gồm (≠ compose: cấu thành – be composed of)",
+    "ex": "The board comprises nine members.",
+    "exVi": "Hội đồng gồm chín thành viên.",
+    "lv": 3
+   },
+   {
+    "w": "compose",
+    "ipa": "/kəmˈpoʊz/",
+    "m": "(v) soạn; cấu thành (be composed of)",
+    "ex": "The team is composed of five engineers.",
+    "exVi": "Nhóm gồm năm kỹ sư.",
+    "lv": 2
+   },
+   {
+    "w": "explicit",
+    "ipa": "/ɪkˈsplɪsɪt/",
+    "m": "(adj) rõ ràng, minh bạch",
+    "ex": "The contract gives explicit instructions.",
+    "exVi": "Hợp đồng đưa ra hướng dẫn rõ ràng.",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Công nhân đội mũ bảo hộ đang đi bộ quanh một công trường xây dựng.",
+    "q": "",
+    "opts": [
+     "Workers are walking around a construction site.",
+     "Workers are sitting in a cafeteria.",
+     "A building is being demolished.",
+     "A crane is lying on the ground."
+    ],
+    "ans": 0,
+    "trans": "(A) Workers are walking around a construction site.\n(B) Workers are sitting in a cafeteria.\n(C) A building is being demolished.\n(D) A crane is lying on the ground.",
+    "vi": "Mô tả đúng nơi chốn + hành động.",
+    "lv": 1
+   },
+   {
+    "part": 2,
+    "q": "Do you accept credit cards?",
+    "opts": [
+     "All major cards except one.",
+     "Yes, the exception.",
+     "It's acceptable to me."
+    ],
+    "ans": 0,
+    "trans": "Do you accept credit cards?\n(A) All major cards except one.\n(B) Yes, the exception.\n(C) It's acceptable to me.",
+    "vi": "Trả lời gián tiếp (mọi thẻ trừ một loại). Bẫy: exception/acceptable.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Is the trade fair held every year?",
+    "opts": [
+     "Next to the hall.",
+     "No, it's biennial.",
+     "Fair prices, I agree."
+    ],
+    "ans": 1,
+    "trans": "Is the trade fair held every year?\n(A) Next to the hall.\n(B) No, it's biennial.\n(C) Fair prices, I agree.",
+    "vi": "biennial = hai năm một lần. Bẫy: fair.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the man add to the contract?",
+    "opts": [
+     "A schedule",
+     "A signature page",
+     "A map",
+     "A price list"
+    ],
+    "ans": 0,
+    "trans": "W: The client wants explicit details about delivery dates in the contract.\nM: That's reasonable. I'll add a schedule as an appendix.\nW: Good. Then we can send it for signing tomorrow.",
+    "vi": "'I'll add a schedule as an appendix'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the man suggest?",
+    "opts": [
+     "Offering rewards",
+     "Getting help to redesign the survey",
+     "Canceling the survey",
+     "Sending it again"
+    ],
+    "ans": 1,
+    "trans": "M: The survey didn't elicit much useful feedback.\nW: Maybe the questions were too general.\nM: Let's ask a consultant to help us redesign it.",
+    "vi": "'ask a consultant to help us redesign it'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Why will the inspection be postponed?",
+    "opts": [
+     "The site is closed.",
+     "The inspectors are sick.",
+     "Equipment is missing.",
+     "Bad weather is expected."
+    ],
+    "ans": 3,
+    "trans": "W: Adverse weather is expected along the coast tomorrow.\nM: Should we postpone the site inspection?\nW: Yes, let's move it to Thursday and inform the inspectors.",
+    "vi": "'Adverse weather is expected'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "How often is the meeting held?",
+    "opts": [
+     "Twice a year",
+     "Every two years",
+     "Monthly",
+     "Once a year"
+    ],
+    "ans": 0,
+    "trans": "M: Welcome to the biannual meeting of the Harbor Business Association.\nM: Our association comprises over 200 local companies.\nM: Today, we'll discuss the city's proposal to build a new ferry terminal.\nM: Before we begin, please sign the attendance sheet at the entrance.",
+    "vi": "biannual = hai lần một năm.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What are listeners asked to do?",
+    "opts": [
+     "Pay dues",
+     "Vote on a proposal",
+     "Introduce themselves",
+     "Sign an attendance sheet"
+    ],
+    "ans": 3,
+    "trans": "M: Welcome to the biannual meeting of the Harbor Business Association.\nM: Our association comprises over 200 local companies.\nM: Today, we'll discuss the city's proposal to build a new ferry terminal.\nM: Before we begin, please sign the attendance sheet at the entrance.",
+    "vi": "'sign the attendance sheet'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker ask the listener to remove?",
+    "opts": [
+     "A salary figure",
+     "A start date",
+     "The candidate's address",
+     "A signature"
+    ],
+    "ans": 0,
+    "trans": "W: Hi, this is Karen from legal.\nW: Before you send the job offer to the candidate, please remove the salary figure from the e-mail.\nW: Our policy is to be discreet about compensation, so we only include it in the sealed letter.\nW: The envelope should be marked confidential.",
+    "vi": "'remove the salary figure from the e-mail'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "How should the envelope be marked?",
+    "opts": [
+     "Fragile",
+     "Confidential",
+     "Urgent",
+     "Personal"
+    ],
+    "ans": 1,
+    "trans": "W: Hi, this is Karen from legal.\nW: Before you send the job offer to the candidate, please remove the salary figure from the e-mail.\nW: Our policy is to be discreet about compensation, so we only include it in the sealed letter.\nW: The envelope should be marked confidential.",
+    "vi": "'marked confidential'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "The committee ______ seven members from different departments.",
+    "opts": [
+     "is comprised",
+     "composes",
+     "comprises of",
+     "comprises"
+    ],
+    "ans": 3,
+    "exp": "comprise + tân ngữ trực tiếp (không 'of'). Bẫy: comprises of.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "All employees ______ part-time staff must attend the training.",
+    "opts": [
+     "expect",
+     "accept",
+     "excepting to",
+     "except"
+    ],
+    "ans": 3,
+    "exp": "except = ngoại trừ.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The report ______ three studies to support its conclusions.",
+    "opts": [
+     "sites",
+     "seats",
+     "sights",
+     "cites"
+    ],
+    "ans": 3,
+    "exp": "cite = trích dẫn.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Please be ______ when discussing the merger in public.",
+    "opts": [
+     "discrete",
+     "discreet",
+     "discreetly",
+     "discretion"
+    ],
+    "ans": 1,
+    "exp": "discreet = kín đáo.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The new policy is likely to have an ______ effect on small businesses.",
+    "opts": [
+     "adverse",
+     "averse",
+     "adversely",
+     "adversity"
+    ],
+    "ans": 0,
+    "exp": "adverse effect = tác động bất lợi.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The interview was designed to ______ honest answers from candidates.",
+    "opts": [
+     "illicit",
+     "solicit for",
+     "elicit",
+     "explicit"
+    ],
+    "ans": 2,
+    "exp": "elicit = khơi gợi.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The contract provides ______ instructions for returning goods.",
+    "opts": [
+     "implicit to",
+     "explicitly",
+     "explicate",
+     "explicit"
+    ],
+    "ans": 3,
+    "exp": "Trước N → tính từ.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "A ______ party will review the dispute.",
+    "opts": [
+     "uninterested",
+     "disinterest",
+     "interesting",
+     "disinterested"
+    ],
+    "ans": 3,
+    "exp": "disinterested = khách quan.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The decision sets an important ______ for future cases.",
+    "opts": [
+     "preceding",
+     "precedent",
+     "president",
+     "precedence"
+    ],
+    "ans": 1,
+    "exp": "set a precedent.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Sales are expected to rise ______ the holiday season.",
+    "opts": [
+     "during",
+     "as",
+     "when",
+     "while"
+    ],
+    "ans": 0,
+    "exp": "during + N.",
+    "lv": 1,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Many investors are ______ to high-risk projects.",
+    "opts": [
+     "aversion",
+     "adverse",
+     "adversely",
+     "averse"
+    ],
+    "ans": 3,
+    "exp": "be averse to = ngại, không thích.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "Dear Applicant,\n\nThank you for applying to the Westfield Leadership Program. Your application has been [1] by our committee. [2], we are pleased to invite you to an interview on March 12. The interview panel [3] of three senior managers. [4].\n\nSincerely,\nProgram Office",
+    "blank": 1,
+    "q": "Your application has been ______ by our committee.",
+    "opts": [
+     "review",
+     "reviewer",
+     "reviewing",
+     "reviewed"
+    ],
+    "ans": 3,
+    "exp": "Bị động HTHT: has been V3.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Applicant,\n\nThank you for applying to the Westfield Leadership Program. Your application has been [1] by our committee. [2], we are pleased to invite you to an interview on March 12. The interview panel [3] of three senior managers. [4].\n\nSincerely,\nProgram Office",
+    "blank": 2,
+    "q": "______, we are pleased to invite you to an interview.",
+    "opts": [
+     "Instead",
+     "However",
+     "As a result",
+     "Otherwise"
+    ],
+    "ans": 2,
+    "exp": "Kết quả của việc xem xét → As a result.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Applicant,\n\nThank you for applying to the Westfield Leadership Program. Your application has been [1] by our committee. [2], we are pleased to invite you to an interview on March 12. The interview panel [3] of three senior managers. [4].\n\nSincerely,\nProgram Office",
+    "blank": 3,
+    "q": "The interview panel ______ of three senior managers.",
+    "opts": [
+     "contains",
+     "includes",
+     "consists",
+     "comprises"
+    ],
+    "ans": 2,
+    "exp": "consist of = gồm. comprises/includes/contains không đi với of. Bẫy 850+: comprise of (sai).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Applicant,\n\nThank you for applying to the Westfield Leadership Program. Your application has been [1] by our committee. [2], we are pleased to invite you to an interview on March 12. The interview panel [3] of three senior managers. [4].\n\nSincerely,\nProgram Office",
+    "blank": 4,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [4].",
+    "opts": [
+     "Unfortunately, your application was not successful.",
+     "The program has been canceled.",
+     "Please confirm your attendance by replying to this e-mail.",
+     "Applications are no longer accepted."
+    ],
+    "ans": 2,
+    "exp": "Thư mời phỏng vấn → yêu cầu xác nhận. Các câu khác mâu thuẫn.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn đôi: Thông báo + E-mail",
+   "title": "Tuần 51 · Public hearing",
+   "text": "[Văn bản 1: Thông báo] City Council public hearing\nCITY OF RIVERTON — PUBLIC HEARING\nThe City Council will hold a public hearing on the proposed bike lane project on Elm Avenue.\nDate: Tuesday, May 14, 6:30 P.M. · Place: City Hall, Room 2\nResidents may speak for up to three minutes each. To speak, register online by May 10. Written comments may also be sent to council@riverton.gov until May 13.\n\n[Văn bản 2: E-mail] Comment on bike lanes\nFrom: Grace Lin, owner, Lin's Bakery (Elm Avenue)\nTo: council@riverton.gov\nDate: May 12\n\nDear Council Members,\n\nI fully support safer streets, but I am concerned about the plan to remove all parking spaces on Elm Avenue. Most of my customers drive, and losing parking could have an adverse effect on local shops. I would suggest keeping parking on one side of the street.\n\nI will be unable to attend the hearing, as I work evenings.\n\nGrace Lin",
+   "qs": [
+    {
+     "q": "What is the purpose of the notice?",
+     "opts": [
+      "To close Elm Avenue",
+      "To announce a public hearing",
+      "To elect council members",
+      "To open a bike lane"
+     ],
+     "ans": 1,
+     "exp": "Thông báo phiên điều trần công khai.",
+     "lv": 1
+    },
+    {
+     "q": "What concern does Ms. Lin raise?",
+     "opts": [
+      "The hearing is too short.",
+      "Loss of parking may hurt businesses.",
+      "Bike lanes are too expensive.",
+      "Her bakery will close."
+     ],
+     "ans": 1,
+     "exp": "'losing parking could have an adverse effect on local shops'.",
+     "lv": 2
+    },
+    {
+     "q": "Why did Ms. Lin choose to send a written comment?",
+     "opts": [
+      "She dislikes public speaking.",
+      "She cannot attend the evening hearing.",
+      "The hearing was canceled.",
+      "She missed the e-mail deadline."
+     ],
+     "ans": 1,
+     "exp": "Liên kết: phiên 6:30 tối (VB1) + bà làm buổi tối (VB2).",
+     "lv": 3
+    },
+    {
+     "q": "What is suggested about Ms. Lin's e-mail?",
+     "opts": [
+      "It was sent before the deadline.",
+      "It was sent too late.",
+      "It requests a meeting.",
+      "It was sent to the wrong address."
+     ],
+     "ans": 0,
+     "exp": "Gửi 12/5, hạn 13/5 → kịp hạn (liên kết).",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông báo",
+     "title": "City Council public hearing",
+     "text": "CITY OF RIVERTON — PUBLIC HEARING\nThe City Council will hold a public hearing on the proposed bike lane project on Elm Avenue.\nDate: Tuesday, May 14, 6:30 P.M. · Place: City Hall, Room 2\nResidents may speak for up to three minutes each. To speak, register online by May 10. Written comments may also be sent to council@riverton.gov until May 13."
+    },
+    {
+     "type": "E-mail",
+     "title": "Comment on bike lanes",
+     "text": "From: Grace Lin, owner, Lin's Bakery (Elm Avenue)\nTo: council@riverton.gov\nDate: May 12\n\nDear Council Members,\n\nI fully support safer streets, but I am concerned about the plan to remove all parking spaces on Elm Avenue. Most of my customers drive, and losing parking could have an adverse effect on local shops. I would suggest keeping parking on one side of the street.\n\nI will be unable to attend the hearing, as I work evenings.\n\nGrace Lin"
+    }
+   ]
+  }
+ },
+ {
+  "week": 52,
+  "level": "800-850+ (Tổng ôn)",
+  "topic": "Đề về đích 850+ – Từ vựng đắt giá",
+  "grammarTopic": "Part 5–6 tốc độ (tổng hợp 850+)",
+  "vocab": [
+   {
+    "w": "indispensable",
+    "ipa": "/ˌɪndɪˈspensəbl/",
+    "m": "(adj) không thể thiếu",
+    "ex": "Ms. Kato has become indispensable to the team.",
+    "exVi": "Cô Kato trở nên không thể thiếu với nhóm.",
+    "lv": 3
+   },
+   {
+    "w": "imperative",
+    "ipa": "/ɪmˈperətɪv/",
+    "m": "(adj) cấp bách, bắt buộc (It is imperative that S + V nguyên mẫu)",
+    "ex": "It is imperative that the report be finished today.",
+    "exVi": "Bắt buộc báo cáo phải xong hôm nay.",
+    "lv": 3
+   },
+   {
+    "w": "discretion",
+    "ipa": "/dɪˈskreʃn/",
+    "m": "(n) quyền tự quyết; sự kín đáo",
+    "ex": "Bonuses are paid at the manager's discretion.",
+    "exVi": "Thưởng được trả theo quyết định của quản lý.",
+    "lv": 3
+   },
+   {
+    "w": "prerequisite",
+    "ipa": "/ˌpriːˈrekwəzɪt/",
+    "m": "(n) điều kiện tiên quyết",
+    "ex": "A degree is a prerequisite for the job.",
+    "exVi": "Bằng đại học là điều kiện tiên quyết.",
+    "lv": 3
+   },
+   {
+    "w": "adjacent",
+    "ipa": "/əˈdʒeɪsnt/",
+    "m": "(adj) liền kề (adjacent to)",
+    "ex": "The parking lot is adjacent to the building.",
+    "exVi": "Bãi đỗ xe nằm sát tòa nhà.",
+    "lv": 3
+   },
+   {
+    "w": "ample",
+    "ipa": "/ˈæmpl/",
+    "m": "(adj) dồi dào, rộng rãi",
+    "ex": "There is ample space for 50 guests.",
+    "exVi": "Có đủ chỗ rộng rãi cho 50 khách.",
+    "lv": 3
+   },
+   {
+    "w": "commensurate",
+    "ipa": "/kəˈmenʃərət/",
+    "m": "(adj) tương xứng (commensurate with)",
+    "ex": "Salary will be commensurate with experience.",
+    "exVi": "Lương tương xứng với kinh nghiệm.",
+    "lv": 3
+   },
+   {
+    "w": "consecutive",
+    "ipa": "/kənˈsekjətɪv/",
+    "m": "(adj) liên tiếp",
+    "ex": "Sales rose for six consecutive months.",
+    "exVi": "Doanh số tăng sáu tháng liên tiếp.",
+    "lv": 3
+   },
+   {
+    "w": "conducive",
+    "ipa": "/kənˈduːsɪv/",
+    "m": "(adj) có lợi cho, tạo điều kiện (conducive to)",
+    "ex": "A quiet office is conducive to concentration.",
+    "exVi": "Văn phòng yên tĩnh giúp tập trung.",
+    "lv": 3
+   },
+   {
+    "w": "culminate",
+    "ipa": "/ˈkʌlmɪneɪt/",
+    "m": "(v) kết thúc bằng, đạt đỉnh điểm (culminate in)",
+    "ex": "The project culminated in a successful launch.",
+    "exVi": "Dự án kết thúc bằng buổi ra mắt thành công.",
+    "lv": 3
+   },
+   {
+    "w": "diligent",
+    "ipa": "/ˈdɪlɪdʒənt/",
+    "m": "(adj) cần mẫn, siêng năng",
+    "ex": "She is a diligent researcher.",
+    "exVi": "Cô ấy là nhà nghiên cứu cần mẫn.",
+    "lv": 3
+   },
+   {
+    "w": "inadvertently",
+    "ipa": "/ˌɪnədˈvɜːrtəntli/",
+    "m": "(adv) vô tình",
+    "ex": "The file was inadvertently deleted.",
+    "exVi": "Tệp bị vô tình xóa.",
+    "lv": 3
+   },
+   {
+    "w": "inaugural",
+    "ipa": "/ɪˈnɔːɡjərəl/",
+    "m": "(adj) đầu tiên, khai mạc",
+    "ex": "The inaugural conference will be held in May.",
+    "exVi": "Hội nghị đầu tiên sẽ diễn ra vào tháng 5.",
+    "lv": 3
+   },
+   {
+    "w": "lucrative",
+    "ipa": "/ˈluːkrətɪv/",
+    "m": "(adj) sinh lời cao",
+    "ex": "The contract proved highly lucrative.",
+    "exVi": "Hợp đồng hóa ra rất sinh lời.",
+    "lv": 3
+   },
+   {
+    "w": "meticulous",
+    "ipa": "/məˈtɪkjələs/",
+    "m": "(adj) tỉ mỉ, kỹ lưỡng",
+    "ex": "He keeps meticulous records.",
+    "exVi": "Anh ấy ghi chép rất tỉ mỉ.",
+    "lv": 3
+   },
+   {
+    "w": "pertinent",
+    "ipa": "/ˈpɜːrtnənt/",
+    "m": "(adj) thích đáng, liên quan",
+    "ex": "Please include all pertinent documents.",
+    "exVi": "Vui lòng kèm mọi tài liệu liên quan.",
+    "lv": 3
+   },
+   {
+    "w": "prominent",
+    "ipa": "/ˈprɑːmɪnənt/",
+    "m": "(adj) nổi bật, nổi tiếng",
+    "ex": "The logo is displayed in a prominent place.",
+    "exVi": "Logo được đặt ở vị trí nổi bật.",
+    "lv": 3
+   },
+   {
+    "w": "prudent",
+    "ipa": "/ˈpruːdnt/",
+    "m": "(adj) thận trọng, khôn ngoan",
+    "ex": "It would be prudent to wait.",
+    "exVi": "Chờ đợi sẽ là khôn ngoan.",
+    "lv": 3
+   },
+   {
+    "w": "scrutinize",
+    "ipa": "/ˈskruːtənaɪz/",
+    "m": "(v) xem xét kỹ lưỡng",
+    "ex": "Auditors scrutinized every expense.",
+    "exVi": "Kiểm toán viên soi xét từng khoản chi.",
+    "lv": 3
+   },
+   {
+    "w": "stringent",
+    "ipa": "/ˈstrɪndʒənt/",
+    "m": "(adj) nghiêm ngặt",
+    "ex": "The factory meets stringent safety standards.",
+    "exVi": "Nhà máy đáp ứng chuẩn an toàn nghiêm ngặt.",
+    "lv": 3
+   },
+   {
+    "w": "subsequent",
+    "ipa": "/ˈsʌbsɪkwənt/",
+    "m": "(adj) tiếp theo, sau đó (subsequent to)",
+    "ex": "Subsequent meetings were held online.",
+    "exVi": "Các cuộc họp sau đó diễn ra trực tuyến.",
+    "lv": 3
+   },
+   {
+    "w": "unanimous",
+    "ipa": "/juˈnænɪməs/",
+    "m": "(adj) nhất trí hoàn toàn",
+    "ex": "The board reached a unanimous decision.",
+    "exVi": "Hội đồng nhất trí hoàn toàn.",
+    "lv": 3
+   },
+   {
+    "w": "unforeseen",
+    "ipa": "/ˌʌnfɔːrˈsiːn/",
+    "m": "(adj) không lường trước",
+    "ex": "Due to unforeseen circumstances, the event is canceled.",
+    "exVi": "Do tình huống bất ngờ, sự kiện bị hủy.",
+    "lv": 3
+   },
+   {
+    "w": "versatile",
+    "ipa": "/ˈvɜːrsətl/",
+    "m": "(adj) đa năng, linh hoạt",
+    "ex": "This versatile printer also scans and copies.",
+    "exVi": "Máy in đa năng này còn quét và sao chụp.",
+    "lv": 3
+   },
+   {
+    "w": "viable",
+    "ipa": "/ˈvaɪəbl/",
+    "m": "(adj) khả thi, có thể tồn tại",
+    "ex": "Is the plan financially viable?",
+    "exVi": "Kế hoạch có khả thi về tài chính không?",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 1,
+    "scene": "Hai người đang xem xét kỹ một bản vẽ trải trên bàn.",
+    "q": "",
+    "opts": [
+     "They're examining a drawing.",
+     "They're folding a map.",
+     "They're hanging a picture.",
+     "A drawing is being framed."
+    ],
+    "ans": 0,
+    "trans": "(A) They're examining a drawing.\n(B) They're folding a map.\n(C) They're hanging a picture.\n(D) A drawing is being framed.",
+    "vi": "Mô tả đúng hành động examining.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Was the board's decision unanimous?",
+    "opts": [
+     "Two members voted against it.",
+     "At the board meeting.",
+     "Yes, it's an anonymous survey."
+    ],
+    "ans": 0,
+    "trans": "Was the board's decision unanimous?\n(A) Two members voted against it.\n(B) At the board meeting.\n(C) Yes, it's an anonymous survey.",
+    "vi": "Trả lời gián tiếp (có 2 người phản đối → không nhất trí). Bẫy âm anonymous.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Shouldn't we scrutinize the contract before signing?",
+    "opts": [
+     "The scrutiny committee.",
+     "Our lawyer is reviewing it now.",
+     "I signed up already."
+    ],
+    "ans": 1,
+    "trans": "Shouldn't we scrutinize the contract before signing?\n(A) The scrutiny committee.\n(B) Our lawyer is reviewing it now.\n(C) I signed up already.",
+    "vi": "Câu phủ định → thông tin đang được xem xét. Bẫy: signed up; lặp gốc từ.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Paying for faster shipping",
+     "Canceling the project",
+     "Finding a new port",
+     "Informing the client today"
+    ],
+    "ans": 3,
+    "trans": "W: Due to unforeseen delays at the port, our materials won't arrive until next week.\nM: That puts the project behind schedule.\nW: It would be prudent to tell the client today rather than wait.",
+    "vi": "'tell the client today'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the man ask for?",
+    "opts": [
+     "A parking permit",
+     "A lease",
+     "A floor plan",
+     "A train schedule"
+    ],
+    "ans": 2,
+    "trans": "M: Is this office space adjacent to the train station?\nW: Yes, there's a direct walkway. And there's ample parking for visitors.\nM: Great. Can I see the floor plan?",
+    "vi": "'Can I see the floor plan?'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Who will confirm the salary?",
+    "opts": [
+     "The CEO",
+     "HR",
+     "The woman",
+     "The man's manager"
+    ],
+    "ans": 1,
+    "trans": "W: The salary for this position is commensurate with experience.\nM: I have eight years in the field. What range would that be?\nW: Probably between seventy and eighty thousand. HR will confirm after the interview.",
+    "vi": "'HR will confirm after the interview'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What is special about this summit?",
+    "opts": [
+     "It is the first one.",
+     "It is online.",
+     "It is free.",
+     "It is held every year."
+    ],
+    "ans": 0,
+    "trans": "M: Welcome to the inaugural Global Logistics Summit.\nM: Over the next three days, prominent leaders from forty countries will share their insights.\nM: The summit will culminate in a panel discussion on Friday afternoon.\nM: Please note that seating for the panel is limited, so register at the information desk.",
+    "vi": "inaugural = đầu tiên.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "Why should listeners register for the panel?",
+    "opts": [
+     "Seating is limited.",
+     "It costs extra.",
+     "It starts early.",
+     "It is held in another building."
+    ],
+    "ans": 0,
+    "trans": "M: Welcome to the inaugural Global Logistics Summit.\nM: Over the next three days, prominent leaders from forty countries will share their insights.\nM: The summit will culminate in a panel discussion on Friday afternoon.\nM: Please note that seating for the panel is limited, so register at the information desk.",
+    "vi": "'seating for the panel is limited'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What problem does the speaker mention?",
+    "opts": [
+     "Sales fell.",
+     "A backup failed.",
+     "A client complained.",
+     "She accidentally deleted a report."
+    ],
+    "ans": 3,
+    "trans": "W: Hi, Mr. Banks. It's Olivia from accounting.\nW: While updating the files, I inadvertently deleted last month's sales report.\nW: Fortunately, IT says it can be restored from the backup by tomorrow.\nW: I apologize, and I'll be more meticulous in the future.",
+    "vi": "'inadvertently deleted' = vô tình xóa.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "When will the file be restored?",
+    "opts": [
+     "It cannot be restored",
+     "Next week",
+     "Today",
+     "By tomorrow"
+    ],
+    "ans": 3,
+    "trans": "W: Hi, Mr. Banks. It's Olivia from accounting.\nW: While updating the files, I inadvertently deleted last month's sales report.\nW: Fortunately, IT says it can be restored from the backup by tomorrow.\nW: I apologize, and I'll be more meticulous in the future.",
+    "vi": "'restored from the backup by tomorrow'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "It is imperative that every employee ______ the safety training.",
+    "opts": [
+     "complete",
+     "will complete",
+     "completed",
+     "completes"
+    ],
+    "ans": 0,
+    "exp": "It is imperative that S + V nguyên mẫu (giả định cách).",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Salary will be ______ with the candidate's qualifications.",
+    "opts": [
+     "commensurate",
+     "consecutive",
+     "compatible to",
+     "conducive"
+    ],
+    "ans": 0,
+    "exp": "commensurate with = tương xứng với.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The quiet environment is ______ to productive work.",
+    "opts": [
+     "conducted",
+     "conducive",
+     "conduct",
+     "conductive"
+    ],
+    "ans": 1,
+    "exp": "conducive to = có lợi cho. Bẫy: conductive (dẫn điện).",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The firm reported profits for the fifth ______ quarter.",
+    "opts": [
+     "consequent",
+     "consecutively",
+     "consensus",
+     "consecutive"
+    ],
+    "ans": 3,
+    "exp": "Trước danh từ → consecutive.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The negotiations ______ in a lucrative agreement.",
+    "opts": [
+     "led",
+     "resulted from",
+     "concluded with",
+     "culminated"
+    ],
+    "ans": 3,
+    "exp": "culminate in = kết thúc bằng.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The board approved the plan by a ______ vote.",
+    "opts": [
+     "unanimously",
+     "unity",
+     "unanimous",
+     "anonymous"
+    ],
+    "ans": 2,
+    "exp": "unanimous vote = bỏ phiếu nhất trí.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "______ to the merger, several managers left the company.",
+    "opts": [
+     "Subsequent",
+     "Following to",
+     "Subsequently",
+     "Consequent"
+    ],
+    "ans": 0,
+    "exp": "subsequent to = sau. Following không đi với to.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Ms. Reyes reviewed the contract ______, line by line.",
+    "opts": [
+     "meticulous",
+     "meticulously",
+     "meticulosity",
+     "meticulousness"
+    ],
+    "ans": 1,
+    "exp": "Bổ nghĩa động từ → trạng từ.",
+    "lv": 2,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "The factory must meet ______ environmental regulations.",
+    "opts": [
+     "stringency",
+     "stringent",
+     "astringent",
+     "stringently"
+    ],
+    "ans": 1,
+    "exp": "stringent regulations.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Only information ______ to the investigation should be included.",
+    "opts": [
+     "pertain",
+     "pertinently",
+     "pertinence",
+     "pertinent"
+    ],
+    "ans": 3,
+    "exp": "information (that is) pertinent to = thông tin liên quan đến → tính từ đứng sau danh từ.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 5,
+    "q": "Not until the auditors had scrutinized the accounts ______ the merger approved.",
+    "opts": [
+     "it was",
+     "was",
+     "had",
+     "did"
+    ],
+    "ans": 1,
+    "exp": "Not until … + đảo ngữ mệnh đề chính: was the merger approved.",
+    "lv": 3,
+    "time": 15
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Lena Hart, CEO\n\nI am delighted to announce that our company has been named Employer of the Year for the third [1] year. This achievement would not have been possible without your [2] work. [3]. To celebrate, the office will close at noon on Friday, and lunch will be [4] at the Grand Hotel.\n\nThank you all.",
+    "blank": 1,
+    "q": "our company has been named Employer of the Year for the third ______ year.",
+    "opts": [
+     "consensus",
+     "consecutive",
+     "consecutively",
+     "consequent"
+    ],
+    "ans": 1,
+    "exp": "third consecutive year = năm thứ ba liên tiếp.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Lena Hart, CEO\n\nI am delighted to announce that our company has been named Employer of the Year for the third [1] year. This achievement would not have been possible without your [2] work. [3]. To celebrate, the office will close at noon on Friday, and lunch will be [4] at the Grand Hotel.\n\nThank you all.",
+    "blank": 2,
+    "q": "This achievement would not have been possible without your ______ work.",
+    "opts": [
+     "diligently",
+     "diligences",
+     "diligent",
+     "diligence"
+    ],
+    "ans": 2,
+    "exp": "Trước danh từ 'work' → tính từ.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Lena Hart, CEO\n\nI am delighted to announce that our company has been named Employer of the Year for the third [1] year. This achievement would not have been possible without your [2] work. [3]. To celebrate, the office will close at noon on Friday, and lunch will be [4] at the Grand Hotel.\n\nThank you all.",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "The award ceremony was canceled.",
+     "Several employees have resigned this month.",
+     "Our office will move to a new city next year.",
+     "The judges praised in particular our training and mentoring programs."
+    ],
+    "ans": 3,
+    "exp": "Bổ sung chi tiết về giải thưởng → mạch lạc. Loại các câu mâu thuẫn hoặc lạc đề.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Staff\nFrom: Lena Hart, CEO\n\nI am delighted to announce that our company has been named Employer of the Year for the third [1] year. This achievement would not have been possible without your [2] work. [3]. To celebrate, the office will close at noon on Friday, and lunch will be [4] at the Grand Hotel.\n\nThank you all.",
+    "blank": 4,
+    "q": "lunch will be ______ at the Grand Hotel.",
+    "opts": [
+     "server",
+     "served",
+     "serve",
+     "serving"
+    ],
+    "ans": 1,
+    "exp": "Bị động will be V3.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Tin tuyển dụng + E-mail + E-mail",
+   "title": "Tuần 52 · Vertex Capital",
+   "text": "[Văn bản 1: Tin tuyển dụng] Senior Analyst\nVERTEX CAPITAL — SENIOR FINANCIAL ANALYST\nLocation: Singapore (relocation support available)\nPrerequisites: at least five years of experience in financial analysis; CFA certification.\nDesirable: fluency in Mandarin.\nSalary commensurate with experience. Applications close June 15. Interviews will be held in the week of June 24.\n\n[Văn bản 2: E-mail] Application\nFrom: Daniel Kim\nTo: careers@vertexcapital.com\nDate: June 10\n\nDear Hiring Team,\n\nI am applying for the Senior Financial Analyst position. I have worked as a financial analyst in Seoul for six years and hold the CFA certification. I speak Korean, English, and basic Mandarin.\n\nPlease note that I will be traveling from June 22 to June 26 but am available for a video interview during that period.\n\nDaniel Kim\n\n[Văn bản 3: E-mail] Interview invitation\nFrom: Vertex Capital HR\nTo: Daniel Kim\nDate: June 18\n\nDear Mr. Kim,\n\nThank you for your application. We would like to invite you to an interview. Since all final-round interviews are conducted in person at our Singapore office, could you suggest a date in the week following your trip? We will cover your travel costs.\n\nVertex Capital HR",
+   "qs": [
+    {
+     "q": "What is a prerequisite for the position?",
+     "opts": [
+      "Living in Singapore",
+      "Fluency in Mandarin",
+      "CFA certification",
+      "A master's degree"
+     ],
+     "ans": 2,
+     "exp": "Prerequisites: 5 năm kinh nghiệm + CFA.",
+     "lv": 2
+    },
+    {
+     "q": "What is indicated about Mr. Kim?",
+     "opts": [
+      "He has three years of experience.",
+      "He is fluent in Mandarin.",
+      "He works in Singapore.",
+      "He meets the required qualifications."
+     ],
+     "ans": 3,
+     "exp": "6 năm kinh nghiệm + có CFA → đạt điều kiện bắt buộc.",
+     "lv": 3
+    },
+    {
+     "q": "Why can't Mr. Kim be interviewed by video?",
+     "opts": [
+      "He missed the deadline.",
+      "Final interviews must be in person.",
+      "He is not a finalist.",
+      "His internet is unreliable."
+     ],
+     "ans": 1,
+     "exp": "'all final-round interviews are conducted in person'.",
+     "lv": 2
+    },
+    {
+     "q": "When will Mr. Kim's interview most likely take place?",
+     "opts": [
+      "The week of June 24",
+      "Before June 15",
+      "On June 22",
+      "The week of June 29"
+     ],
+     "ans": 3,
+     "exp": "Liên kết: chuyến đi 22–26/6 (VB2) + phỏng vấn vào 'tuần sau chuyến đi' (VB3) → tuần bắt đầu 29/6 (muộn hơn tuần 24/6 ở VB1).",
+     "lv": 3
+    },
+    {
+     "q": "What does Vertex Capital offer Mr. Kim?",
+     "opts": [
+      "A higher salary",
+      "A signing bonus",
+      "To pay for his travel",
+      "A job without an interview"
+     ],
+     "ans": 2,
+     "exp": "'We will cover your travel costs'.",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Tin tuyển dụng",
+     "title": "Senior Analyst",
+     "text": "VERTEX CAPITAL — SENIOR FINANCIAL ANALYST\nLocation: Singapore (relocation support available)\nPrerequisites: at least five years of experience in financial analysis; CFA certification.\nDesirable: fluency in Mandarin.\nSalary commensurate with experience. Applications close June 15. Interviews will be held in the week of June 24."
+    },
+    {
+     "type": "E-mail",
+     "title": "Application",
+     "text": "From: Daniel Kim\nTo: careers@vertexcapital.com\nDate: June 10\n\nDear Hiring Team,\n\nI am applying for the Senior Financial Analyst position. I have worked as a financial analyst in Seoul for six years and hold the CFA certification. I speak Korean, English, and basic Mandarin.\n\nPlease note that I will be traveling from June 22 to June 26 but am available for a video interview during that period.\n\nDaniel Kim"
+    },
+    {
+     "type": "E-mail",
+     "title": "Interview invitation",
+     "text": "From: Vertex Capital HR\nTo: Daniel Kim\nDate: June 18\n\nDear Mr. Kim,\n\nThank you for your application. We would like to invite you to an interview. Since all final-round interviews are conducted in person at our Singapore office, could you suggest a date in the week following your trip? We will cover your travel costs.\n\nVertex Capital HR"
+    }
+   ]
+  }
+ }
+]
