@@ -1,0 +1,5175 @@
+[
+ {
+  "week": 37,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Sáp nhập & Mua lại (M&A)",
+  "grammarTopic": "Phân biệt từ dễ gây nhầm lẫn",
+  "vocab": [
+   {
+    "w": "acquire",
+    "ipa": "/əˈkwaɪər/",
+    "m": "(v) mua lại (công ty); đạt được",
+    "ex": "Delta Corp. acquired a small software firm.",
+    "exVi": "Delta Corp. đã mua lại một công ty phần mềm nhỏ.",
+    "lv": 2
+   },
+   {
+    "w": "acquirer",
+    "ipa": "/əˈkwaɪərər/",
+    "m": "(n) bên mua lại",
+    "ex": "The acquirer will keep the current management team.",
+    "exVi": "Bên mua lại sẽ giữ nguyên ban điều hành hiện tại.",
+    "lv": 3
+   },
+   {
+    "w": "takeover",
+    "ipa": "/ˈteɪkoʊvər/",
+    "m": "(n) sự thâu tóm",
+    "ex": "The board rejected the takeover offer.",
+    "exVi": "Hội đồng quản trị bác bỏ đề nghị thâu tóm.",
+    "lv": 2
+   },
+   {
+    "w": "due diligence",
+    "ipa": "/duː ˈdɪlɪdʒəns/",
+    "m": "(n) thẩm định (trước giao dịch)",
+    "ex": "Due diligence will take about six weeks.",
+    "exVi": "Thẩm định sẽ mất khoảng sáu tuần.",
+    "lv": 3
+   },
+   {
+    "w": "valuation",
+    "ipa": "/ˌvæljuˈeɪʃn/",
+    "m": "(n) sự định giá",
+    "ex": "The company's valuation rose to $2 billion.",
+    "exVi": "Định giá công ty tăng lên 2 tỷ đô.",
+    "lv": 3
+   },
+   {
+    "w": "divest",
+    "ipa": "/daɪˈvest/",
+    "m": "(v) thoái vốn, bán bớt (mảng kinh doanh)",
+    "ex": "The group plans to divest its hotel business.",
+    "exVi": "Tập đoàn dự định bán mảng khách sạn.",
+    "lv": 3
+   },
+   {
+    "w": "consolidate",
+    "ipa": "/kənˈsɑːlɪdeɪt/",
+    "m": "(v) hợp nhất, củng cố",
+    "ex": "The two offices will be consolidated into one.",
+    "exVi": "Hai văn phòng sẽ được gộp làm một.",
+    "lv": 3
+   },
+   {
+    "w": "synergy",
+    "ipa": "/ˈsɪnərdʒi/",
+    "m": "(n) sức mạnh cộng hưởng",
+    "ex": "The merger will create synergies in marketing.",
+    "exVi": "Vụ sáp nhập sẽ tạo cộng hưởng trong tiếp thị.",
+    "lv": 3
+   },
+   {
+    "w": "hostile bid",
+    "ipa": "/ˈhɑːstl bɪd/",
+    "m": "(n) đề nghị thâu tóm thù địch",
+    "ex": "Rexon launched a hostile bid for its rival.",
+    "exVi": "Rexon tung đề nghị thâu tóm thù địch đối thủ.",
+    "lv": 3
+   },
+   {
+    "w": "subsidiary",
+    "ipa": "/səbˈsɪdieri/",
+    "m": "(n) công ty con",
+    "ex": "The firm has subsidiaries in six countries.",
+    "exVi": "Công ty có công ty con ở sáu nước.",
+    "lv": 2
+   },
+   {
+    "w": "parent company",
+    "ipa": "/ˈperənt ˈkʌmpəni/",
+    "m": "(n) công ty mẹ",
+    "ex": "Its parent company is based in Germany.",
+    "exVi": "Công ty mẹ của nó đặt tại Đức.",
+    "lv": 2
+   },
+   {
+    "w": "conglomerate",
+    "ipa": "/kənˈɡlɑːmərət/",
+    "m": "(n) tập đoàn đa ngành",
+    "ex": "The conglomerate owns banks, hotels, and airlines.",
+    "exVi": "Tập đoàn sở hữu ngân hàng, khách sạn và hãng bay.",
+    "lv": 3
+   },
+   {
+    "w": "integration",
+    "ipa": "/ˌɪntɪˈɡreɪʃn/",
+    "m": "(n) sự hợp nhất, tích hợp",
+    "ex": "The integration of the two IT systems took a year.",
+    "exVi": "Việc hợp nhất hai hệ thống IT mất một năm.",
+    "lv": 3
+   },
+   {
+    "w": "antitrust",
+    "ipa": "/ˌæntiˈtrʌst/",
+    "m": "(adj) chống độc quyền",
+    "ex": "Antitrust regulators are reviewing the deal.",
+    "exVi": "Cơ quan chống độc quyền đang xem xét thương vụ.",
+    "lv": 3
+   },
+   {
+    "w": "regulatory approval",
+    "ipa": "/ˈreɡjələtɔːri əˈpruːvl/",
+    "m": "(n) sự chấp thuận của cơ quan quản lý",
+    "ex": "The merger still needs regulatory approval.",
+    "exVi": "Vụ sáp nhập vẫn cần cơ quan quản lý chấp thuận.",
+    "lv": 3
+   },
+   {
+    "w": "layoff",
+    "ipa": "/ˈleɪɔːf/",
+    "m": "(n) sự sa thải (cắt giảm)",
+    "ex": "The company announced no layoffs after the merger.",
+    "exVi": "Công ty tuyên bố không sa thải sau sáp nhập.",
+    "lv": 2
+   },
+   {
+    "w": "redundancy",
+    "ipa": "/rɪˈdʌndənsi/",
+    "m": "(n) sự dư thừa (nhân sự); cắt giảm",
+    "ex": "The merger may lead to some redundancies.",
+    "exVi": "Sáp nhập có thể dẫn tới cắt giảm một số vị trí.",
+    "lv": 3
+   },
+   {
+    "w": "joint venture",
+    "ipa": "/dʒɔɪnt ˈventʃər/",
+    "m": "(n) liên doanh",
+    "ex": "The two firms formed a joint venture in India.",
+    "exVi": "Hai công ty lập liên doanh tại Ấn Độ.",
+    "lv": 2
+   },
+   {
+    "w": "merge",
+    "ipa": "/mɜːrdʒ/",
+    "m": "(v) sáp nhập",
+    "ex": "The two banks will merge next year.",
+    "exVi": "Hai ngân hàng sẽ sáp nhập năm sau.",
+    "lv": 2
+   },
+   {
+    "w": "buyout",
+    "ipa": "/ˈbaɪaʊt/",
+    "m": "(n) việc mua đứt (cổ phần kiểm soát)",
+    "ex": "Managers led a buyout of the company.",
+    "exVi": "Ban quản lý dẫn đầu thương vụ mua lại công ty.",
+    "lv": 3
+   },
+   {
+    "w": "board of directors",
+    "ipa": "/bɔːrd əv dəˈrektərz/",
+    "m": "(n) hội đồng quản trị",
+    "ex": "The board of directors approved the deal.",
+    "exVi": "Hội đồng quản trị đã thông qua thương vụ.",
+    "lv": 2
+   },
+   {
+    "w": "letter of intent",
+    "ipa": "/ˈletər əv ɪnˈtent/",
+    "m": "(n) thư ý định",
+    "ex": "Both sides signed a letter of intent.",
+    "exVi": "Hai bên đã ký thư ý định.",
+    "lv": 3
+   },
+   {
+    "w": "definitive agreement",
+    "ipa": "/dɪˈfɪnətɪv əˈɡriːmənt/",
+    "m": "(n) thỏa thuận chính thức (cuối cùng)",
+    "ex": "A definitive agreement is expected next month.",
+    "exVi": "Thỏa thuận chính thức dự kiến ký tháng sau.",
+    "lv": 3
+   },
+   {
+    "w": "combined entity",
+    "ipa": "/kəmˈbaɪnd ˈentəti/",
+    "m": "(n) pháp nhân hợp nhất",
+    "ex": "The combined entity will have 9,000 employees.",
+    "exVi": "Pháp nhân hợp nhất sẽ có 9.000 nhân viên.",
+    "lv": 3
+   },
+   {
+    "w": "closing date",
+    "ipa": "/ˈkloʊzɪŋ deɪt/",
+    "m": "(n) ngày hoàn tất giao dịch",
+    "ex": "The closing date has been moved to June 30.",
+    "exVi": "Ngày hoàn tất giao dịch dời sang 30/6.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 2,
+    "q": "Has the merger been approved yet?",
+    "opts": [
+     "A proven approach.",
+     "Yes, I merged the two files.",
+     "The regulators are still reviewing it."
+    ],
+    "ans": 2,
+    "trans": "Has the merger been approved yet?\n(A) A proven approach.\n(B) Yes, I merged the two files.\n(C) The regulators are still reviewing it.",
+    "vi": "Trả lời gián tiếp 'vẫn đang xem xét' = chưa. Bẫy: (B) lặp từ 'merge' khác nghĩa; (A) âm gần 'approved/proven'.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Who will lead the integration team?",
+    "opts": [
+     "It hasn't been decided.",
+     "Into the meeting room.",
+     "Yes, the team leader."
+    ],
+    "ans": 0,
+    "trans": "Who will lead the integration team?\n(A) It hasn't been decided.\n(B) Into the meeting room.\n(C) Yes, the team leader.",
+    "vi": "Câu hỏi Who → 'chưa quyết định' là đáp án gián tiếp phổ biến. Bẫy: (C) trả lời Yes cho câu hỏi WH.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Why did the board reject the takeover offer?",
+    "opts": [
+     "Over the weekend.",
+     "They took it over there.",
+     "The price was too low."
+    ],
+    "ans": 2,
+    "trans": "Why did the board reject the takeover offer?\n(A) Over the weekend.\n(B) They took it over there.\n(C) The price was too low.",
+    "vi": "Why → lý do. Bẫy (B): 'took ... over' lặp âm 'takeover'.",
+    "lv": 2
+   },
+   {
+    "part": 2,
+    "q": "Shouldn't we wait for the due diligence report?",
+    "opts": [
+     "Weight limits apply.",
+     "Our lawyers say it isn't necessary.",
+     "It's due on Friday."
+    ],
+    "ans": 1,
+    "trans": "Shouldn't we wait for the due diligence report?\n(A) Weight limits apply.\n(B) Our lawyers say it isn't necessary.\n(C) It's due on Friday.",
+    "vi": "Câu hỏi phủ định → trả lời ý kiến. Bẫy (C): 'due' lặp từ; (A) 'weight' đồng âm 'wait'.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "When is the closing date for the acquisition?",
+    "opts": [
+     "It's been pushed back to July.",
+     "Near the main door.",
+     "Close the window, please."
+    ],
+    "ans": 0,
+    "trans": "When is the closing date for the acquisition?\n(A) It's been pushed back to July.\n(B) Near the main door.\n(C) Close the window, please.",
+    "vi": "When → mốc thời gian (bị lùi sang tháng 7). Bẫy: close/closing.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What is the man concerned about?",
+    "opts": [
+     "Lower salaries",
+     "A longer commute",
+     "A new office location",
+     "Job losses"
+    ],
+    "ans": 3,
+    "trans": "W: Did you hear that Norton Foods is going to acquire our company?\nM: Yes. I'm worried there might be layoffs.\nW: The CEO said in the e-mail that all current staff will keep their jobs.",
+    "vi": "'worried there might be layoffs' → mất việc. Paraphrase: layoffs = job losses.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What do board members want?",
+    "opts": [
+     "A delay of one year",
+     "A different partner",
+     "More information about costs",
+     "A new CEO"
+    ],
+    "ans": 2,
+    "trans": "M: The board of directors meets tomorrow to vote on the joint venture.\nW: Do you think they'll approve it?\nM: Most members support it, but they want more details on the costs first.",
+    "vi": "'want more details on the costs first'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What is causing the delay?",
+    "opts": [
+     "Bad weather",
+     "A legal dispute",
+     "An incompatible database format",
+     "A lack of staff"
+    ],
+    "ans": 2,
+    "trans": "W: The integration of our IT systems is taking longer than planned.\nM: How much longer?\nW: About two months. Their customer database uses a completely different format.",
+    "vi": "'uses a completely different format' → định dạng không tương thích.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Why does the parent company want to divest the division?",
+    "opts": [
+     "It was ordered by regulators.",
+     "It wants to focus on electronics.",
+     "It is moving overseas.",
+     "It is losing money."
+    ],
+    "ans": 1,
+    "trans": "M: I just read that our parent company plans to divest the furniture division.\nW: Really? That's our most profitable unit.\nM: Apparently, they want to focus on electronics.",
+    "vi": "'they want to focus on electronics'. Bẫy: phụ nữ nói đơn vị có lợi nhuận → loại 'losing money'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman tell the man to do?",
+    "opts": [
+     "Call the other company",
+     "Cancel the deal",
+     "Prepare a press release but wait to send it",
+     "Sign the agreement"
+    ],
+    "ans": 2,
+    "trans": "W: Have both companies signed the letter of intent?\nM: Yes, this morning. The definitive agreement should follow in about a month.\nW: Then let's prepare a press release, but don't send it until the final agreement is signed.",
+    "vi": "'prepare a press release, but don't send it until...'. Bẫy: chọn vội 'send'.",
+    "lv": 3
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "The merger will have a significant ______ on the company's share price.",
+    "opts": [
+     "effect",
+     "affection",
+     "affect",
+     "effective"
+    ],
+    "ans": 0,
+    "exp": "have an effect on (danh từ). affect là động từ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Ms. Ito was ______ promoted to head of integration after the merger.",
+    "opts": [
+     "late",
+     "latest",
+     "later",
+     "lately"
+    ],
+    "ans": 2,
+    "exp": "later = sau đó (thời điểm). lately = gần đây (dùng với HTHT). Bẫy cặp late/lately.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The two companies have worked ______ together to complete the deal.",
+    "opts": [
+     "closed",
+     "closely",
+     "close",
+     "closing"
+    ],
+    "ans": 1,
+    "exp": "closely = chặt chẽ. close (adv) = ở gần về khoảng cách.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The CEO has worked ______ to make the acquisition a success.",
+    "opts": [
+     "hardly",
+     "hardness",
+     "harden",
+     "hard"
+    ],
+    "ans": 3,
+    "exp": "hard (adv) = chăm chỉ; hardly = hầu như không. Bẫy cổ điển.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The board ______ the offer because the valuation was too low.",
+    "opts": [
+     "prevented",
+     "refused",
+     "denied",
+     "rejected"
+    ],
+    "ans": 3,
+    "exp": "reject an offer = bác bỏ đề nghị. refuse + to V; deny = phủ nhận.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The new shares will be distributed ______ the existing shareholders.",
+    "opts": [
+     "along",
+     "between",
+     "among",
+     "through"
+    ],
+    "ans": 2,
+    "exp": "among + nhóm >2 người; between + 2 đối tượng.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "______ company will have its own representative on the new board.",
+    "opts": [
+     "All",
+     "Every",
+     "Each",
+     "Both of"
+    ],
+    "ans": 2,
+    "exp": "Each + N số ít; 'its own' gợi ý từng cái riêng → Each. Every cũng + N số ít nhưng nhấn mạnh tổng thể; Both of cần 'the'.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Due diligence revealed ______ problems with the target's accounts.",
+    "opts": [
+     "a little",
+     "little",
+     "much",
+     "a few"
+    ],
+    "ans": 3,
+    "exp": "problems đếm được số nhiều → a few. little/much/a little + N không đếm được.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The acquisition was ______ more expensive than analysts had predicted.",
+    "opts": [
+     "much",
+     "many",
+     "very",
+     "so"
+    ],
+    "ans": 0,
+    "exp": "Nhấn mạnh so sánh hơn: much/far/a lot + more. 'very' không đứng trước so sánh hơn.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The regulators will ______ the merger if it reduces competition.",
+    "opts": [
+     "refrain",
+     "forbid from",
+     "prohibit",
+     "ban on"
+    ],
+    "ans": 2,
+    "exp": "prohibit + N trực tiếp. 'forbid from', 'ban on' sai cấu trúc ở vị trí này.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Neither the acquirer nor the target company ______ commented on the rumors.",
+    "opts": [
+     "have",
+     "has",
+     "were",
+     "are"
+    ],
+    "ans": 1,
+    "exp": "Neither A nor B → động từ chia theo B (the target company, số ít) → has.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The deal is expected to close ______ the end of the second quarter.",
+    "opts": [
+     "by",
+     "within",
+     "since",
+     "until"
+    ],
+    "ans": 0,
+    "exp": "by + mốc = trước/chậm nhất vào. until = kéo dài đến (cần động từ liên tục).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The combined entity will be ______ larger than any competitor.",
+    "opts": [
+     "considerate",
+     "considerable",
+     "consideration",
+     "considerably"
+    ],
+    "ans": 3,
+    "exp": "Bổ nghĩa cho tính từ so sánh 'larger' → trạng từ considerably.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Employees will be ______ of any changes to their contracts.",
+    "opts": [
+     "told about",
+     "informed",
+     "said",
+     "announced"
+    ],
+    "ans": 1,
+    "exp": "inform sb of sth → bị động be informed of. announce không nhận tân ngữ người.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The merger agreement was signed ______ months of negotiations.",
+    "opts": [
+     "during that",
+     "because",
+     "since then",
+     "following"
+    ],
+    "ans": 3,
+    "exp": "following = sau (giới từ) + N. because + mệnh đề.",
+    "lv": 3
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Thông cáo báo chí + E-mail nội bộ + Bài báo",
+   "title": "Tuần 37 · Harlan–Vista acquisition",
+   "text": "[Văn bản 1: Thông cáo báo chí] Harlan Tech to acquire Vista Data\nFOR IMMEDIATE RELEASE — March 4\n\nHarlan Tech Inc. announced today that it has signed a definitive agreement to acquire Vista Data, a cloud storage provider based in Austin, for $480 million. The deal is expected to close by June 30, subject to regulatory approval.\n\nVista Data will operate as a subsidiary of Harlan Tech and keep its current brand name for at least two years. Vista's founder, Carla Mendes, will join Harlan's board of directors.\n\n\"Together, we can offer customers a complete solution, from devices to data,\" said Harlan CEO Robert Lane.\n\n[Văn bản 2: E-mail nội bộ] What the acquisition means for you\nFrom: Carla Mendes\nTo: All Vista Data staff\nDate: March 4\n\nDear team,\n\nAs you have read, Harlan Tech will acquire Vista Data. I want to address your questions directly.\n\nFirst, there will be no layoffs as a result of this deal. Second, our Austin office will remain open. However, our customer support team will move into Harlan's support center, located just across the street, by the end of the year.\n\nI will hold an all-staff meeting on March 7 to answer your questions in person.\n\nCarla\n\n[Văn bản 3: Bài báo] Regulators delay tech deal\nTECH BUSINESS DAILY — June 20\n\nRegulators have asked for more information about Harlan Tech's planned purchase of Vista Data, delaying the deal by at least two months. Officials want to make sure that the combination will not reduce competition in the cloud storage market.\n\nBoth companies said they would cooperate fully. A Harlan spokesperson said the company remains \"confident that the deal will be approved.\"\n\nMeanwhile, Vista Data reported record sales of $95 million for the first half of the year.",
+   "qs": [
+    {
+     "q": "What is the purpose of the press release?",
+     "opts": [
+      "To introduce a new CEO",
+      "To advertise a product",
+      "To announce an acquisition",
+      "To report quarterly sales"
+     ],
+     "ans": 2,
+     "exp": "'signed a definitive agreement to acquire Vista Data'.",
+     "lv": 1
+    },
+    {
+     "q": "What is indicated about Ms. Mendes?",
+     "opts": [
+      "She wrote the newspaper article.",
+      "She will retire after the deal.",
+      "She works in Harlan's support center.",
+      "She will join Harlan's board."
+     ],
+     "ans": 3,
+     "exp": "Văn bản 1: 'will join Harlan's board of directors'.",
+     "lv": 2
+    },
+    {
+     "q": "What will happen to Vista's customer support team?",
+     "opts": [
+      "It will move to a nearby building.",
+      "It will relocate to another city.",
+      "It will be reduced.",
+      "It will be outsourced."
+     ],
+     "ans": 0,
+     "exp": "'move into Harlan's support center, located just across the street' → tòa nhà gần đó. Mẹo: across the street ≈ nearby.",
+     "lv": 3
+    },
+    {
+     "q": "According to the article, why has the deal been delayed?",
+     "opts": [
+      "Ms. Mendes objected.",
+      "Vista's sales fell.",
+      "Regulators need more information.",
+      "The price was renegotiated."
+     ],
+     "ans": 2,
+     "exp": "'Regulators have asked for more information'.",
+     "lv": 2
+    },
+    {
+     "q": "What can be concluded about the original closing date?",
+     "opts": [
+      "It will not be met.",
+      "It was moved earlier.",
+      "It was set by regulators.",
+      "It was June 4."
+     ],
+     "ans": 0,
+     "exp": "Liên kết VB1 (đóng trước 30/6) + VB3 (20/6: trì hoãn ít nhất 2 tháng) → không kịp hạn ban đầu.",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông cáo báo chí",
+     "title": "Harlan Tech to acquire Vista Data",
+     "text": "FOR IMMEDIATE RELEASE — March 4\n\nHarlan Tech Inc. announced today that it has signed a definitive agreement to acquire Vista Data, a cloud storage provider based in Austin, for $480 million. The deal is expected to close by June 30, subject to regulatory approval.\n\nVista Data will operate as a subsidiary of Harlan Tech and keep its current brand name for at least two years. Vista's founder, Carla Mendes, will join Harlan's board of directors.\n\n\"Together, we can offer customers a complete solution, from devices to data,\" said Harlan CEO Robert Lane."
+    },
+    {
+     "type": "E-mail nội bộ",
+     "title": "What the acquisition means for you",
+     "text": "From: Carla Mendes\nTo: All Vista Data staff\nDate: March 4\n\nDear team,\n\nAs you have read, Harlan Tech will acquire Vista Data. I want to address your questions directly.\n\nFirst, there will be no layoffs as a result of this deal. Second, our Austin office will remain open. However, our customer support team will move into Harlan's support center, located just across the street, by the end of the year.\n\nI will hold an all-staff meeting on March 7 to answer your questions in person.\n\nCarla"
+    },
+    {
+     "type": "Bài báo",
+     "title": "Regulators delay tech deal",
+     "text": "TECH BUSINESS DAILY — June 20\n\nRegulators have asked for more information about Harlan Tech's planned purchase of Vista Data, delaying the deal by at least two months. Officials want to make sure that the combination will not reduce competition in the cloud storage market.\n\nBoth companies said they would cooperate fully. A Harlan spokesperson said the company remains \"confident that the deal will be approved.\"\n\nMeanwhile, Vista Data reported record sales of $95 million for the first half of the year."
+    }
+   ]
+  }
+ },
+ {
+  "week": 38,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Kiểm toán & Tuân thủ",
+  "grammarTopic": "Part 6: Ngữ cảnh điền câu",
+  "vocab": [
+   {
+    "w": "audit trail",
+    "ipa": "/ˈɔːdɪt treɪl/",
+    "m": "(n) dấu vết kiểm toán (lịch sử ghi nhận)",
+    "ex": "Every change leaves an audit trail.",
+    "exVi": "Mỗi thay đổi đều để lại dấu vết kiểm toán.",
+    "lv": 3
+   },
+   {
+    "w": "internal control",
+    "ipa": "/ɪnˈtɜːrnl kənˈtroʊl/",
+    "m": "(n) kiểm soát nội bộ",
+    "ex": "Strong internal controls prevent errors.",
+    "exVi": "Kiểm soát nội bộ chặt giúp ngăn sai sót.",
+    "lv": 3
+   },
+   {
+    "w": "misstatement",
+    "ipa": "/ˌmɪsˈsteɪtmənt/",
+    "m": "(n) sự trình bày sai (số liệu)",
+    "ex": "The auditors found a misstatement in the report.",
+    "exVi": "Kiểm toán viên phát hiện sai sót trong báo cáo.",
+    "lv": 3
+   },
+   {
+    "w": "irregularity",
+    "ipa": "/ɪˌreɡjəˈlærəti/",
+    "m": "(n) điều bất thường",
+    "ex": "Any irregularities must be reported immediately.",
+    "exVi": "Mọi bất thường phải được báo ngay.",
+    "lv": 3
+   },
+   {
+    "w": "reconcile",
+    "ipa": "/ˈrekənsaɪl/",
+    "m": "(v) đối chiếu (sổ sách)",
+    "ex": "Please reconcile the bank statements each month.",
+    "exVi": "Vui lòng đối chiếu sao kê ngân hàng hằng tháng.",
+    "lv": 3
+   },
+   {
+    "w": "reconciliation",
+    "ipa": "/ˌrekənsɪliˈeɪʃn/",
+    "m": "(n) sự đối chiếu",
+    "ex": "The account reconciliation is due Friday.",
+    "exVi": "Việc đối chiếu tài khoản hạn thứ Sáu.",
+    "lv": 3
+   },
+   {
+    "w": "fraud",
+    "ipa": "/frɔːd/",
+    "m": "(n) sự gian lận",
+    "ex": "The new system helps detect fraud.",
+    "exVi": "Hệ thống mới giúp phát hiện gian lận.",
+    "lv": 2
+   },
+   {
+    "w": "whistleblower",
+    "ipa": "/ˈwɪslbloʊər/",
+    "m": "(n) người tố giác (sai phạm)",
+    "ex": "The company protects whistleblowers.",
+    "exVi": "Công ty bảo vệ người tố giác.",
+    "lv": 3
+   },
+   {
+    "w": "safeguard",
+    "ipa": "/ˈseɪfɡɑːrd/",
+    "m": "(v, n) bảo vệ; biện pháp bảo vệ",
+    "ex": "We safeguard customer data with encryption.",
+    "exVi": "Chúng tôi bảo vệ dữ liệu khách bằng mã hóa.",
+    "lv": 3
+   },
+   {
+    "w": "noncompliance",
+    "ipa": "/ˌnɑːnkəmˈplaɪəns/",
+    "m": "(n) sự không tuân thủ",
+    "ex": "Noncompliance may result in fines.",
+    "exVi": "Không tuân thủ có thể bị phạt.",
+    "lv": 3
+   },
+   {
+    "w": "corrective action",
+    "ipa": "/kəˈrektɪv ˈækʃn/",
+    "m": "(n) biện pháp khắc phục",
+    "ex": "The team took corrective action within a week.",
+    "exVi": "Nhóm đã có biện pháp khắc phục trong một tuần.",
+    "lv": 3
+   },
+   {
+    "w": "material weakness",
+    "ipa": "/məˈtɪriəl ˈwiːknəs/",
+    "m": "(n) yếu kém trọng yếu (trong kiểm soát)",
+    "ex": "The audit identified one material weakness.",
+    "exVi": "Kiểm toán phát hiện một yếu kém trọng yếu.",
+    "lv": 3
+   },
+   {
+    "w": "sign off",
+    "ipa": "/saɪn ɔːf/",
+    "m": "(phr v) ký duyệt",
+    "ex": "The CFO must sign off on all payments over $10,000.",
+    "exVi": "Giám đốc tài chính phải ký duyệt mọi khoản trên 10.000 đô.",
+    "lv": 2
+   },
+   {
+    "w": "audit committee",
+    "ipa": "/ˈɔːdɪt kəˈmɪti/",
+    "m": "(n) ủy ban kiểm toán",
+    "ex": "The audit committee meets four times a year.",
+    "exVi": "Ủy ban kiểm toán họp bốn lần mỗi năm.",
+    "lv": 3
+   },
+   {
+    "w": "financial statement",
+    "ipa": "/faɪˈnænʃl ˈsteɪtmənt/",
+    "m": "(n) báo cáo tài chính",
+    "ex": "The financial statements were published in March.",
+    "exVi": "Báo cáo tài chính được công bố tháng 3.",
+    "lv": 2
+   },
+   {
+    "w": "attest",
+    "ipa": "/əˈtest/",
+    "m": "(v) chứng thực, xác nhận",
+    "ex": "The auditor attested to the accuracy of the figures.",
+    "exVi": "Kiểm toán viên xác nhận độ chính xác của số liệu.",
+    "lv": 3
+   },
+   {
+    "w": "scrutiny",
+    "ipa": "/ˈskruːtəni/",
+    "m": "(n) sự giám sát kỹ",
+    "ex": "The bank's lending practices are under scrutiny.",
+    "exVi": "Hoạt động cho vay của ngân hàng đang bị giám sát kỹ.",
+    "lv": 3
+   },
+   {
+    "w": "adhere",
+    "ipa": "/ədˈhɪr/",
+    "m": "(v) tuân thủ (adhere to)",
+    "ex": "All staff must adhere to the travel policy.",
+    "exVi": "Mọi nhân viên phải tuân thủ chính sách công tác.",
+    "lv": 3
+   },
+   {
+    "w": "disclosure",
+    "ipa": "/dɪsˈkloʊʒər/",
+    "m": "(n) sự công bố, tiết lộ",
+    "ex": "Full disclosure of fees is required by law.",
+    "exVi": "Luật yêu cầu công bố đầy đủ các khoản phí.",
+    "lv": 3
+   },
+   {
+    "w": "regulatory",
+    "ipa": "/ˈreɡjələtɔːri/",
+    "m": "(adj) thuộc quản lý nhà nước",
+    "ex": "We must meet all regulatory requirements.",
+    "exVi": "Chúng tôi phải đáp ứng mọi yêu cầu pháp quy.",
+    "lv": 2
+   },
+   {
+    "w": "accountability",
+    "ipa": "/əˌkaʊntəˈbɪləti/",
+    "m": "(n) trách nhiệm giải trình",
+    "ex": "The new rules increase accountability.",
+    "exVi": "Quy định mới tăng trách nhiệm giải trình.",
+    "lv": 3
+   },
+   {
+    "w": "transparency",
+    "ipa": "/trænsˈpærənsi/",
+    "m": "(n) sự minh bạch",
+    "ex": "Investors value transparency.",
+    "exVi": "Nhà đầu tư coi trọng sự minh bạch.",
+    "lv": 2
+   },
+   {
+    "w": "verification",
+    "ipa": "/ˌverɪfɪˈkeɪʃn/",
+    "m": "(n) sự xác minh",
+    "ex": "Payments require verification by two managers.",
+    "exVi": "Khoản thanh toán cần hai quản lý xác minh.",
+    "lv": 2
+   },
+   {
+    "w": "external auditor",
+    "ipa": "/ɪkˈstɜːrnl ˈɔːdɪtər/",
+    "m": "(n) kiểm toán độc lập (bên ngoài)",
+    "ex": "The external auditors arrive on Monday.",
+    "exVi": "Kiểm toán độc lập đến vào thứ Hai.",
+    "lv": 2
+   },
+   {
+    "w": "audit report",
+    "ipa": "/ˈɔːdɪt rɪˈpɔːrt/",
+    "m": "(n) báo cáo kiểm toán",
+    "ex": "The audit report will be shared with the board.",
+    "exVi": "Báo cáo kiểm toán sẽ được gửi hội đồng.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 2,
+    "q": "When are the external auditors arriving?",
+    "opts": [
+     "Yes, they arrived safely.",
+     "On Monday morning.",
+     "At the main office."
+    ],
+    "ans": 1,
+    "trans": "When are the external auditors arriving?\n(A) Yes, they arrived safely.\n(B) On Monday morning.\n(C) At the main office.",
+    "vi": "When → thời gian. Bẫy (A) Yes với câu WH; (C) trả lời Where.",
+    "lv": 1
+   },
+   {
+    "part": 2,
+    "q": "Who needs to sign off on this payment?",
+    "opts": [
+     "Anyone in finance can do it.",
+     "I signed up yesterday.",
+     "The payment is $500."
+    ],
+    "ans": 0,
+    "trans": "Who needs to sign off on this payment?\n(A) Anyone in finance can do it.\n(B) I signed up yesterday.\n(C) The payment is $500.",
+    "vi": "Who → người/nhóm. Bẫy (B) sign up vs sign off.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Why wasn't the reconciliation finished on time?",
+    "opts": [
+     "It's finished in oak.",
+     "A reasonable time.",
+     "The bank statements arrived late."
+    ],
+    "ans": 2,
+    "trans": "Why wasn't the reconciliation finished on time?\n(A) It's finished in oak.\n(B) A reasonable time.\n(C) The bank statements arrived late.",
+    "vi": "Why → lý do. Bẫy (A): finished (hoàn thiện bề mặt gỗ) lặp từ.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Would you like me to e-mail you the audit report?",
+    "opts": [
+     "A printed copy would be better.",
+     "She e-mailed it to herself.",
+     "The report was audited."
+    ],
+    "ans": 0,
+    "trans": "Would you like me to e-mail you the audit report?\n(A) A printed copy would be better.\n(B) She e-mailed it to herself.\n(C) The report was audited.",
+    "vi": "Lời đề nghị → từ chối khéo/đề xuất khác. Bẫy (C)(B) lặp từ.",
+    "lv": 3
+   },
+   {
+    "part": 2,
+    "q": "Isn't the audit committee meeting today?",
+    "opts": [
+     "A strong commitment.",
+     "It was moved to Thursday.",
+     "Yes, I met them."
+    ],
+    "ans": 1,
+    "trans": "Isn't the audit committee meeting today?\n(A) A strong commitment.\n(B) It was moved to Thursday.\n(C) Yes, I met them.",
+    "vi": "Câu hỏi phủ định → thông tin dời lịch. Bẫy: committee/commitment, meeting/met.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What was the problem?",
+    "opts": [
+     "A payment was late.",
+     "An invoice was unpaid.",
+     "A receipt was lost.",
+     "A cost was recorded twice."
+    ],
+    "ans": 3,
+    "trans": "W: The auditors found a misstatement in last quarter's expense report.\nM: Is it serious?\nW: Not very. A shipping cost was recorded twice. We just need to correct it before the audit report is finalized.",
+    "vi": "'A shipping cost was recorded twice'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Why was the new rule introduced?",
+    "opts": [
+     "Because of a new manager",
+     "To reduce paperwork",
+     "Because of a past fraud case",
+     "To speed up payments"
+    ],
+    "ans": 2,
+    "trans": "M: Starting next month, every payment over five thousand dollars needs two signatures.\nW: Isn't that going to slow things down?\nM: A little, but it's an important internal control after last year's fraud case.",
+    "vi": "'after last year's fraud case'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the woman do this afternoon?",
+    "opts": [
+     "Meet the auditors",
+     "Attend training",
+     "Update a policy",
+     "Contact HR"
+    ],
+    "ans": 3,
+    "trans": "W: I've been asked to prepare documents for the compliance review.\nM: You'll need the training records for all staff.\nW: Those are with HR, right? I'll ask them this afternoon.",
+    "vi": "'I'll ask them [HR] this afternoon'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the man ask the woman to include?",
+    "opts": [
+     "A completion date",
+     "A new policy",
+     "A list of staff",
+     "A cost estimate"
+    ],
+    "ans": 0,
+    "trans": "M: The audit committee wants a status report on the corrective actions.\nW: We've finished three of the four.\nM: Good. Please include a date for completing the last one.",
+    "vi": "'include a date for completing the last one'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the woman plan to do?",
+    "opts": [
+     "Call the police",
+     "Fire an employee",
+     "Close the hotline",
+     "Ask auditors for an independent review"
+    ],
+    "ans": 3,
+    "trans": "W: Our whistleblower hotline received a call about expense irregularities.\nM: We need to investigate quickly but quietly.\nW: Agreed. I'll ask the external auditors to review the records independently.",
+    "vi": "'ask the external auditors to review the records independently'.",
+    "lv": 3
+   }
+  ],
+  "grammar": [
+   {
+    "part": 6,
+    "passage": "To: All Department Heads\nFrom: Compliance Office\nSubject: Annual audit\n\nThe external audit will begin on April 3. [1]. Please make sure that all receipts for the year have been uploaded to the finance system. Auditors may also request interviews with staff [2] handle payments. [3], we ask that you respond to any request within two business days. [4].",
+    "blank": 1,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [1].",
+    "opts": [
+     "It is expected to last approximately three weeks.",
+     "Last year's party was a great success.",
+     "Please return your laptops to IT.",
+     "Our office will move to a new building."
+    ],
+    "ans": 0,
+    "exp": "Ngay sau ngày bắt đầu → thời lượng của đợt kiểm toán là thông tin hợp lý nhất.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Department Heads\nFrom: Compliance Office\nSubject: Annual audit\n\nThe external audit will begin on April 3. [1]. Please make sure that all receipts for the year have been uploaded to the finance system. Auditors may also request interviews with staff [2] handle payments. [3], we ask that you respond to any request within two business days. [4].",
+    "blank": 2,
+    "q": "Auditors may also request interviews with staff ______ handle payments.",
+    "opts": [
+     "which",
+     "whose",
+     "whom",
+     "who"
+    ],
+    "ans": 3,
+    "exp": "Tiền ngữ người (staff) + làm chủ ngữ cho 'handle' → who.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Department Heads\nFrom: Compliance Office\nSubject: Annual audit\n\nThe external audit will begin on April 3. [1]. Please make sure that all receipts for the year have been uploaded to the finance system. Auditors may also request interviews with staff [2] handle payments. [3], we ask that you respond to any request within two business days. [4].",
+    "blank": 3,
+    "q": "______, we ask that you respond to any request within two business days.",
+    "opts": [
+     "Despite this",
+     "To avoid delays",
+     "As a result of",
+     "On the contrary"
+    ],
+    "ans": 1,
+    "exp": "Mục đích (để tránh chậm trễ). 'As a result of' cần danh từ theo sau.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "To: All Department Heads\nFrom: Compliance Office\nSubject: Annual audit\n\nThe external audit will begin on April 3. [1]. Please make sure that all receipts for the year have been uploaded to the finance system. Auditors may also request interviews with staff [2] handle payments. [3], we ask that you respond to any request within two business days. [4].",
+    "blank": 4,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [4].",
+    "opts": [
+     "The audit was completed last week.",
+     "Thank you for your cooperation during this process.",
+     "Receipts are no longer required.",
+     "We regret to inform you that the audit has been canceled."
+    ],
+    "ans": 1,
+    "exp": "Câu kết thư lịch sự. Loại các câu mâu thuẫn (đã xong, bị hủy, không cần hóa đơn).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Haddad,\n\nThank you for submitting your expense report for the Berlin conference. [1], we are unable to process it at this time. The hotel receipt you attached shows a different amount from the one entered in the report. [2]. Once we receive [3] documents, your reimbursement will be issued within five days. [4].\n\nRegards,\nFinance Department",
+    "blank": 1,
+    "q": "______, we are unable to process it at this time.",
+    "opts": [
+     "Fortunately",
+     "Similarly",
+     "Unfortunately",
+     "Therefore"
+    ],
+    "ans": 2,
+    "exp": "Tin không tốt (không xử lý được) sau lời cảm ơn → Unfortunately.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Haddad,\n\nThank you for submitting your expense report for the Berlin conference. [1], we are unable to process it at this time. The hotel receipt you attached shows a different amount from the one entered in the report. [2]. Once we receive [3] documents, your reimbursement will be issued within five days. [4].\n\nRegards,\nFinance Department",
+    "blank": 2,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [2].",
+    "opts": [
+     "Berlin is a popular destination.",
+     "The conference was held in March.",
+     "Your flight was booked by our travel agent.",
+     "Please send us a corrected report or an updated receipt."
+    ],
+    "ans": 3,
+    "exp": "Sau khi nêu lỗi → yêu cầu sửa; nối với 'Once we receive ... documents' ở câu sau.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Haddad,\n\nThank you for submitting your expense report for the Berlin conference. [1], we are unable to process it at this time. The hotel receipt you attached shows a different amount from the one entered in the report. [2]. Once we receive [3] documents, your reimbursement will be issued within five days. [4].\n\nRegards,\nFinance Department",
+    "blank": 3,
+    "q": "Once we receive ______ documents, your reimbursement will be issued within five days.",
+    "opts": [
+     "revising",
+     "the revise",
+     "the revised",
+     "revision"
+    ],
+    "ans": 2,
+    "exp": "the + tính từ (V3: được chỉnh sửa) + danh từ.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Mr. Haddad,\n\nThank you for submitting your expense report for the Berlin conference. [1], we are unable to process it at this time. The hotel receipt you attached shows a different amount from the one entered in the report. [2]. Once we receive [3] documents, your reimbursement will be issued within five days. [4].\n\nRegards,\nFinance Department",
+    "blank": 4,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [4].",
+    "opts": [
+     "Please contact us if you have any questions.",
+     "The conference fee is non-refundable.",
+     "Your report has been approved.",
+     "We have already paid you."
+    ],
+    "ans": 0,
+    "exp": "Câu kết chuẩn. Loại 'approved/paid' vì mâu thuẫn với nội dung.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE: Updated Data Protection Policy\n\nEffective July 1, all employees must complete an online course on safeguarding customer data. [1]. The course takes about 45 minutes and can be completed at any time before the deadline. Employees who fail to complete it [2] lose access to the customer database. [3] the policy affects everyone, managers are responsible for [4] that their teams finish on time.",
+    "blank": 1,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [1].",
+    "opts": [
+     "This requirement is part of new national regulations.",
+     "The cafeteria will offer a new menu.",
+     "Our sales targets have been increased.",
+     "Customer data has never been stored online."
+    ],
+    "ans": 0,
+    "exp": "Giải thích lý do của yêu cầu → hợp ngữ cảnh. Câu cuối mâu thuẫn ('database').",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE: Updated Data Protection Policy\n\nEffective July 1, all employees must complete an online course on safeguarding customer data. [1]. The course takes about 45 minutes and can be completed at any time before the deadline. Employees who fail to complete it [2] lose access to the customer database. [3] the policy affects everyone, managers are responsible for [4] that their teams finish on time.",
+    "blank": 2,
+    "q": "Employees who fail to complete it ______ lose access to the customer database.",
+    "opts": [
+     "temporarily were",
+     "temporary will",
+     "will temporarily",
+     "have temporary"
+    ],
+    "ans": 2,
+    "exp": "Trợ động từ will + trạng từ + V. Chú ý vị trí trạng từ.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE: Updated Data Protection Policy\n\nEffective July 1, all employees must complete an online course on safeguarding customer data. [1]. The course takes about 45 minutes and can be completed at any time before the deadline. Employees who fail to complete it [2] lose access to the customer database. [3] the policy affects everyone, managers are responsible for [4] that their teams finish on time.",
+    "blank": 3,
+    "q": "______ the policy affects everyone, managers are responsible for ...",
+    "opts": [
+     "Because",
+     "Unless",
+     "Because of",
+     "Despite"
+    ],
+    "ans": 0,
+    "exp": "Theo sau là mệnh đề (the policy affects everyone) → liên từ; quan hệ nguyên nhân → Because. Because of/Despite + N; Unless sai nghĩa.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "NOTICE: Updated Data Protection Policy\n\nEffective July 1, all employees must complete an online course on safeguarding customer data. [1]. The course takes about 45 minutes and can be completed at any time before the deadline. Employees who fail to complete it [2] lose access to the customer database. [3] the policy affects everyone, managers are responsible for [4] that their teams finish on time.",
+    "blank": 4,
+    "q": "managers are responsible for ______ that their teams finish on time.",
+    "opts": [
+     "ensure",
+     "to ensure",
+     "ensuring",
+     "ensured"
+    ],
+    "ans": 2,
+    "exp": "responsible for + V-ing.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Fenwick Bank has completed its review of last year's lending practices. [1]. The review found no evidence of fraud. [2], it identified several areas where internal controls could be strengthened. [3].",
+    "blank": 1,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [1].",
+    "opts": [
+     "Customers can now apply for loans online.",
+     "Interest rates fell last month.",
+     "The bank will open two new branches.",
+     "The review was carried out by an independent accounting firm."
+    ],
+    "ans": 3,
+    "exp": "Nói tiếp về cuộc rà soát (ai thực hiện) → mạch lạc.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Fenwick Bank has completed its review of last year's lending practices. [1]. The review found no evidence of fraud. [2], it identified several areas where internal controls could be strengthened. [3].",
+    "blank": 2,
+    "q": "______, it identified several areas where internal controls could be strengthened.",
+    "opts": [
+     "However",
+     "For example",
+     "Therefore",
+     "Likewise"
+    ],
+    "ans": 0,
+    "exp": "Đối lập: không gian lận NHƯNG vẫn có điểm cần cải thiện → However.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Fenwick Bank has completed its review of last year's lending practices. [1]. The review found no evidence of fraud. [2], it identified several areas where internal controls could be strengthened. [3].",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "The review cost less than expected.",
+     "No areas for improvement were found.",
+     "Fraud is common in the banking industry.",
+     "The bank has promised to address these issues by the end of the year."
+    ],
+    "ans": 3,
+    "exp": "Kết đoạn: phản hồi của ngân hàng với các điểm yếu. Câu cuối mâu thuẫn với [2].",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Chính sách + E-mail + E-mail",
+   "title": "Tuần 38 · Expense policy case",
+   "text": "[Văn bản 1: Chính sách] Travel expense policy (excerpt)\nMERIDIAN GROUP — TRAVEL EXPENSE POLICY (Section 4)\n\n4.1 Employees must submit expense reports within 30 days of returning from a trip.\n4.2 Hotel costs are reimbursed up to $200 per night. Amounts above this limit require written approval from a department director before the trip.\n4.3 Original receipts are required for all expenses over $25.\n4.4 Reports submitted after 30 days will be reviewed by the Compliance Office and may not be reimbursed.\n\n[Văn bản 2: E-mail] Expense report question\nFrom: Lucy Tran, Sales\nTo: Finance Department\nDate: October 28\n\nHello,\n\nI returned from the Singapore trade show on September 20, but I was busy with client follow-ups and could not submit my expense report until today. My hotel cost $240 per night because the show was held during a busy holiday period. My manager, James Ortiz, told me verbally at the time that this would be fine.\n\nCould you let me know whether my report can still be processed?\n\nLucy Tran\n\n[Văn bản 3: E-mail] RE: Expense report question\nFrom: Mark Ellis, Finance Department\nTo: Lucy Tran\nDate: October 29\n\nDear Ms. Tran,\n\nThank you for your message. Because of the date of your submission, your report has been forwarded to the Compliance Office. In addition, the policy requires written approval for your hotel costs, and verbal approval is not sufficient. If Mr. Ortiz is a department director, please ask him to send a short approval e-mail dated before your trip, if one exists. Otherwise, only $200 per night can be reimbursed.\n\nBest regards,\nMark Ellis",
+   "qs": [
+    {
+     "q": "According to the policy, what is required for expenses over $25?",
+     "opts": [
+      "Original receipts",
+      "A trip report",
+      "A director's signature",
+      "A credit card statement"
+     ],
+     "ans": 0,
+     "exp": "Mục 4.3.",
+     "lv": 1
+    },
+    {
+     "q": "Why was Ms. Tran's report sent to the Compliance Office?",
+     "opts": [
+      "It was missing receipts.",
+      "Her manager rejected it.",
+      "It was submitted more than 30 days after the trip.",
+      "It included personal expenses."
+     ],
+     "ans": 2,
+     "exp": "Liên kết VB1 (4.4: trễ quá 30 ngày → Compliance) + VB2 (về 20/9, nộp 28/10 → 38 ngày) + VB3 'Because of the date of your submission'.",
+     "lv": 3
+    },
+    {
+     "q": "What is suggested about Ms. Tran's hotel?",
+     "opts": [
+      "It was near the airport.",
+      "It was free.",
+      "It was over the policy limit.",
+      "It was booked by the company."
+     ],
+     "ans": 2,
+     "exp": "$240/đêm > giới hạn $200 (mục 4.2).",
+     "lv": 2
+    },
+    {
+     "q": "What problem does Mr. Ellis mention about Mr. Ortiz's approval?",
+     "opts": [
+      "It was for a different trip.",
+      "It was given after the trip.",
+      "He is not her manager.",
+      "It was not in writing."
+     ],
+     "ans": 3,
+     "exp": "'verbal approval is not sufficient' → cần văn bản.",
+     "lv": 2
+    },
+    {
+     "q": "If no written approval exists, how much will Ms. Tran receive for each hotel night?",
+     "opts": [
+      "$25",
+      "$40",
+      "$200",
+      "$240"
+     ],
+     "ans": 2,
+     "exp": "'Otherwise, only $200 per night can be reimbursed'. Bẫy: $40 là phần chênh lệch.",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Chính sách",
+     "title": "Travel expense policy (excerpt)",
+     "text": "MERIDIAN GROUP — TRAVEL EXPENSE POLICY (Section 4)\n\n4.1 Employees must submit expense reports within 30 days of returning from a trip.\n4.2 Hotel costs are reimbursed up to $200 per night. Amounts above this limit require written approval from a department director before the trip.\n4.3 Original receipts are required for all expenses over $25.\n4.4 Reports submitted after 30 days will be reviewed by the Compliance Office and may not be reimbursed."
+    },
+    {
+     "type": "E-mail",
+     "title": "Expense report question",
+     "text": "From: Lucy Tran, Sales\nTo: Finance Department\nDate: October 28\n\nHello,\n\nI returned from the Singapore trade show on September 20, but I was busy with client follow-ups and could not submit my expense report until today. My hotel cost $240 per night because the show was held during a busy holiday period. My manager, James Ortiz, told me verbally at the time that this would be fine.\n\nCould you let me know whether my report can still be processed?\n\nLucy Tran"
+    },
+    {
+     "type": "E-mail",
+     "title": "RE: Expense report question",
+     "text": "From: Mark Ellis, Finance Department\nTo: Lucy Tran\nDate: October 29\n\nDear Ms. Tran,\n\nThank you for your message. Because of the date of your submission, your report has been forwarded to the Compliance Office. In addition, the policy requires written approval for your hotel costs, and verbal approval is not sufficient. If Mr. Ortiz is a department director, please ask him to send a short approval e-mail dated before your trip, if one exists. Otherwise, only $200 per night can be reimbursed.\n\nBest regards,\nMark Ellis"
+    }
+   ]
+  }
+ },
+ {
+  "week": 39,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Thương mại điện tử & Logistics",
+  "grammarTopic": "Bẫy từ loại nâng cao",
+  "vocab": [
+   {
+    "w": "e-commerce",
+    "ipa": "/ˈiː kɑːmɜːrs/",
+    "m": "(n) thương mại điện tử",
+    "ex": "E-commerce now makes up 30 percent of our sales.",
+    "exVi": "Thương mại điện tử chiếm 30% doanh số của chúng tôi.",
+    "lv": 1
+   },
+   {
+    "w": "online retailer",
+    "ipa": "/ˈɑːnlaɪn ˈriːteɪlər/",
+    "m": "(n) nhà bán lẻ trực tuyến",
+    "ex": "The online retailer offers free returns.",
+    "exVi": "Nhà bán lẻ trực tuyến cho đổi trả miễn phí.",
+    "lv": 1
+   },
+   {
+    "w": "marketplace",
+    "ipa": "/ˈmɑːrkɪtpleɪs/",
+    "m": "(n) sàn thương mại; thị trường",
+    "ex": "We sell through a popular online marketplace.",
+    "exVi": "Chúng tôi bán qua một sàn trực tuyến phổ biến.",
+    "lv": 2
+   },
+   {
+    "w": "last-mile delivery",
+    "ipa": "/ˌlæst ˈmaɪl dɪˈlɪvəri/",
+    "m": "(n) giao hàng chặng cuối",
+    "ex": "Last-mile delivery is the most expensive part of shipping.",
+    "exVi": "Giao chặng cuối là phần tốn kém nhất.",
+    "lv": 3
+   },
+   {
+    "w": "parcel",
+    "ipa": "/ˈpɑːrsl/",
+    "m": "(n) bưu kiện",
+    "ex": "Your parcel will arrive tomorrow.",
+    "exVi": "Bưu kiện của bạn sẽ đến ngày mai.",
+    "lv": 1
+   },
+   {
+    "w": "cart abandonment",
+    "ipa": "/kɑːrt əˈbændənmənt/",
+    "m": "(n) việc bỏ giỏ hàng",
+    "ex": "Free shipping reduced cart abandonment.",
+    "exVi": "Miễn phí vận chuyển giảm tỷ lệ bỏ giỏ hàng.",
+    "lv": 3
+   },
+   {
+    "w": "conversion rate",
+    "ipa": "/kənˈvɜːrʒn reɪt/",
+    "m": "(n) tỷ lệ chuyển đổi (khách mua)",
+    "ex": "The new design improved our conversion rate.",
+    "exVi": "Thiết kế mới cải thiện tỷ lệ chuyển đổi.",
+    "lv": 3
+   },
+   {
+    "w": "checkout page",
+    "ipa": "/ˈtʃekaʊt peɪdʒ/",
+    "m": "(n) trang thanh toán",
+    "ex": "The checkout page now loads faster.",
+    "exVi": "Trang thanh toán giờ tải nhanh hơn.",
+    "lv": 2
+   },
+   {
+    "w": "warehouse automation",
+    "ipa": "/ˈwerhaʊs ˌɔːtəˈmeɪʃn/",
+    "m": "(n) tự động hóa kho",
+    "ex": "Warehouse automation cut packing time in half.",
+    "exVi": "Tự động hóa kho giảm một nửa thời gian đóng gói.",
+    "lv": 3
+   },
+   {
+    "w": "order volume",
+    "ipa": "/ˈɔːrdər ˈvɑːljuːm/",
+    "m": "(n) số lượng đơn hàng",
+    "ex": "Order volume doubles in December.",
+    "exVi": "Số đơn hàng tăng gấp đôi vào tháng 12.",
+    "lv": 2
+   },
+   {
+    "w": "peak season",
+    "ipa": "/piːk ˈsiːzn/",
+    "m": "(n) mùa cao điểm",
+    "ex": "We hire extra staff during peak season.",
+    "exVi": "Chúng tôi tuyển thêm người vào mùa cao điểm.",
+    "lv": 2
+   },
+   {
+    "w": "drop shipping",
+    "ipa": "/drɑːp ˈʃɪpɪŋ/",
+    "m": "(n) mô hình giao thẳng từ nhà cung cấp",
+    "ex": "With drop shipping, we don't hold any inventory.",
+    "exVi": "Với giao thẳng, chúng tôi không giữ hàng tồn.",
+    "lv": 3
+   },
+   {
+    "w": "dimensional weight",
+    "ipa": "/daɪˈmenʃənl weɪt/",
+    "m": "(n) trọng lượng quy đổi (theo thể tích)",
+    "ex": "Large boxes are charged by dimensional weight.",
+    "exVi": "Thùng lớn tính phí theo trọng lượng quy đổi.",
+    "lv": 3
+   },
+   {
+    "w": "cross-border",
+    "ipa": "/ˌkrɔːs ˈbɔːrdər/",
+    "m": "(adj) xuyên biên giới",
+    "ex": "Cross-border sales grew by 25 percent.",
+    "exVi": "Doanh số xuyên biên giới tăng 25%.",
+    "lv": 3
+   },
+   {
+    "w": "fulfillment center",
+    "ipa": "/fʊlˈfɪlmənt ˈsentər/",
+    "m": "(n) trung tâm xử lý đơn hàng",
+    "ex": "Orders are packed at our fulfillment center.",
+    "exVi": "Đơn hàng được đóng gói tại trung tâm xử lý.",
+    "lv": 2
+   },
+   {
+    "w": "same-day delivery",
+    "ipa": "/ˌseɪm deɪ dɪˈlɪvəri/",
+    "m": "(n) giao trong ngày",
+    "ex": "Same-day delivery is available downtown.",
+    "exVi": "Giao trong ngày áp dụng ở trung tâm.",
+    "lv": 2
+   },
+   {
+    "w": "customer retention",
+    "ipa": "/ˈkʌstəmər rɪˈtenʃn/",
+    "m": "(n) giữ chân khách hàng",
+    "ex": "Loyalty points improve customer retention.",
+    "exVi": "Điểm thưởng giúp giữ chân khách hàng.",
+    "lv": 3
+   },
+   {
+    "w": "personalization",
+    "ipa": "/ˌpɜːrsənələˈzeɪʃn/",
+    "m": "(n) cá nhân hóa",
+    "ex": "Personalization increases online sales.",
+    "exVi": "Cá nhân hóa giúp tăng doanh số trực tuyến.",
+    "lv": 3
+   },
+   {
+    "w": "click-through rate",
+    "ipa": "/ˈklɪk θruː reɪt/",
+    "m": "(n) tỷ lệ nhấp chuột",
+    "ex": "The ad had a high click-through rate.",
+    "exVi": "Quảng cáo có tỷ lệ nhấp cao.",
+    "lv": 3
+   },
+   {
+    "w": "third-party seller",
+    "ipa": "/ˌθɜːrd ˈpɑːrti ˈselər/",
+    "m": "(n) người bán bên thứ ba",
+    "ex": "Third-party sellers must follow our rules.",
+    "exVi": "Người bán bên thứ ba phải tuân thủ quy định.",
+    "lv": 2
+   },
+   {
+    "w": "storage fee",
+    "ipa": "/ˈstɔːrɪdʒ fiː/",
+    "m": "(n) phí lưu kho",
+    "ex": "Storage fees rise during the holidays.",
+    "exVi": "Phí lưu kho tăng vào dịp lễ.",
+    "lv": 2
+   },
+   {
+    "w": "delivery window",
+    "ipa": "/dɪˈlɪvəri ˈwɪndoʊ/",
+    "m": "(n) khung giờ giao hàng",
+    "ex": "Choose a two-hour delivery window.",
+    "exVi": "Chọn khung giờ giao hàng hai tiếng.",
+    "lv": 2
+   },
+   {
+    "w": "proof of delivery",
+    "ipa": "/pruːf əv dɪˈlɪvəri/",
+    "m": "(n) bằng chứng giao hàng",
+    "ex": "The driver takes a photo as proof of delivery.",
+    "exVi": "Tài xế chụp ảnh làm bằng chứng giao hàng.",
+    "lv": 3
+   },
+   {
+    "w": "reverse logistics",
+    "ipa": "/rɪˈvɜːrs ləˈdʒɪstɪks/",
+    "m": "(n) logistics ngược (xử lý hàng trả lại)",
+    "ex": "Reverse logistics costs us $2 million a year.",
+    "exVi": "Xử lý hàng trả lại tốn 2 triệu đô mỗi năm.",
+    "lv": 3
+   },
+   {
+    "w": "package locker",
+    "ipa": "/ˈpækɪdʒ ˈlɑːkər/",
+    "m": "(n) tủ nhận hàng",
+    "ex": "Customers can pick up orders from a package locker.",
+    "exVi": "Khách có thể nhận hàng tại tủ nhận hàng.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Lowering product prices",
+     "Showing shipping costs earlier",
+     "Removing the checkout page",
+     "Offering free shipping"
+    ],
+    "ans": 1,
+    "trans": "W: Our conversion rate dropped last month.\nM: I checked. Many customers leave on the checkout page because shipping costs appear too late.\nW: Then let's show the shipping cost on the product page.",
+    "vi": "Hiển thị phí ship ngay trang sản phẩm = sớm hơn. Bẫy: 'free shipping' không được nhắc.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the man do today?",
+    "opts": [
+     "Extend hours",
+     "Hire workers",
+     "Order packing tables",
+     "Visit the center"
+    ],
+    "ans": 2,
+    "trans": "M: Peak season starts next month. Are we ready at the fulfillment center?\nW: We've hired forty temporary workers, but we still need more packing tables.\nM: I'll order them today.",
+    "vi": "'I'll order them today' = packing tables.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will the speakers most likely do next?",
+    "opts": [
+     "Arrange a replacement",
+     "Call the police",
+     "Change the website",
+     "Close the account"
+    ],
+    "ans": 0,
+    "trans": "W: A customer says her parcel was marked delivered, but she never received it.\nM: Check the proof of delivery photo.\nW: It shows the box at a different house number.",
+    "vi": "Ảnh cho thấy giao nhầm nhà → hướng xử lý hợp lý là gửi lại hàng. Câu suy luận.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Why does the woman mention drop shipping?",
+    "opts": [
+     "To speed up delivery",
+     "To find new customers",
+     "To improve product quality",
+     "To reduce storage costs"
+    ],
+    "ans": 3,
+    "trans": "M: Our storage fees are going up thirty percent in November.\nW: Maybe we should try drop shipping for our slower-selling items.\nM: Good idea. That way we wouldn't need to store them at all.",
+    "vi": "Phí lưu kho tăng → giao thẳng để khỏi lưu kho.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What problem are the speakers discussing?",
+    "opts": [
+     "Orders delayed at customs",
+     "Website errors",
+     "Late payments",
+     "Damaged packages"
+    ],
+    "ans": 0,
+    "trans": "W: Our cross-border orders keep getting held at customs.\nM: Is the documentation incomplete?\nW: Yes, the product codes are missing. I'll add them to the shipping labels starting today.",
+    "vi": "'keep getting held at customs'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What can listeners do using the app?",
+    "opts": [
+     "Redirect the delivery to a locker",
+     "Track the driver's location",
+     "Cancel the order",
+     "Change the payment method"
+    ],
+    "ans": 0,
+    "trans": "W: Thank you for shopping with Bluebox.\nW: Your order has been shipped and will arrive within your selected delivery window, between 2 and 4 P.M. tomorrow.\nW: If you won't be home, you can redirect it to a package locker using our app.\nW: Please note that lockers hold items for three days.",
+    "vi": "'redirect it to a package locker using our app'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "How long will items be kept in a locker?",
+    "opts": [
+     "One day",
+     "Three days",
+     "One week",
+     "Two days"
+    ],
+    "ans": 1,
+    "trans": "W: Thank you for shopping with Bluebox.\nW: Your order has been shipped and will arrive within your selected delivery window, between 2 and 4 P.M. tomorrow.\nW: If you won't be home, you can redirect it to a package locker using our app.\nW: Please note that lockers hold items for three days.",
+    "vi": "'lockers hold items for three days'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What problem does the speaker mention?",
+    "opts": [
+     "Staff are leaving.",
+     "Returns are too costly.",
+     "Sales have fallen.",
+     "Stores are closing."
+    ],
+    "ans": 1,
+    "trans": "M: Good morning, team.\nM: Last quarter, returns cost us more than shipping new orders.\nM: Our reverse logistics process is clearly too slow and too expensive.\nM: Starting next week, customers will be able to drop off returns at any partner store instead of mailing them.",
+    "vi": "'returns cost us more than shipping new orders'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What change will begin next week?",
+    "opts": [
+     "Return periods will be shortened.",
+     "A new warehouse will open.",
+     "Returns can be dropped off at stores.",
+     "Shipping will be free."
+    ],
+    "ans": 2,
+    "trans": "M: Good morning, team.\nM: Last quarter, returns cost us more than shipping new orders.\nM: Our reverse logistics process is clearly too slow and too expensive.\nM: Starting next week, customers will be able to drop off returns at any partner store instead of mailing them.",
+    "vi": "'drop off returns at any partner store'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Why is the speaker calling?",
+    "opts": [
+     "To request payment",
+     "To report a lost parcel",
+     "To offer a delivery service",
+     "To schedule an interview"
+    ],
+    "ans": 2,
+    "trans": "W: Hello, this is Ana from Swift Couriers.\nW: We'd like to offer your company same-day delivery in the downtown area.\nW: Based on your current order volume, we could save you about 15 percent compared with your present carrier.\nW: I'll e-mail you a proposal this afternoon.",
+    "vi": "Gọi chào dịch vụ giao trong ngày.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "The new packaging is ______ lighter than the old boxes.",
+    "opts": [
+     "noticeable",
+     "notice",
+     "noticeably",
+     "noticing"
+    ],
+    "ans": 2,
+    "exp": "Bổ nghĩa cho tính từ so sánh 'lighter' → trạng từ noticeably.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Customers expect ______ delivery of their online orders.",
+    "opts": [
+     "timing",
+     "timely",
+     "time",
+     "timed"
+    ],
+    "ans": 1,
+    "exp": "timely (adj, đuôi -ly nhưng là TÍNH TỪ) = kịp thời. Bẫy 800+: tưởng là trạng từ.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The website redesign was ______ successful in reducing cart abandonment.",
+    "opts": [
+     "remarkable",
+     "remarked",
+     "remark",
+     "remarkably"
+    ],
+    "ans": 3,
+    "exp": "Bổ nghĩa tính từ successful → trạng từ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Our drivers are known for their ______ and friendly service.",
+    "opts": [
+     "reliably",
+     "reliable",
+     "reliability",
+     "rely"
+    ],
+    "ans": 1,
+    "exp": "Song song với 'friendly' (adj) trước danh từ 'service' → reliable.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The ______ of the new warehouse will take eight months.",
+    "opts": [
+     "constructively",
+     "constructive",
+     "construction",
+     "construct"
+    ],
+    "ans": 2,
+    "exp": "Sau 'The' + trước 'of' → danh từ.",
+    "lv": 1
+   },
+   {
+    "part": 5,
+    "q": "Online sales have grown ______ since we launched the mobile app.",
+    "opts": [
+     "steady",
+     "steadiness",
+     "steadily",
+     "steadied"
+    ],
+    "ans": 2,
+    "exp": "Bổ nghĩa cho động từ have grown → steadily.",
+    "lv": 1
+   },
+   {
+    "part": 5,
+    "q": "All parcels must be packed ______ to avoid damage.",
+    "opts": [
+     "secure",
+     "secured",
+     "securely",
+     "security"
+    ],
+    "ans": 2,
+    "exp": "Bổ nghĩa động từ 'be packed' → securely.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The company offers ______ shipping rates for bulk orders.",
+    "opts": [
+     "competitive",
+     "competitively",
+     "competition",
+     "compete"
+    ],
+    "ans": 0,
+    "exp": "Trước danh từ 'shipping rates' → tính từ.",
+    "lv": 1
+   },
+   {
+    "part": 5,
+    "q": "The ______ for the position must have experience in logistics.",
+    "opts": [
+     "applicable",
+     "apply",
+     "applicant",
+     "application"
+    ],
+    "ans": 2,
+    "exp": "'must have experience' → chủ thể là người → applicant. Bẫy: application (đơn).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The courier company has expanded ______ in Southeast Asia.",
+    "opts": [
+     "aggression",
+     "aggressor",
+     "aggressively",
+     "aggressive"
+    ],
+    "ans": 2,
+    "exp": "Bổ nghĩa động từ 'has expanded' → trạng từ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Please keep your receipt as ______ of purchase.",
+    "opts": [
+     "prove",
+     "probably",
+     "proven",
+     "proof"
+    ],
+    "ans": 3,
+    "exp": "proof of purchase = bằng chứng mua hàng (danh từ). prove là động từ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The marketing team found the survey results very ______.",
+    "opts": [
+     "informatively",
+     "information",
+     "informative",
+     "inform"
+    ],
+    "ans": 2,
+    "exp": "find + O + adj → informative. Bẫy: information (danh từ).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Delivery times vary ______ on the destination.",
+    "opts": [
+     "depend",
+     "depending",
+     "dependence",
+     "dependent"
+    ],
+    "ans": 1,
+    "exp": "depending on = tùy vào (cụm phân từ). 'vary dependent' sai.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The fulfillment center operates ______ of the main office.",
+    "opts": [
+     "independents",
+     "independently",
+     "independent",
+     "independence"
+    ],
+    "ans": 1,
+    "exp": "independently of = độc lập với (bổ nghĩa động từ operates).",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "A ______ number of customers prefer package lockers to home delivery.",
+    "opts": [
+     "grow",
+     "grown",
+     "growing",
+     "growth"
+    ],
+    "ans": 2,
+    "exp": "a growing number of = ngày càng nhiều. Hiện tại phân từ làm tính từ.",
+    "lv": 2
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Trang web + Xác nhận đơn hàng + E-mail",
+   "title": "Tuần 39 · Pinecart order",
+   "text": "[Văn bản 1: Trang web] Pinecart shipping options\nPINECART — SHIPPING OPTIONS\n\nStandard (3–5 business days): $4.99, free on orders over $50\nExpress (1–2 business days): $9.99\nSame-Day (order by 11 A.M.; available in Metro City only): $14.99\nPackage Locker pickup (2–3 business days): free\n\nReturns: Free within 30 days via any Pinecart locker. Items returned by mail are charged a $6 return fee.\n\n[Văn bản 2: Xác nhận đơn hàng] Order confirmation #58213\nPINECART ORDER CONFIRMATION\nOrder #58213 — Placed: May 6, 10:30 A.M.\nCustomer: Tomás Reyes, Lakewood (outside Metro City)\n\nItems: Wireless headphones ($42.00)\nShipping: Express — $9.99\nTotal: $51.99\n\nEstimated delivery: May 7–8\n\n[Văn bản 3: E-mail] Return request\nFrom: Tomás Reyes\nTo: Pinecart Customer Service\nDate: May 12\n\nHello,\n\nMy headphones arrived on May 8, but the left side doesn't work. I'd like to return them for a full refund. There's no Pinecart locker in Lakewood, so I'll have to mail them back. Since the product is defective, I hope the return fee can be waived.\n\nAlso, I noticed that I would have received free shipping if my order had been just over $50 before shipping. Could you tell me how that rule works?\n\nTomás Reyes",
+   "qs": [
+    {
+     "q": "Which shipping option is free regardless of order size?",
+     "opts": [
+      "Same-Day",
+      "Standard",
+      "Express",
+      "Package Locker pickup"
+     ],
+     "ans": 3,
+     "exp": "Package Locker pickup: free.",
+     "lv": 1
+    },
+    {
+     "q": "Why most likely did Mr. Reyes not choose Same-Day delivery?",
+     "opts": [
+      "It was sold out.",
+      "He ordered after 11 A.M.",
+      "It was too expensive.",
+      "He lives outside Metro City."
+     ],
+     "ans": 3,
+     "exp": "Liên kết VB1 (chỉ Metro City) + VB2 (Lakewood, ngoài Metro City). Đặt lúc 10:30 nên không phải do giờ.",
+     "lv": 3
+    },
+    {
+     "q": "Was Mr. Reyes's delivery on time?",
+     "opts": [
+      "Yes, it arrived within the estimated period.",
+      "No, it arrived a week late.",
+      "No, it was never delivered.",
+      "Yes, it arrived the same day."
+     ],
+     "ans": 0,
+     "exp": "Dự kiến 7–8/5, nhận 8/5 → đúng hạn.",
+     "lv": 2
+    },
+    {
+     "q": "How much would Mr. Reyes normally be charged to return the item?",
+     "opts": [
+      "$9.99",
+      "$4.99",
+      "Nothing",
+      "$6"
+     ],
+     "ans": 3,
+     "exp": "Liên kết: không có locker → gửi bưu điện → phí $6 (VB1).",
+     "lv": 3
+    },
+    {
+     "q": "What is suggested about Mr. Reyes's order?",
+     "opts": [
+      "Its items were under the free-shipping minimum.",
+      "It contained several items.",
+      "It qualified for free shipping.",
+      "It used a discount code."
+     ],
+     "ans": 0,
+     "exp": "Hàng $42 < $50 → không được freeship; tổng $51.99 có tính phí ship. Bẫy: tổng > $50 nhưng điều kiện xét trước phí ship.",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Trang web",
+     "title": "Pinecart shipping options",
+     "text": "PINECART — SHIPPING OPTIONS\n\nStandard (3–5 business days): $4.99, free on orders over $50\nExpress (1–2 business days): $9.99\nSame-Day (order by 11 A.M.; available in Metro City only): $14.99\nPackage Locker pickup (2–3 business days): free\n\nReturns: Free within 30 days via any Pinecart locker. Items returned by mail are charged a $6 return fee."
+    },
+    {
+     "type": "Xác nhận đơn hàng",
+     "title": "Order confirmation #58213",
+     "text": "PINECART ORDER CONFIRMATION\nOrder #58213 — Placed: May 6, 10:30 A.M.\nCustomer: Tomás Reyes, Lakewood (outside Metro City)\n\nItems: Wireless headphones ($42.00)\nShipping: Express — $9.99\nTotal: $51.99\n\nEstimated delivery: May 7–8"
+    },
+    {
+     "type": "E-mail",
+     "title": "Return request",
+     "text": "From: Tomás Reyes\nTo: Pinecart Customer Service\nDate: May 12\n\nHello,\n\nMy headphones arrived on May 8, but the left side doesn't work. I'd like to return them for a full refund. There's no Pinecart locker in Lakewood, so I'll have to mail them back. Since the product is defective, I hope the return fee can be waived.\n\nAlso, I noticed that I would have received free shipping if my order had been just over $50 before shipping. Could you tell me how that rule works?\n\nTomás Reyes"
+    }
+   ]
+  }
+ },
+ {
+  "week": 40,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Chiến lược kinh doanh",
+  "grammarTopic": "Cụm giới từ phức hợp",
+  "vocab": [
+   {
+    "w": "competitive advantage",
+    "ipa": "/kəmˈpetətɪv ədˈvæntɪdʒ/",
+    "m": "(n) lợi thế cạnh tranh",
+    "ex": "Fast delivery is our main competitive advantage.",
+    "exVi": "Giao nhanh là lợi thế cạnh tranh chính.",
+    "lv": 2
+   },
+   {
+    "w": "market share",
+    "ipa": "/ˈmɑːrkɪt ʃer/",
+    "m": "(n) thị phần",
+    "ex": "We hope to increase our market share to 20 percent.",
+    "exVi": "Chúng tôi hy vọng tăng thị phần lên 20%.",
+    "lv": 2
+   },
+   {
+    "w": "diversify",
+    "ipa": "/daɪˈvɜːrsɪfaɪ/",
+    "m": "(v) đa dạng hóa",
+    "ex": "The company diversified into healthcare.",
+    "exVi": "Công ty đa dạng hóa sang lĩnh vực y tế.",
+    "lv": 3
+   },
+   {
+    "w": "diversification",
+    "ipa": "/daɪˌvɜːrsɪfɪˈkeɪʃn/",
+    "m": "(n) sự đa dạng hóa",
+    "ex": "Diversification reduces business risk.",
+    "exVi": "Đa dạng hóa giảm rủi ro kinh doanh.",
+    "lv": 3
+   },
+   {
+    "w": "core business",
+    "ipa": "/kɔːr ˈbɪznəs/",
+    "m": "(n) mảng kinh doanh cốt lõi",
+    "ex": "We will focus on our core business.",
+    "exVi": "Chúng tôi sẽ tập trung vào mảng cốt lõi.",
+    "lv": 2
+   },
+   {
+    "w": "long-term vision",
+    "ipa": "/ˌlɔːŋ ˈtɜːrm ˈvɪʒn/",
+    "m": "(n) tầm nhìn dài hạn",
+    "ex": "The CEO shared her long-term vision.",
+    "exVi": "CEO chia sẻ tầm nhìn dài hạn.",
+    "lv": 2
+   },
+   {
+    "w": "mission statement",
+    "ipa": "/ˈmɪʃn ˈsteɪtmənt/",
+    "m": "(n) tuyên bố sứ mệnh",
+    "ex": "Our mission statement is on the website.",
+    "exVi": "Tuyên bố sứ mệnh có trên trang web.",
+    "lv": 2
+   },
+   {
+    "w": "SWOT analysis",
+    "ipa": "/swɑːt əˈnæləsɪs/",
+    "m": "(n) phân tích SWOT (điểm mạnh-yếu-cơ hội-thách thức)",
+    "ex": "We completed a SWOT analysis before the launch.",
+    "exVi": "Chúng tôi đã làm phân tích SWOT trước khi ra mắt.",
+    "lv": 2
+   },
+   {
+    "w": "differentiate",
+    "ipa": "/ˌdɪfəˈrenʃieɪt/",
+    "m": "(v) tạo khác biệt",
+    "ex": "We differentiate ourselves through service.",
+    "exVi": "Chúng tôi tạo khác biệt nhờ dịch vụ.",
+    "lv": 3
+   },
+   {
+    "w": "niche",
+    "ipa": "/niːʃ/",
+    "m": "(n, adj) thị trường ngách",
+    "ex": "The firm serves a niche market of luxury travelers.",
+    "exVi": "Công ty phục vụ thị trường ngách khách du lịch cao cấp.",
+    "lv": 3
+   },
+   {
+    "w": "positioning",
+    "ipa": "/pəˈzɪʃənɪŋ/",
+    "m": "(n) định vị (thương hiệu)",
+    "ex": "The brand's positioning focuses on quality.",
+    "exVi": "Định vị thương hiệu tập trung vào chất lượng.",
+    "lv": 3
+   },
+   {
+    "w": "outsource",
+    "ipa": "/ˈaʊtsɔːrs/",
+    "m": "(v) thuê ngoài",
+    "ex": "We outsource our IT support.",
+    "exVi": "Chúng tôi thuê ngoài bộ phận hỗ trợ IT.",
+    "lv": 2
+   },
+   {
+    "w": "vertical integration",
+    "ipa": "/ˈvɜːrtɪkl ˌɪntɪˈɡreɪʃn/",
+    "m": "(n) hội nhập dọc",
+    "ex": "Vertical integration gives us control over supply.",
+    "exVi": "Hội nhập dọc giúp kiểm soát nguồn cung.",
+    "lv": 3
+   },
+   {
+    "w": "economies of scale",
+    "ipa": "/ɪˈkɑːnəmiz əv skeɪl/",
+    "m": "(n) lợi thế kinh tế theo quy mô",
+    "ex": "Larger factories benefit from economies of scale.",
+    "exVi": "Nhà máy lớn hưởng lợi thế quy mô.",
+    "lv": 3
+   },
+   {
+    "w": "pivot",
+    "ipa": "/ˈpɪvət/",
+    "m": "(v, n) chuyển hướng (chiến lược)",
+    "ex": "The startup pivoted to online education.",
+    "exVi": "Startup chuyển hướng sang giáo dục trực tuyến.",
+    "lv": 3
+   },
+   {
+    "w": "roadmap",
+    "ipa": "/ˈroʊdmæp/",
+    "m": "(n) lộ trình",
+    "ex": "The product roadmap covers the next two years.",
+    "exVi": "Lộ trình sản phẩm bao trùm hai năm tới.",
+    "lv": 2
+   },
+   {
+    "w": "market penetration",
+    "ipa": "/ˈmɑːrkɪt ˌpenəˈtreɪʃn/",
+    "m": "(n) mức thâm nhập thị trường",
+    "ex": "Low prices helped market penetration.",
+    "exVi": "Giá thấp giúp thâm nhập thị trường.",
+    "lv": 3
+   },
+   {
+    "w": "scenario",
+    "ipa": "/səˈnærioʊ/",
+    "m": "(n) kịch bản, tình huống",
+    "ex": "We prepared plans for three scenarios.",
+    "exVi": "Chúng tôi chuẩn bị kế hoạch cho ba kịch bản.",
+    "lv": 2
+   },
+   {
+    "w": "capitalize on",
+    "ipa": "/ˈkæpɪtəlaɪz ɑːn/",
+    "m": "(phr v) tận dụng",
+    "ex": "We must capitalize on the growing demand.",
+    "exVi": "Chúng ta phải tận dụng nhu cầu đang tăng.",
+    "lv": 3
+   },
+   {
+    "w": "cost leadership",
+    "ipa": "/kɔːst ˈliːdərʃɪp/",
+    "m": "(n) chiến lược dẫn đầu về chi phí",
+    "ex": "Cost leadership allows us to offer the lowest prices.",
+    "exVi": "Dẫn đầu chi phí cho phép bán giá thấp nhất.",
+    "lv": 3
+   },
+   {
+    "w": "value proposition",
+    "ipa": "/ˈvæljuː ˌprɑːpəˈzɪʃn/",
+    "m": "(n) tuyên bố giá trị (lợi ích cho khách)",
+    "ex": "Our value proposition is quality at a fair price.",
+    "exVi": "Giá trị chúng tôi mang lại là chất lượng với giá hợp lý.",
+    "lv": 3
+   },
+   {
+    "w": "target market",
+    "ipa": "/ˈtɑːrɡɪt ˈmɑːrkɪt/",
+    "m": "(n) thị trường mục tiêu",
+    "ex": "Our target market is young professionals.",
+    "exVi": "Thị trường mục tiêu là người đi làm trẻ.",
+    "lv": 2
+   },
+   {
+    "w": "first-mover advantage",
+    "ipa": "/ˌfɜːrst ˈmuːvər ədˈvæntɪdʒ/",
+    "m": "(n) lợi thế người đi đầu",
+    "ex": "Entering early gave us a first-mover advantage.",
+    "exVi": "Vào sớm cho chúng tôi lợi thế người đi đầu.",
+    "lv": 3
+   },
+   {
+    "w": "strategic alliance",
+    "ipa": "/strəˈtiːdʒɪk əˈlaɪəns/",
+    "m": "(n) liên minh chiến lược",
+    "ex": "The airlines formed a strategic alliance.",
+    "exVi": "Các hãng bay lập liên minh chiến lược.",
+    "lv": 3
+   },
+   {
+    "w": "barrier to entry",
+    "ipa": "/ˈbæriər tə ˈentri/",
+    "m": "(n) rào cản gia nhập (thị trường)",
+    "ex": "High startup costs are a barrier to entry.",
+    "exVi": "Chi phí khởi nghiệp cao là rào cản gia nhập.",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 3,
+    "q": "What does the woman want to do before deciding?",
+    "opts": [
+     "Survey customers",
+     "Hire more drivers",
+     "Compare costs",
+     "Open a new warehouse"
+    ],
+    "ans": 2,
+    "trans": "W: Our SWOT analysis shows that our biggest weakness is slow delivery.\nM: Could we outsource delivery to a logistics company?\nW: That's one option. Let's compare costs before deciding.",
+    "vi": "'Let's compare costs before deciding'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Why does the man support diversification?",
+    "opts": [
+     "The board ordered it.",
+     "The current market is shrinking.",
+     "Competitors are leaving.",
+     "Appliances are cheap to make."
+    ],
+    "ans": 1,
+    "trans": "M: The board wants to diversify into home appliances.\nW: Isn't that risky? It's far from our core business.\nM: True, but our current market is shrinking.",
+    "vi": "'our current market is shrinking'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Lowering prices",
+     "Merging with a competitor",
+     "Improving customer service",
+     "Leaving the market"
+    ],
+    "ans": 2,
+    "trans": "W: Several competitors have entered the market since last year.\nM: Yes, our first-mover advantage is disappearing.\nW: Then we need to differentiate ourselves through better customer service.",
+    "vi": "'differentiate ourselves through better customer service'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the man suggest at the meeting?",
+    "opts": [
+     "Hiring developers",
+     "Delaying the app",
+     "Canceling the app",
+     "Increasing the budget"
+    ],
+    "ans": 1,
+    "trans": "M: Did you see the new product roadmap?\nW: Yes, but the timeline for the mobile app seems too ambitious.\nM: I agree. I'll suggest moving it to the third quarter at today's meeting.",
+    "vi": "'moving it to the third quarter' = lùi lịch.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will customers be able to do?",
+    "opts": [
+     "Upgrade seats for free",
+     "Earn points on two airlines",
+     "Book cheaper hotels",
+     "Cancel flights without fees"
+    ],
+    "ans": 1,
+    "trans": "W: The strategic alliance with Sorra Airlines starts next month.\nM: What does it mean for our customers?\nW: They'll earn points on both airlines' flights.",
+    "vi": "'earn points on both airlines' flights'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What is the company's long-term goal?",
+    "opts": [
+     "To lead the eco-friendly cleaning market",
+     "To lower prices",
+     "To expand overseas",
+     "To sell online only"
+    ],
+    "ans": 0,
+    "trans": "M: Good morning, everyone.\nM: As you know, our long-term vision is to become the leading provider of eco-friendly cleaning products.\nM: To get there, we will focus on our niche: customers willing to pay more for natural ingredients.\nM: In a moment, our marketing director will present the new positioning plan.",
+    "vi": "'become the leading provider of eco-friendly cleaning products'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Who will speak next?",
+    "opts": [
+     "A consultant",
+     "The CEO",
+     "The marketing director",
+     "A customer"
+    ],
+    "ans": 2,
+    "trans": "M: Good morning, everyone.\nM: As you know, our long-term vision is to become the leading provider of eco-friendly cleaning products.\nM: To get there, we will focus on our niche: customers willing to pay more for natural ingredients.\nM: In a moment, our marketing director will present the new positioning plan.",
+    "vi": "'our marketing director will present'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "According to the speaker, why should small firms avoid competing on price?",
+    "opts": [
+     "Customers prefer quality.",
+     "Prices are regulated.",
+     "It hurts their brand.",
+     "They lack economies of scale."
+    ],
+    "ans": 3,
+    "trans": "W: Welcome to today's seminar on competitive strategy.\nW: Many small firms try to compete on price, but they can rarely achieve the economies of scale that large companies enjoy.\nW: Instead, they should capitalize on what makes them unique.\nW: After the break, you'll analyze a case study in small groups.",
+    "vi": "'they can rarely achieve the economies of scale'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What will listeners do after the break?",
+    "opts": [
+     "Analyze a case study",
+     "Watch a video",
+     "Take a test",
+     "Hear another speaker"
+    ],
+    "ans": 0,
+    "trans": "W: Welcome to today's seminar on competitive strategy.\nW: Many small firms try to compete on price, but they can rarely achieve the economies of scale that large companies enjoy.\nW: Instead, they should capitalize on what makes them unique.\nW: After the break, you'll analyze a case study in small groups.",
+    "vi": "'you'll analyze a case study in small groups'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker suggest?",
+    "opts": [
+     "Lowering prices",
+     "Hiring a celebrity",
+     "Targeting a different age group",
+     "Delaying the launch"
+    ],
+    "ans": 2,
+    "trans": "M: Hi, Laura. It's Ben.\nM: I've reviewed the market research for the new snack line.\nM: Our target market of teenagers is already crowded with big brands, so the barrier to entry is high.\nM: Could we meet tomorrow to discuss focusing on adults instead?",
+    "vi": "'focusing on adults instead' → đổi nhóm tuổi mục tiêu.",
+    "lv": 3
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "______ rising costs, the company decided to outsource production.",
+    "opts": [
+     "In case",
+     "So that",
+     "In light of",
+     "As if"
+    ],
+    "ans": 2,
+    "exp": "In light of + N = xét đến, do. In case/As if/So that + mệnh đề.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The merger was postponed ______ further notice.",
+    "opts": [
+     "on",
+     "by",
+     "until",
+     "for"
+    ],
+    "ans": 2,
+    "exp": "until further notice = cho đến khi có thông báo mới (cụm cố định).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "______ our competitors, we offer free installation.",
+    "opts": [
+     "Unless",
+     "Despite of",
+     "Rather",
+     "Unlike"
+    ],
+    "ans": 3,
+    "exp": "Unlike + N = không giống như. Despite of sai (Despite không có of).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The plan was approved ______ the objections of two board members.",
+    "opts": [
+     "however",
+     "nevertheless",
+     "notwithstanding",
+     "although"
+    ],
+    "ans": 2,
+    "exp": "notwithstanding + N = bất chấp (giới từ trang trọng, 800+). nevertheless/however là trạng từ; although + mệnh đề.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Sales targets were set ______ last year's results.",
+    "opts": [
+     "on the basis of",
+     "apart",
+     "in spite",
+     "owing"
+    ],
+    "ans": 0,
+    "exp": "on the basis of = dựa trên.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "All decisions must be made ______ the company's mission statement.",
+    "opts": [
+     "with regard",
+     "in accordance with",
+     "in addition",
+     "in charge"
+    ],
+    "ans": 1,
+    "exp": "in accordance with = phù hợp với, theo. 'with regard' thiếu 'to'.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "______ the new strategy, sales rose by 18 percent.",
+    "opts": [
+     "Thanks to",
+     "As long as",
+     "Such as",
+     "Even though"
+    ],
+    "ans": 0,
+    "exp": "Thanks to + N = nhờ có. Even though/As long as + mệnh đề.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The company will expand into Asia ______ its strong position in Europe.",
+    "opts": [
+     "in terms",
+     "on the strength of",
+     "on behalf",
+     "with a view"
+    ],
+    "ans": 1,
+    "exp": "on the strength of = nhờ vào, dựa vào sức mạnh của. Các phương án thiếu giới từ đi kèm.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Ms. Park spoke ______ the CEO, who was unable to attend.",
+    "opts": [
+     "by means",
+     "in favor",
+     "instead",
+     "on behalf of"
+    ],
+    "ans": 3,
+    "exp": "on behalf of = thay mặt cho.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "______ market share, we are the second-largest firm in the region.",
+    "opts": [
+     "In case of",
+     "In return",
+     "In place",
+     "In terms of"
+    ],
+    "ans": 3,
+    "exp": "In terms of = xét về mặt.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The board voted ______ the proposal to enter the niche market.",
+    "opts": [
+     "on top of",
+     "in front of",
+     "in charge of",
+     "in favor of"
+    ],
+    "ans": 3,
+    "exp": "vote in favor of = bỏ phiếu ủng hộ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Customers can return products for any reason ______ the receipt is kept.",
+    "opts": [
+     "provided that",
+     "in spite of",
+     "regardless of",
+     "because of"
+    ],
+    "ans": 0,
+    "exp": "provided that + mệnh đề = với điều kiện là. Các giới từ cần N.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The new plan was developed ______ a team of outside consultants.",
+    "opts": [
+     "with the help of",
+     "by way",
+     "at the expense",
+     "in contrast"
+    ],
+    "ans": 0,
+    "exp": "with the help of = với sự giúp đỡ của.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "______ the launch, all staff will attend a product briefing.",
+    "opts": [
+     "Ahead",
+     "Before to",
+     "Prior to",
+     "In advance"
+    ],
+    "ans": 2,
+    "exp": "Prior to + N = trước khi. 'Before to' sai; 'in advance' cần 'of'; 'Ahead' cần 'of'.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The firm reduced prices ______ attracting younger customers.",
+    "opts": [
+     "with a view to",
+     "so as to",
+     "so that",
+     "in order to"
+    ],
+    "ans": 0,
+    "exp": "with a view to + V-ing = với mục đích. so as to / in order to + V nguyên mẫu; câu có V-ing → with a view to. Bẫy 800+.",
+    "lv": 3
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Bài báo + E-mail + Lịch họp",
+   "title": "Tuần 40 · Kova Coffee strategy",
+   "text": "[Văn bản 1: Bài báo] Kova Coffee rethinks its strategy\nBUSINESS WEEKLY — February 10\n\nKova Coffee, which has competed mainly on price for a decade, announced a new strategy yesterday. In light of rising bean costs, the company will no longer try to match the low prices of large chains. Instead, it will position itself as a premium brand focusing on rare, single-origin coffees.\n\nAs part of the plan, Kova will close 12 of its 80 stores and open three flagship cafés in major cities by the end of the year. The first flagship café will open in Seattle in April.\n\n[Văn bản 2: E-mail] Partnership proposal\nFrom: Nadia Ross, Highland Estates Coffee Farm\nTo: Kova Coffee Purchasing\nDate: February 14\n\nDear Kova team,\n\nI read about your new strategy in Business Weekly. Our family farm in Colombia produces small batches of single-origin coffee that have won several international awards.\n\nWe would be interested in a long-term supply agreement. We could deliver up to 2,000 kilograms per year, starting in May, which may be too late for your first flagship café but could serve the other two.\n\nI would be glad to send samples.\n\nNadia Ross\n\n[Văn bản 3: Lịch họp] Kova Purchasing team – March schedule\nKOVA COFFEE — PURCHASING TEAM, MARCH MEETINGS\n\nMarch 3 — Review supplier samples (Highland Estates, Andes Gold, Mount Kenya Co-op)\nMarch 10 — Tasting session with head of flagship cafés\nMarch 17 — Final supplier selection\nMarch 24 — Contract negotiations with selected supplier(s)\n\nNote: All decisions must be made in accordance with Kova's new sourcing policy.",
+   "qs": [
+    {
+     "q": "What is the main topic of the article?",
+     "opts": [
+      "A new coffee chain entering the market",
+      "A company's change of strategy",
+      "Falling coffee prices",
+      "A merger between two chains"
+     ],
+     "ans": 1,
+     "exp": "Kova 'announced a new strategy'.",
+     "lv": 1
+    },
+    {
+     "q": "According to the article, why is Kova changing its strategy?",
+     "opts": [
+      "Bean costs are rising.",
+      "Customers complained about quality.",
+      "It is moving overseas.",
+      "A competitor acquired it."
+     ],
+     "ans": 0,
+     "exp": "'In light of rising bean costs'.",
+     "lv": 2
+    },
+    {
+     "q": "Which café will Highland Estates most likely be unable to supply at its opening?",
+     "opts": [
+      "All 80 stores",
+      "The stores that will close",
+      "The Seattle café",
+      "The other two flagship cafés"
+     ],
+     "ans": 2,
+     "exp": "Liên kết VB1 (quán đầu tiên mở ở Seattle tháng 4) + VB2 (giao từ tháng 5 → quá muộn cho quán đầu tiên).",
+     "lv": 3
+    },
+    {
+     "q": "What is suggested about Ms. Ross's offer?",
+     "opts": [
+      "Her samples were received by Kova.",
+      "She lives in Seattle.",
+      "Her farm was rejected.",
+      "She sells to large chains."
+     ],
+     "ans": 0,
+     "exp": "VB3: 3/3 xem mẫu của Highland Estates → Kova đã nhận mẫu. Câu suy luận liên kết VB2 (đề nghị gửi mẫu) + VB3.",
+     "lv": 3
+    },
+    {
+     "q": "When will Kova choose its supplier?",
+     "opts": [
+      "March 17",
+      "March 3",
+      "March 10",
+      "March 24"
+     ],
+     "ans": 0,
+     "exp": "'March 17 — Final supplier selection'.",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Bài báo",
+     "title": "Kova Coffee rethinks its strategy",
+     "text": "BUSINESS WEEKLY — February 10\n\nKova Coffee, which has competed mainly on price for a decade, announced a new strategy yesterday. In light of rising bean costs, the company will no longer try to match the low prices of large chains. Instead, it will position itself as a premium brand focusing on rare, single-origin coffees.\n\nAs part of the plan, Kova will close 12 of its 80 stores and open three flagship cafés in major cities by the end of the year. The first flagship café will open in Seattle in April."
+    },
+    {
+     "type": "E-mail",
+     "title": "Partnership proposal",
+     "text": "From: Nadia Ross, Highland Estates Coffee Farm\nTo: Kova Coffee Purchasing\nDate: February 14\n\nDear Kova team,\n\nI read about your new strategy in Business Weekly. Our family farm in Colombia produces small batches of single-origin coffee that have won several international awards.\n\nWe would be interested in a long-term supply agreement. We could deliver up to 2,000 kilograms per year, starting in May, which may be too late for your first flagship café but could serve the other two.\n\nI would be glad to send samples.\n\nNadia Ross"
+    },
+    {
+     "type": "Lịch họp",
+     "title": "Kova Purchasing team – March schedule",
+     "text": "KOVA COFFEE — PURCHASING TEAM, MARCH MEETINGS\n\nMarch 3 — Review supplier samples (Highland Estates, Andes Gold, Mount Kenya Co-op)\nMarch 10 — Tasting session with head of flagship cafés\nMarch 17 — Final supplier selection\nMarch 24 — Contract negotiations with selected supplier(s)\n\nNote: All decisions must be made in accordance with Kova's new sourcing policy."
+    }
+   ]
+  }
+ },
+ {
+  "week": 41,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Quan hệ công chúng (PR)",
+  "grammarTopic": "Part 6: Collocation học thuật & thương mại",
+  "vocab": [
+   {
+    "w": "public relations",
+    "ipa": "/ˈpʌblɪk rɪˈleɪʃnz/",
+    "m": "(n) quan hệ công chúng (PR)",
+    "ex": "She manages public relations for the hotel group.",
+    "exVi": "Cô ấy phụ trách quan hệ công chúng cho chuỗi khách sạn.",
+    "lv": 2
+   },
+   {
+    "w": "press kit",
+    "ipa": "/pres kɪt/",
+    "m": "(n) bộ tài liệu báo chí",
+    "ex": "Each journalist received a press kit.",
+    "exVi": "Mỗi nhà báo nhận được bộ tài liệu báo chí.",
+    "lv": 3
+   },
+   {
+    "w": "reputation",
+    "ipa": "/ˌrepjuˈteɪʃn/",
+    "m": "(n) danh tiếng",
+    "ex": "The company has a reputation for quality.",
+    "exVi": "Công ty nổi tiếng về chất lượng.",
+    "lv": 2
+   },
+   {
+    "w": "image",
+    "ipa": "/ˈɪmɪdʒ/",
+    "m": "(n) hình ảnh (thương hiệu)",
+    "ex": "The new logo gives us a modern image.",
+    "exVi": "Logo mới mang lại hình ảnh hiện đại.",
+    "lv": 1
+   },
+   {
+    "w": "media coverage",
+    "ipa": "/ˈmiːdiə ˈkʌvərɪdʒ/",
+    "m": "(n) sự đưa tin của truyền thông",
+    "ex": "The event received wide media coverage.",
+    "exVi": "Sự kiện được truyền thông đưa tin rộng rãi.",
+    "lv": 2
+   },
+   {
+    "w": "press statement",
+    "ipa": "/pres ˈsteɪtmənt/",
+    "m": "(n) tuyên bố báo chí",
+    "ex": "The firm released a short press statement.",
+    "exVi": "Công ty phát một tuyên bố báo chí ngắn.",
+    "lv": 2
+   },
+   {
+    "w": "crisis communication",
+    "ipa": "/ˈkraɪsɪs kəˌmjuːnɪˈkeɪʃn/",
+    "m": "(n) truyền thông khủng hoảng",
+    "ex": "Our crisis communication plan was tested.",
+    "exVi": "Kế hoạch truyền thông khủng hoảng đã được thử nghiệm.",
+    "lv": 3
+   },
+   {
+    "w": "endorsement",
+    "ipa": "/ɪnˈdɔːrsmənt/",
+    "m": "(n) sự chứng thực, quảng bá (của người nổi tiếng)",
+    "ex": "The athlete's endorsement boosted sales.",
+    "exVi": "Sự quảng bá của vận động viên giúp tăng doanh số.",
+    "lv": 3
+   },
+   {
+    "w": "sponsorship",
+    "ipa": "/ˈspɑːnsərʃɪp/",
+    "m": "(n) sự tài trợ",
+    "ex": "Our sponsorship of the marathon raised our profile.",
+    "exVi": "Tài trợ giải marathon giúp nâng tầm thương hiệu.",
+    "lv": 2
+   },
+   {
+    "w": "goodwill",
+    "ipa": "/ˌɡʊdˈwɪl/",
+    "m": "(n) thiện chí, uy tín",
+    "ex": "The charity event created goodwill in the community.",
+    "exVi": "Sự kiện từ thiện tạo thiện cảm trong cộng đồng.",
+    "lv": 3
+   },
+   {
+    "w": "brand awareness",
+    "ipa": "/brænd əˈwernəs/",
+    "m": "(n) mức độ nhận biết thương hiệu",
+    "ex": "The campaign increased brand awareness.",
+    "exVi": "Chiến dịch tăng độ nhận biết thương hiệu.",
+    "lv": 2
+   },
+   {
+    "w": "public perception",
+    "ipa": "/ˈpʌblɪk pərˈsepʃn/",
+    "m": "(n) nhận thức của công chúng",
+    "ex": "Public perception of the bank has improved.",
+    "exVi": "Nhận thức của công chúng về ngân hàng đã tốt hơn.",
+    "lv": 3
+   },
+   {
+    "w": "damage control",
+    "ipa": "/ˈdæmɪdʒ kənˈtroʊl/",
+    "m": "(n) kiểm soát thiệt hại (uy tín)",
+    "ex": "The PR team went into damage control mode.",
+    "exVi": "Đội PR chuyển sang chế độ kiểm soát thiệt hại.",
+    "lv": 3
+   },
+   {
+    "w": "talking points",
+    "ipa": "/ˈtɔːkɪŋ pɔɪnts/",
+    "m": "(n) các ý chính cần nói",
+    "ex": "The spokesperson reviewed the talking points.",
+    "exVi": "Người phát ngôn xem lại các ý chính.",
+    "lv": 3
+   },
+   {
+    "w": "outreach",
+    "ipa": "/ˈaʊtriːtʃ/",
+    "m": "(n) hoạt động tiếp cận cộng đồng",
+    "ex": "Our outreach program visits local schools.",
+    "exVi": "Chương trình tiếp cận của chúng tôi đến thăm trường học.",
+    "lv": 3
+   },
+   {
+    "w": "influencer",
+    "ipa": "/ˈɪnfluənsər/",
+    "m": "(n) người có sức ảnh hưởng (mạng xã hội)",
+    "ex": "We hired an influencer to promote the product.",
+    "exVi": "Chúng tôi thuê người có ảnh hưởng quảng bá sản phẩm.",
+    "lv": 2
+   },
+   {
+    "w": "backlash",
+    "ipa": "/ˈbæklæʃ/",
+    "m": "(n) phản ứng dữ dội",
+    "ex": "The price increase caused a customer backlash.",
+    "exVi": "Việc tăng giá gây phản ứng dữ dội từ khách hàng.",
+    "lv": 3
+   },
+   {
+    "w": "favorable",
+    "ipa": "/ˈfeɪvərəbl/",
+    "m": "(adj) thuận lợi, tích cực",
+    "ex": "The product received favorable reviews.",
+    "exVi": "Sản phẩm nhận được đánh giá tích cực.",
+    "lv": 2
+   },
+   {
+    "w": "negative publicity",
+    "ipa": "/ˈneɡətɪv pʌbˈlɪsəti/",
+    "m": "(n) tiếng xấu trên truyền thông",
+    "ex": "The recall led to negative publicity.",
+    "exVi": "Vụ thu hồi khiến công ty bị truyền thông chỉ trích.",
+    "lv": 3
+   },
+   {
+    "w": "reputable",
+    "ipa": "/ˈrepjətəbl/",
+    "m": "(adj) có uy tín",
+    "ex": "Use only reputable suppliers.",
+    "exVi": "Chỉ dùng nhà cung cấp uy tín.",
+    "lv": 3
+   },
+   {
+    "w": "credibility",
+    "ipa": "/ˌkredəˈbɪləti/",
+    "m": "(n) sự đáng tin cậy",
+    "ex": "Errors in the report hurt our credibility.",
+    "exVi": "Sai sót trong báo cáo làm giảm uy tín.",
+    "lv": 3
+   },
+   {
+    "w": "community relations",
+    "ipa": "/kəˈmjuːnəti rɪˈleɪʃnz/",
+    "m": "(n) quan hệ cộng đồng",
+    "ex": "He was promoted to head of community relations.",
+    "exVi": "Anh ấy được thăng chức trưởng bộ phận quan hệ cộng đồng.",
+    "lv": 3
+   },
+   {
+    "w": "media inquiry",
+    "ipa": "/ˈmiːdiə ˈɪnkwəri/",
+    "m": "(n) yêu cầu thông tin từ báo chí",
+    "ex": "Direct all media inquiries to the PR office.",
+    "exVi": "Chuyển mọi yêu cầu từ báo chí cho phòng PR.",
+    "lv": 2
+   },
+   {
+    "w": "brand ambassador",
+    "ipa": "/brænd æmˈbæsədər/",
+    "m": "(n) đại sứ thương hiệu",
+    "ex": "The actor became our brand ambassador.",
+    "exVi": "Nam diễn viên trở thành đại sứ thương hiệu.",
+    "lv": 2
+   },
+   {
+    "w": "open letter",
+    "ipa": "/ˈoʊpən ˈletər/",
+    "m": "(n) thư ngỏ",
+    "ex": "The CEO published an open letter to customers.",
+    "exVi": "CEO đăng thư ngỏ gửi khách hàng.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 3,
+    "q": "What does the woman want to offer?",
+    "opts": [
+     "A refund on all products",
+     "Discount coupons",
+     "Free replacements",
+     "A product tour"
+    ],
+    "ans": 2,
+    "trans": "W: There's been a lot of negative publicity since the product recall.\nM: Should we publish an open letter to our customers?\nW: Yes, and let's offer free replacements to show we take it seriously.",
+    "vi": "'offer free replacements'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will the man do this morning?",
+    "opts": [
+     "Prepare talking points",
+     "Call journalists",
+     "Write an open letter",
+     "Visit the factory"
+    ],
+    "ans": 0,
+    "trans": "M: We've had over thirty media inquiries about the factory closure.\nW: Let's hold a short press conference instead of answering each one.\nM: Good idea. I'll prepare the talking points this morning.",
+    "vi": "'I'll prepare the talking points'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What happened after the sponsorship?",
+    "opts": [
+     "A new sponsor joined.",
+     "The marathon was canceled.",
+     "Sales fell.",
+     "Brand awareness increased."
+    ],
+    "ans": 3,
+    "trans": "W: Our sponsorship of the city marathon was a big success.\nM: Yes, brand awareness went up fifteen percent in the survey.\nW: Let's propose sponsoring it again next year.",
+    "vi": "'brand awareness went up fifteen percent'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Why does the woman want to use an influencer?",
+    "opts": [
+     "Competitors do it.",
+     "The target customers follow influencers.",
+     "It is cheaper than TV.",
+     "The CEO requested it."
+    ],
+    "ans": 1,
+    "trans": "M: Are you sure we should use an influencer for the launch?\nW: Our target customers are under twenty-five, and they follow influencers more than TV ads.\nM: That makes sense. Let's choose someone reputable, though.",
+    "vi": "Khách dưới 25 tuổi theo dõi influencer hơn quảng cáo TV.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman say about the visit?",
+    "opts": [
+     "It will be livestreamed.",
+     "Only staff are invited.",
+     "Two TV stations will cover it.",
+     "It has been postponed."
+    ],
+    "ans": 2,
+    "trans": "W: The new brand ambassador will visit our stores next week.\nM: Will there be any media coverage?\nW: Two TV stations have confirmed they'll send reporters.",
+    "vi": "'Two TV stations have confirmed'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Why is the speaker making the announcement?",
+    "opts": [
+     "To introduce a new CEO",
+     "To recruit volunteers",
+     "To respond to complaints about noise",
+     "To announce a new project"
+    ],
+    "ans": 2,
+    "trans": "M: Good morning. I'm Ian Cole, head of community relations at Verdant Energy.\nM: I'd like to address concerns about the noise from our new wind farm.\nM: Starting next month, the turbines will operate at reduced speed at night.\nM: We will also hold monthly open meetings at the town library.",
+    "vi": "'address concerns about the noise'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Where will meetings be held?",
+    "opts": [
+     "Online",
+     "At city hall",
+     "At the town library",
+     "At the wind farm"
+    ],
+    "ans": 2,
+    "trans": "M: Good morning. I'm Ian Cole, head of community relations at Verdant Energy.\nM: I'd like to address concerns about the noise from our new wind farm.\nM: Starting next month, the turbines will operate at reduced speed at night.\nM: We will also hold monthly open meetings at the town library.",
+    "vi": "'monthly open meetings at the town library'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker advise?",
+    "opts": [
+     "Delay any response",
+     "Respond quickly without guessing",
+     "Avoid speaking to the media",
+     "Hire an outside agency"
+    ],
+    "ans": 1,
+    "trans": "W: Welcome to our workshop on crisis communication.\nW: The first rule is simple: respond quickly, but never guess.\nW: Saying 'we are still collecting the facts' is better than giving wrong information that damages your credibility.\nW: Now, let's look at an example from a recent airline incident.",
+    "vi": "'respond quickly, but never guess'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What will listeners do next?",
+    "opts": [
+     "Write a press statement",
+     "Look at an example",
+     "Watch a news report",
+     "Take a break"
+    ],
+    "ans": 1,
+    "trans": "W: Welcome to our workshop on crisis communication.\nW: The first rule is simple: respond quickly, but never guess.\nW: Saying 'we are still collecting the facts' is better than giving wrong information that damages your credibility.\nW: Now, let's look at an example from a recent airline incident.",
+    "vi": "'let's look at an example from a recent airline incident'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What problem does the speaker mention?",
+    "opts": [
+     "The press kits have an old logo.",
+     "The launch was canceled.",
+     "The printer went out of business.",
+     "The kits are too expensive."
+    ],
+    "ans": 0,
+    "trans": "M: Hi, Ms. Varga. This is Peter from Brightline PR.\nM: The press kits for your product launch are ready.\nM: However, the printer used last year's logo on the cover.\nM: They'll reprint them at no cost, but they won't be ready until Thursday, the day before the launch.",
+    "vi": "'the printer used last year's logo'.",
+    "lv": 3
+   }
+  ],
+  "grammar": [
+   {
+    "part": 6,
+    "passage": "FOR IMMEDIATE RELEASE\n\nCalder Foods today issued a statement in response to customer concerns about the packaging of its new snack line. The company said it [1] full responsibility for the error. [2]. Calder will also [3] a thorough review of its quality control procedures. \"We are committed to [4] the trust of our customers,\" said CEO Mina Lau.",
+    "blank": 1,
+    "q": "The company said it ______ full responsibility for the error.",
+    "opts": [
+     "gives",
+     "does",
+     "makes",
+     "takes"
+    ],
+    "ans": 3,
+    "exp": "take responsibility for = chịu trách nhiệm (collocation).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "FOR IMMEDIATE RELEASE\n\nCalder Foods today issued a statement in response to customer concerns about the packaging of its new snack line. The company said it [1] full responsibility for the error. [2]. Calder will also [3] a thorough review of its quality control procedures. \"We are committed to [4] the trust of our customers,\" said CEO Mina Lau.",
+    "blank": 2,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [2].",
+    "opts": [
+     "Sales of the new line have exceeded expectations.",
+     "Calder Foods also produces frozen meals.",
+     "The snack line was launched in 2015.",
+     "Customers who bought the affected products may return them for a full refund."
+    ],
+    "ans": 3,
+    "exp": "Sau khi nhận trách nhiệm → biện pháp khắc phục (hoàn tiền) là mạch lạc.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "FOR IMMEDIATE RELEASE\n\nCalder Foods today issued a statement in response to customer concerns about the packaging of its new snack line. The company said it [1] full responsibility for the error. [2]. Calder will also [3] a thorough review of its quality control procedures. \"We are committed to [4] the trust of our customers,\" said CEO Mina Lau.",
+    "blank": 3,
+    "q": "Calder will also ______ a thorough review of its quality control procedures.",
+    "opts": [
+     "make up",
+     "conduct",
+     "hold on",
+     "perform on"
+    ],
+    "ans": 1,
+    "exp": "conduct a review = tiến hành rà soát.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "FOR IMMEDIATE RELEASE\n\nCalder Foods today issued a statement in response to customer concerns about the packaging of its new snack line. The company said it [1] full responsibility for the error. [2]. Calder will also [3] a thorough review of its quality control procedures. \"We are committed to [4] the trust of our customers,\" said CEO Mina Lau.",
+    "blank": 4,
+    "q": "We are committed to ______ the trust of our customers.",
+    "opts": [
+     "be regained",
+     "regained",
+     "regaining",
+     "regain"
+    ],
+    "ans": 2,
+    "exp": "be committed to + V-ing; collocation regain trust = lấy lại niềm tin.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Partners,\n\nWe are delighted to announce that Orbit Telecom has been named the official sponsor of the National Science Fair. This partnership will help us [1] awareness of careers in technology among young people. [2], we will provide free internet access to all participating schools. [3]. We look forward to [4] your continued support.\n\nSincerely,\nOrbit Telecom",
+    "blank": 1,
+    "q": "This partnership will help us ______ awareness of careers in technology among young people.",
+    "opts": [
+     "raise",
+     "arise",
+     "lift up",
+     "rise"
+    ],
+    "ans": 0,
+    "exp": "raise awareness (ngoại động từ + tân ngữ). rise/arise là nội động từ.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Partners,\n\nWe are delighted to announce that Orbit Telecom has been named the official sponsor of the National Science Fair. This partnership will help us [1] awareness of careers in technology among young people. [2], we will provide free internet access to all participating schools. [3]. We look forward to [4] your continued support.\n\nSincerely,\nOrbit Telecom",
+    "blank": 2,
+    "q": "______, we will provide free internet access to all participating schools.",
+    "opts": [
+     "Even so",
+     "In addition",
+     "On the contrary",
+     "Otherwise"
+    ],
+    "ans": 1,
+    "exp": "Bổ sung hoạt động → In addition.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Partners,\n\nWe are delighted to announce that Orbit Telecom has been named the official sponsor of the National Science Fair. This partnership will help us [1] awareness of careers in technology among young people. [2], we will provide free internet access to all participating schools. [3]. We look forward to [4] your continued support.\n\nSincerely,\nOrbit Telecom",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "Science fairs are popular in many countries.",
+     "Our network covers 98 percent of the country.",
+     "Details about the fair will be posted on our website next month.",
+     "We apologize for the service interruption."
+    ],
+    "ans": 2,
+    "exp": "Thông tin tiếp theo về sự kiện, trước câu kết → hợp lý nhất.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Partners,\n\nWe are delighted to announce that Orbit Telecom has been named the official sponsor of the National Science Fair. This partnership will help us [1] awareness of careers in technology among young people. [2], we will provide free internet access to all participating schools. [3]. We look forward to [4] your continued support.\n\nSincerely,\nOrbit Telecom",
+    "blank": 4,
+    "q": "We look forward to ______ your continued support.",
+    "opts": [
+     "received",
+     "receiving",
+     "receive",
+     "be received"
+    ],
+    "ans": 1,
+    "exp": "look forward to + V-ing. Bẫy kinh điển.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "MEMO\nTo: All Store Managers\nFrom: Public Relations Department\n\nLast week's social media post about our pricing policy generated a strong backlash. To [1] the damage, please do not comment on the issue to customers or reporters. All media inquiries should be directed to our office, which will [2] an official response by Friday. [3]. We will [4] a training session on handling customer questions next week.",
+    "blank": 1,
+    "q": "To ______ the damage, please do not comment on the issue to customers or reporters.",
+    "opts": [
+     "limit",
+     "lower down",
+     "restrict to",
+     "decrease of"
+    ],
+    "ans": 0,
+    "exp": "limit the damage = hạn chế thiệt hại.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "MEMO\nTo: All Store Managers\nFrom: Public Relations Department\n\nLast week's social media post about our pricing policy generated a strong backlash. To [1] the damage, please do not comment on the issue to customers or reporters. All media inquiries should be directed to our office, which will [2] an official response by Friday. [3]. We will [4] a training session on handling customer questions next week.",
+    "blank": 2,
+    "q": "All media inquiries should be directed to our office, which will ______ an official response by Friday.",
+    "opts": [
+     "issue",
+     "say",
+     "speak",
+     "tell"
+    ],
+    "ans": 0,
+    "exp": "issue a response/statement = đưa ra phản hồi chính thức.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "MEMO\nTo: All Store Managers\nFrom: Public Relations Department\n\nLast week's social media post about our pricing policy generated a strong backlash. To [1] the damage, please do not comment on the issue to customers or reporters. All media inquiries should be directed to our office, which will [2] an official response by Friday. [3]. We will [4] a training session on handling customer questions next week.",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "The post was very popular with customers.",
+     "Reporters are welcome to visit any store.",
+     "Our prices have not changed in ten years.",
+     "Until then, please refer customers to the FAQ page on our website."
+    ],
+    "ans": 3,
+    "exp": "Trong lúc chờ phản hồi chính thức → hướng dẫn tạm thời. Loại các câu mâu thuẫn ('reporters welcome', 'popular').",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "MEMO\nTo: All Store Managers\nFrom: Public Relations Department\n\nLast week's social media post about our pricing policy generated a strong backlash. To [1] the damage, please do not comment on the issue to customers or reporters. All media inquiries should be directed to our office, which will [2] an official response by Friday. [3]. We will [4] a training session on handling customer questions next week.",
+    "blank": 4,
+    "q": "We will ______ a training session on handling customer questions next week.",
+    "opts": [
+     "take",
+     "make",
+     "do",
+     "hold"
+    ],
+    "ans": 3,
+    "exp": "hold a session/meeting = tổ chức buổi.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Lumi Cosmetics has [1] a partnership with the actress Clara Moreno, who will serve as its brand ambassador. The company hopes the endorsement will [2] its appeal to younger customers. [3] her strong social media presence, analysts expect a significant increase in online sales.",
+    "blank": 1,
+    "q": "Lumi Cosmetics has ______ a partnership with the actress Clara Moreno.",
+    "opts": [
+     "made up",
+     "built up",
+     "done",
+     "formed"
+    ],
+    "ans": 3,
+    "exp": "form a partnership = thiết lập quan hệ đối tác.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Lumi Cosmetics has [1] a partnership with the actress Clara Moreno, who will serve as its brand ambassador. The company hopes the endorsement will [2] its appeal to younger customers. [3] her strong social media presence, analysts expect a significant increase in online sales.",
+    "blank": 2,
+    "q": "The company hopes the endorsement will ______ its appeal to younger customers.",
+    "opts": [
+     "widen up",
+     "grow up",
+     "spread out",
+     "broaden"
+    ],
+    "ans": 3,
+    "exp": "broaden appeal = mở rộng sức hút.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Lumi Cosmetics has [1] a partnership with the actress Clara Moreno, who will serve as its brand ambassador. The company hopes the endorsement will [2] its appeal to younger customers. [3] her strong social media presence, analysts expect a significant increase in online sales.",
+    "blank": 3,
+    "q": "______ her strong social media presence, analysts expect a significant increase in online sales.",
+    "opts": [
+     "Unless",
+     "Given",
+     "Whereas",
+     "Although"
+    ],
+    "ans": 1,
+    "exp": "Given + N = xét đến. Các phương án còn lại + mệnh đề.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Thông cáo báo chí + Bài báo + E-mail",
+   "title": "Tuần 41 · Tessa Air response",
+   "text": "[Văn bản 1: Thông cáo báo chí] Tessa Air statement\nTESSA AIR — PRESS STATEMENT, July 8\n\nOn July 6, a computer system failure caused the cancellation of 140 Tessa Air flights. We sincerely apologize to the more than 15,000 passengers affected.\n\nAll affected passengers will receive a full refund and a travel voucher worth $150. Vouchers will be sent by e-mail by July 15 and can be used for any Tessa Air flight within 12 months.\n\nMedia inquiries: press@tessaair.com\n\n[Văn bản 2: Bài báo] Airline praised for response\nTRAVEL TODAY — July 12\n\nPublic perception of Tessa Air appears to have recovered quickly after last week's system failure. A survey by the Travel Research Group found that 68 percent of affected passengers were satisfied with the airline's response.\n\nPR experts say the airline acted wisely by apologizing within 48 hours and offering compensation without requiring passengers to submit a claim. \"Speed and transparency are the key to damage control,\" said consultant Raj Mehta.\n\n[Văn bản 3: E-mail] Voucher not received\nFrom: Helen Brooks\nTo: customer.care@tessaair.com\nDate: July 20\n\nHello,\n\nMy flight from Denver to Miami was canceled on July 6. I received my refund on July 10, which I appreciate. However, I have not yet received the travel voucher mentioned in your press statement. I am planning a trip in September and would like to use it.\n\nBooking reference: TX4471\n\nHelen Brooks",
+   "qs": [
+    {
+     "q": "What caused the flight cancellations?",
+     "opts": [
+      "A computer system failure",
+      "A labor strike",
+      "An airport closure",
+      "Bad weather"
+     ],
+     "ans": 0,
+     "exp": "'a computer system failure caused the cancellation'.",
+     "lv": 1
+    },
+    {
+     "q": "According to the article, what did PR experts praise?",
+     "opts": [
+      "Its advertising campaign",
+      "Its new computer system",
+      "Its low ticket prices",
+      "The airline's quick apology and compensation"
+     ],
+     "ans": 3,
+     "exp": "'apologizing within 48 hours and offering compensation'.",
+     "lv": 2
+    },
+    {
+     "q": "In the article, the word \"recovered\" in paragraph 1, line 1, is closest in meaning to",
+     "opts": [
+      "repaired",
+      "improved",
+      "found",
+      "collected"
+     ],
+     "ans": 1,
+     "exp": "Perception 'recovered' = cải thiện trở lại → improved.",
+     "lv": 3
+    },
+    {
+     "q": "Why is Ms. Brooks writing?",
+     "opts": [
+      "She was charged twice.",
+      "She wants to change her flight.",
+      "Her refund is missing.",
+      "Her voucher is late."
+     ],
+     "ans": 3,
+     "exp": "Chưa nhận voucher; theo VB1 phải gửi trước 15/7, hôm nay 20/7 → trễ. Liên kết VB1 + VB3.",
+     "lv": 3
+    },
+    {
+     "q": "What is suggested about Ms. Brooks's planned trip in September?",
+     "opts": [
+      "It will be with another airline.",
+      "It is a business trip.",
+      "It has already been paid for.",
+      "She could use the voucher for it."
+     ],
+     "ans": 3,
+     "exp": "Voucher dùng được trong 12 tháng (VB1) → tháng 9 vẫn trong hạn. Câu suy luận liên kết.",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông cáo báo chí",
+     "title": "Tessa Air statement",
+     "text": "TESSA AIR — PRESS STATEMENT, July 8\n\nOn July 6, a computer system failure caused the cancellation of 140 Tessa Air flights. We sincerely apologize to the more than 15,000 passengers affected.\n\nAll affected passengers will receive a full refund and a travel voucher worth $150. Vouchers will be sent by e-mail by July 15 and can be used for any Tessa Air flight within 12 months.\n\nMedia inquiries: press@tessaair.com"
+    },
+    {
+     "type": "Bài báo",
+     "title": "Airline praised for response",
+     "text": "TRAVEL TODAY — July 12\n\nPublic perception of Tessa Air appears to have recovered quickly after last week's system failure. A survey by the Travel Research Group found that 68 percent of affected passengers were satisfied with the airline's response.\n\nPR experts say the airline acted wisely by apologizing within 48 hours and offering compensation without requiring passengers to submit a claim. \"Speed and transparency are the key to damage control,\" said consultant Raj Mehta."
+    },
+    {
+     "type": "E-mail",
+     "title": "Voucher not received",
+     "text": "From: Helen Brooks\nTo: customer.care@tessaair.com\nDate: July 20\n\nHello,\n\nMy flight from Denver to Miami was canceled on July 6. I received my refund on July 10, which I appreciate. However, I have not yet received the travel voucher mentioned in your press statement. I am planning a trip in September and would like to use it.\n\nBooking reference: TX4471\n\nHelen Brooks"
+    }
+   ]
+  }
+ },
+ {
+  "week": 42,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Quản trị rủi ro",
+  "grammarTopic": "Bẫy thì & thể bị động nâng cao",
+  "vocab": [
+   {
+    "w": "risk management",
+    "ipa": "/rɪsk ˈmænɪdʒmənt/",
+    "m": "(n) quản trị rủi ro",
+    "ex": "Risk management is part of every project.",
+    "exVi": "Quản trị rủi ro là một phần của mọi dự án.",
+    "lv": 2
+   },
+   {
+    "w": "risk assessment",
+    "ipa": "/rɪsk əˈsesmənt/",
+    "m": "(n) đánh giá rủi ro",
+    "ex": "A risk assessment must be done before the event.",
+    "exVi": "Phải đánh giá rủi ro trước sự kiện.",
+    "lv": 2
+   },
+   {
+    "w": "mitigate",
+    "ipa": "/ˈmɪtɪɡeɪt/",
+    "m": "(v) giảm nhẹ",
+    "ex": "Insurance helps mitigate financial losses.",
+    "exVi": "Bảo hiểm giúp giảm nhẹ tổn thất tài chính.",
+    "lv": 3
+   },
+   {
+    "w": "exposure",
+    "ipa": "/ɪkˈspoʊʒər/",
+    "m": "(n) mức độ rủi ro, sự tiếp xúc",
+    "ex": "We reduced our exposure to currency risk.",
+    "exVi": "Chúng tôi giảm rủi ro tỷ giá.",
+    "lv": 3
+   },
+   {
+    "w": "hazard",
+    "ipa": "/ˈhæzərd/",
+    "m": "(n) mối nguy hiểm",
+    "ex": "Wet floors are a safety hazard.",
+    "exVi": "Sàn ướt là mối nguy về an toàn.",
+    "lv": 2
+   },
+   {
+    "w": "liability insurance",
+    "ipa": "/ˌlaɪəˈbɪləti ɪnˈʃʊrəns/",
+    "m": "(n) bảo hiểm trách nhiệm",
+    "ex": "All contractors must carry liability insurance.",
+    "exVi": "Mọi nhà thầu phải có bảo hiểm trách nhiệm.",
+    "lv": 3
+   },
+   {
+    "w": "contingency fund",
+    "ipa": "/kənˈtɪndʒənsi fʌnd/",
+    "m": "(n) quỹ dự phòng",
+    "ex": "We set aside 10 percent as a contingency fund.",
+    "exVi": "Chúng tôi dành 10% làm quỹ dự phòng.",
+    "lv": 3
+   },
+   {
+    "w": "vulnerability",
+    "ipa": "/ˌvʌlnərəˈbɪləti/",
+    "m": "(n) điểm yếu dễ bị tổn thương",
+    "ex": "The test found a vulnerability in our network.",
+    "exVi": "Kiểm tra phát hiện lỗ hổng trong mạng.",
+    "lv": 3
+   },
+   {
+    "w": "probability",
+    "ipa": "/ˌprɑːbəˈbɪləti/",
+    "m": "(n) xác suất, khả năng",
+    "ex": "The probability of delay is low.",
+    "exVi": "Khả năng bị trễ là thấp.",
+    "lv": 2
+   },
+   {
+    "w": "worst-case scenario",
+    "ipa": "/ˌwɜːrst keɪs səˈnærioʊ/",
+    "m": "(n) kịch bản xấu nhất",
+    "ex": "In the worst-case scenario, the launch moves to May.",
+    "exVi": "Trường hợp xấu nhất, buổi ra mắt dời sang tháng 5.",
+    "lv": 2
+   },
+   {
+    "w": "precaution",
+    "ipa": "/prɪˈkɔːʃn/",
+    "m": "(n) biện pháp phòng ngừa",
+    "ex": "As a precaution, all data is backed up daily.",
+    "exVi": "Để phòng ngừa, dữ liệu được sao lưu hằng ngày.",
+    "lv": 2
+   },
+   {
+    "w": "precautionary",
+    "ipa": "/prɪˈkɔːʃəneri/",
+    "m": "(adj) mang tính phòng ngừa",
+    "ex": "The plant was closed as a precautionary measure.",
+    "exVi": "Nhà máy đóng cửa như biện pháp phòng ngừa.",
+    "lv": 3
+   },
+   {
+    "w": "disruption",
+    "ipa": "/dɪsˈrʌpʃn/",
+    "m": "(n) sự gián đoạn",
+    "ex": "The storm caused disruption to supply chains.",
+    "exVi": "Cơn bão gây gián đoạn chuỗi cung ứng.",
+    "lv": 2
+   },
+   {
+    "w": "volatility",
+    "ipa": "/ˌvɑːləˈtɪləti/",
+    "m": "(n) sự biến động",
+    "ex": "Market volatility worried investors.",
+    "exVi": "Biến động thị trường khiến nhà đầu tư lo lắng.",
+    "lv": 3
+   },
+   {
+    "w": "hedge",
+    "ipa": "/hedʒ/",
+    "m": "(v) phòng ngừa rủi ro (tài chính)",
+    "ex": "The airline hedges against rising fuel prices.",
+    "exVi": "Hãng bay phòng ngừa rủi ro giá nhiên liệu tăng.",
+    "lv": 3
+   },
+   {
+    "w": "insurer",
+    "ipa": "/ɪnˈʃʊrər/",
+    "m": "(n) công ty bảo hiểm",
+    "ex": "The insurer paid for the damage.",
+    "exVi": "Công ty bảo hiểm đã chi trả thiệt hại.",
+    "lv": 2
+   },
+   {
+    "w": "safety margin",
+    "ipa": "/ˈseɪfti ˈmɑːrdʒɪn/",
+    "m": "(n) biên an toàn",
+    "ex": "We built a safety margin into the schedule.",
+    "exVi": "Chúng tôi dành biên an toàn trong lịch trình.",
+    "lv": 3
+   },
+   {
+    "w": "threat",
+    "ipa": "/θret/",
+    "m": "(n) mối đe dọa",
+    "ex": "Cyberattacks are a growing threat.",
+    "exVi": "Tấn công mạng là mối đe dọa ngày càng tăng.",
+    "lv": 2
+   },
+   {
+    "w": "resilience",
+    "ipa": "/rɪˈzɪliəns/",
+    "m": "(n) khả năng phục hồi",
+    "ex": "The crisis tested the company's resilience.",
+    "exVi": "Khủng hoảng thử thách khả năng phục hồi của công ty.",
+    "lv": 3
+   },
+   {
+    "w": "crisis",
+    "ipa": "/ˈkraɪsɪs/",
+    "m": "(n) khủng hoảng",
+    "ex": "The team handled the crisis well.",
+    "exVi": "Nhóm đã xử lý khủng hoảng tốt.",
+    "lv": 2
+   },
+   {
+    "w": "assess",
+    "ipa": "/əˈses/",
+    "m": "(v) đánh giá",
+    "ex": "Engineers assessed the damage.",
+    "exVi": "Kỹ sư đã đánh giá thiệt hại.",
+    "lv": 2
+   },
+   {
+    "w": "backup plan",
+    "ipa": "/ˈbækʌp plæn/",
+    "m": "(n) kế hoạch dự phòng",
+    "ex": "Always have a backup plan for outdoor events.",
+    "exVi": "Luôn có kế hoạch dự phòng cho sự kiện ngoài trời.",
+    "lv": 1
+   },
+   {
+    "w": "early warning",
+    "ipa": "/ˈɜːrli ˈwɔːrnɪŋ/",
+    "m": "(n) cảnh báo sớm",
+    "ex": "The system gives an early warning of problems.",
+    "exVi": "Hệ thống cảnh báo sớm các sự cố.",
+    "lv": 2
+   },
+   {
+    "w": "business continuity",
+    "ipa": "/ˈbɪznəs ˌkɑːntɪˈnuːəti/",
+    "m": "(n) tính liên tục trong kinh doanh",
+    "ex": "Our business continuity plan covers power failures.",
+    "exVi": "Kế hoạch duy trì hoạt động bao gồm sự cố mất điện.",
+    "lv": 3
+   },
+   {
+    "w": "fallback",
+    "ipa": "/ˈfɔːlbæk/",
+    "m": "(n, adj) phương án dự phòng",
+    "ex": "If the server fails, the fallback system starts.",
+    "exVi": "Nếu máy chủ hỏng, hệ thống dự phòng khởi động.",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 3,
+    "q": "What must the speakers do by Wednesday?",
+    "opts": [
+     "Check the forecast",
+     "Cancel the conference",
+     "Confirm a booking",
+     "Notify guests"
+    ],
+    "ans": 2,
+    "trans": "W: The weather forecast says there may be a storm on the day of our outdoor conference.\nM: Do we have a backup plan?\nW: Yes, the hotel can give us its ballroom, but we must confirm by Wednesday.",
+    "vi": "'we must confirm by Wednesday'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "When will the problem most likely be fixed?",
+    "opts": [
+     "It has already been fixed",
+     "This morning",
+     "Tonight",
+     "Next week"
+    ],
+    "ans": 2,
+    "trans": "M: The security test found a vulnerability in our customer database.\nW: Has it been fixed?\nM: Not yet. The IT team expects to install a patch tonight.",
+    "vi": "'install a patch tonight'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Raising prices",
+     "Closing the factory",
+     "Waiting for the flood to end",
+     "Contacting another supplier"
+    ],
+    "ans": 3,
+    "trans": "W: Our main supplier is in the area affected by the flooding.\nM: That could disrupt production for weeks.\nW: Let's contact our secondary supplier and ask how quickly they can deliver.",
+    "vi": "'contact our secondary supplier'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What did the finance team do in January?",
+    "opts": [
+     "Cut staff",
+     "Hedged against rising fuel prices",
+     "Sold company vehicles",
+     "Switched suppliers"
+    ],
+    "ans": 1,
+    "trans": "M: Fuel prices have been very volatile this year.\nW: That's why the finance team hedged against price increases in January.\nM: Smart move. It's saved us a lot of money.",
+    "vi": "'hedged against price increases in January'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Why should the speakers start immediately?",
+    "opts": [
+     "The insurer is closing.",
+     "A storm is coming.",
+     "Prices will rise.",
+     "The policy expires soon."
+    ],
+    "ans": 3,
+    "trans": "W: The insurer wants a full risk assessment before renewing our policy.\nM: That will take at least two weeks.\nW: Then we should start immediately. The policy expires at the end of the month.",
+    "vi": "'The policy expires at the end of the month'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "Why is the third floor closed?",
+    "opts": [
+     "For cleaning",
+     "For a meeting",
+     "Because of a power failure",
+     "So that engineers can inspect damage"
+    ],
+    "ans": 3,
+    "trans": "W: Attention, all staff.\nW: As a precautionary measure, the third floor will be closed today while engineers assess a crack in the ceiling.\nW: Employees who normally work on that floor should use the meeting rooms on the first floor.\nW: We will send an update by 3 P.M.",
+    "vi": "'while engineers assess a crack in the ceiling'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Where should affected employees work?",
+    "opts": [
+     "On the second floor",
+     "At home",
+     "In the cafeteria",
+     "In first-floor meeting rooms"
+    ],
+    "ans": 3,
+    "trans": "W: Attention, all staff.\nW: As a precautionary measure, the third floor will be closed today while engineers assess a crack in the ceiling.\nW: Employees who normally work on that floor should use the meeting rooms on the first floor.\nW: We will send an update by 3 P.M.",
+    "vi": "'use the meeting rooms on the first floor'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What happened last year?",
+    "opts": [
+     "A server was stolen.",
+     "The company lost a major client.",
+     "A power failure stopped order processing.",
+     "A fire damaged the office."
+    ],
+    "ans": 2,
+    "trans": "M: Welcome to this training on business continuity.\nM: Last year, a power failure shut down our data center for six hours, and orders could not be processed.\nM: Since then, a fallback server has been installed in another city.\nM: Today, we'll practice what each department should do if the main system goes down.",
+    "vi": "'a power failure shut down our data center ... orders could not be processed'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What has the company done since then?",
+    "opts": [
+     "Changed power companies",
+     "Hired more staff",
+     "Installed a backup server",
+     "Moved its headquarters"
+    ],
+    "ans": 2,
+    "trans": "M: Welcome to this training on business continuity.\nM: Last year, a power failure shut down our data center for six hours, and orders could not be processed.\nM: Since then, a fallback server has been installed in another city.\nM: Today, we'll practice what each department should do if the main system goes down.",
+    "vi": "'a fallback server has been installed' → máy chủ dự phòng.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What must happen before coverage is increased?",
+    "opts": [
+     "A meeting with a lawyer",
+     "A payment",
+     "An inspection",
+     "A contract signing"
+    ],
+    "ans": 2,
+    "trans": "W: Hello, Mr. Grant. This is Julia from Westfield Insurance.\nW: I've reviewed your request to increase coverage for your warehouse.\nW: Before we can do that, an inspector needs to check the fire safety equipment.\nW: Could you let me know a convenient day next week?",
+    "vi": "'an inspector needs to check the fire safety equipment'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "By the time the storm reached the coast, all employees ______.",
+    "opts": [
+     "had been evacuated",
+     "have been evacuated",
+     "evacuated",
+     "were evacuating"
+    ],
+    "ans": 0,
+    "exp": "By the time + QKĐ → QK hoàn thành; nhân viên ĐƯỢC sơ tán → bị động had been evacuated.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The new safety procedures ______ since the accident last year.",
+    "opts": [
+     "implemented",
+     "have been implemented",
+     "had implemented",
+     "are implementing"
+    ],
+    "ans": 1,
+    "exp": "since + mốc quá khứ → HTHT; quy trình ĐƯỢC áp dụng → have been implemented.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The risk assessment ______ when the inspectors arrived.",
+    "opts": [
+     "has still completed",
+     "was still being completed",
+     "is still completing",
+     "still completed"
+    ],
+    "ans": 1,
+    "exp": "Đang diễn ra tại thời điểm quá khứ + bị động → was being completed (QKTD bị động).",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "All contractors are required ______ liability insurance.",
+    "opts": [
+     "having",
+     "to have",
+     "have",
+     "had"
+    ],
+    "ans": 1,
+    "exp": "be required to V.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The data ______ every night to prevent loss.",
+    "opts": [
+     "is backed up",
+     "backed up",
+     "is backing up",
+     "backs up"
+    ],
+    "ans": 0,
+    "exp": "Thói quen (every night) + bị động → HTĐ bị động.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "By next March, the backup system ______ for two years.",
+    "opts": [
+     "is used",
+     "has been used",
+     "will have been used",
+     "will use"
+    ],
+    "ans": 2,
+    "exp": "By + mốc tương lai + for khoảng → TL hoàn thành; hệ thống ĐƯỢC dùng → bị động.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The plant had to close after a crack ______ in the main wall.",
+    "opts": [
+     "had discovering",
+     "has discovered",
+     "was discovered",
+     "discovered"
+    ],
+    "ans": 2,
+    "exp": "Vết nứt ĐƯỢC phát hiện → bị động QKĐ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Insurers ______ to cover the losses caused by the flood.",
+    "opts": [
+     "are expected",
+     "expect to be",
+     "expected",
+     "are expecting"
+    ],
+    "ans": 0,
+    "exp": "be expected to V = được dự kiến sẽ. Insurers là bên bị 'kỳ vọng' → bị động.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The vulnerability ______ before hackers could use it.",
+    "opts": [
+     "fixes",
+     "had fixed",
+     "was fixing",
+     "had been fixed"
+    ],
+    "ans": 3,
+    "exp": "Sự việc xảy ra TRƯỚC một hành động quá khứ khác + bị động → had been fixed.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The event ______ unless the weather improves.",
+    "opts": [
+     "will cancel",
+     "is canceled",
+     "will be canceled",
+     "canceled"
+    ],
+    "ans": 2,
+    "exp": "Mệnh đề chính tương lai, sự kiện BỊ hủy → will be canceled. (Mệnh đề unless dùng HTĐ.)",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The fire alarm system is currently ______.",
+    "opts": [
+     "upgraded",
+     "been upgraded",
+     "upgrading",
+     "being upgraded"
+    ],
+    "ans": 3,
+    "exp": "currently + bị động tiếp diễn: is being V3.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Ms. Kim ______ to head the risk management team last month.",
+    "opts": [
+     "was appointed",
+     "has appointed",
+     "appointed",
+     "had appointed"
+    ],
+    "ans": 0,
+    "exp": "Cô ấy ĐƯỢC bổ nhiệm → bị động QKĐ (last month).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The report recommends that every department ______ a backup plan.",
+    "opts": [
+     "having",
+     "has",
+     "have",
+     "to have"
+    ],
+    "ans": 2,
+    "exp": "recommend that S + V nguyên mẫu (giả định cách) → have. Bẫy: has.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Had the risks ______ earlier, the losses could have been avoided.",
+    "opts": [
+     "identifying",
+     "to identify",
+     "been identified",
+     "identified"
+    ],
+    "ans": 2,
+    "exp": "Đảo ngữ ĐK loại 3 + bị động: Had + S + been V3.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Market volatility is expected to ______ for the rest of the year.",
+    "opts": [
+     "be continued",
+     "continued",
+     "continuing",
+     "continue"
+    ],
+    "ans": 3,
+    "exp": "continue là nội động từ (không dùng bị động trong ngữ cảnh này) → to continue. Bẫy: chọn bị động thừa.",
+    "lv": 3
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Thông báo + E-mail + E-mail",
+   "title": "Tuần 42 · Storm procedures",
+   "text": "[Văn bản 1: Thông báo] Severe weather procedures\nHARBORVIEW LOGISTICS — SEVERE WEATHER PROCEDURES\n\nWhen a storm warning is issued:\n1. Warehouse operations will stop two hours before the storm is expected to arrive.\n2. Drivers must return vehicles to the main depot. Deliveries in progress may be completed only if they can be finished at least one hour before the storm.\n3. Office staff will work from home.\n4. Customers will be notified by e-mail of any delays.\n\nContact the Operations Manager, Leo Brandt, with questions.\n\n[Văn bản 2: E-mail] Storm warning\nFrom: Leo Brandt\nTo: All Harborview staff\nDate: Tuesday, October 3, 9:00 A.M.\n\nA storm warning has been issued for our area. The storm is expected to arrive at 6 P.M. today and to continue until noon tomorrow. Please follow the severe weather procedures. The warehouse will reopen at 2 P.M. tomorrow once the site has been inspected.\n\nLeo\n\n[Văn bản 3: E-mail] Delivery question\nFrom: Sam Okafor, Driver\nTo: Leo Brandt\nDate: Tuesday, October 3, 3:30 P.M.\n\nHi Leo,\n\nI have one more delivery to a customer in Eastwood. The drive takes about 90 minutes, and unloading takes about 30 minutes. Should I go ahead, or should I bring the truck back to the depot now?\n\nSam",
+   "qs": [
+    {
+     "q": "What is the purpose of the first document?",
+     "opts": [
+      "To describe delivery routes",
+      "To introduce a new manager",
+      "To explain procedures for storms",
+      "To announce a new depot"
+     ],
+     "ans": 2,
+     "exp": "Tiêu đề 'SEVERE WEATHER PROCEDURES'.",
+     "lv": 1
+    },
+    {
+     "q": "When will warehouse operations stop on October 3?",
+     "opts": [
+      "At 4 P.M.",
+      "At 2 P.M.",
+      "At 6 P.M.",
+      "At 3:30 P.M."
+     ],
+     "ans": 0,
+     "exp": "Liên kết VB1 (dừng 2 tiếng trước bão) + VB2 (bão 6 P.M.) → 4 P.M.",
+     "lv": 3
+    },
+    {
+     "q": "What will office staff do on October 3?",
+     "opts": [
+      "Contact customers by phone",
+      "Work from home",
+      "Leave at noon",
+      "Help in the warehouse"
+     ],
+     "ans": 1,
+     "exp": "Quy định 3: 'Office staff will work from home'.",
+     "lv": 2
+    },
+    {
+     "q": "What should Mr. Okafor most likely be told?",
+     "opts": [
+      "Wait until tomorrow at the customer's site",
+      "Return the truck to the depot",
+      "Take a different route",
+      "Complete the delivery"
+     ],
+     "ans": 1,
+     "exp": "Liên kết: bắt đầu 3:30 + 90 phút + 30 phút = 5:30 P.M. (chỉ 30 phút trước bão) < yêu cầu xong trước 1 tiếng (5 P.M.) → phải về depot. Dạng tính giờ 800+.",
+     "lv": 3
+    },
+    {
+     "q": "What must happen before the warehouse reopens?",
+     "opts": [
+      "Customers must be notified.",
+      "The site must be inspected.",
+      "The power must be restored.",
+      "Drivers must return."
+     ],
+     "ans": 1,
+     "exp": "'once the site has been inspected'.",
+     "lv": 2
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông báo",
+     "title": "Severe weather procedures",
+     "text": "HARBORVIEW LOGISTICS — SEVERE WEATHER PROCEDURES\n\nWhen a storm warning is issued:\n1. Warehouse operations will stop two hours before the storm is expected to arrive.\n2. Drivers must return vehicles to the main depot. Deliveries in progress may be completed only if they can be finished at least one hour before the storm.\n3. Office staff will work from home.\n4. Customers will be notified by e-mail of any delays.\n\nContact the Operations Manager, Leo Brandt, with questions."
+    },
+    {
+     "type": "E-mail",
+     "title": "Storm warning",
+     "text": "From: Leo Brandt\nTo: All Harborview staff\nDate: Tuesday, October 3, 9:00 A.M.\n\nA storm warning has been issued for our area. The storm is expected to arrive at 6 P.M. today and to continue until noon tomorrow. Please follow the severe weather procedures. The warehouse will reopen at 2 P.M. tomorrow once the site has been inspected.\n\nLeo"
+    },
+    {
+     "type": "E-mail",
+     "title": "Delivery question",
+     "text": "From: Sam Okafor, Driver\nTo: Leo Brandt\nDate: Tuesday, October 3, 3:30 P.M.\n\nHi Leo,\n\nI have one more delivery to a customer in Eastwood. The drive takes about 90 minutes, and unloading takes about 30 minutes. Should I go ahead, or should I bring the truck back to the depot now?\n\nSam"
+    }
+   ]
+  }
+ },
+ {
+  "week": 43,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Chính sách công & Thuế quan",
+  "grammarTopic": "Liên từ & Trạng từ nâng cao",
+  "vocab": [
+   {
+    "w": "public policy",
+    "ipa": "/ˈpʌblɪk ˈpɑːləsi/",
+    "m": "(n) chính sách công",
+    "ex": "She studied public policy at university.",
+    "exVi": "Cô ấy học chính sách công ở đại học.",
+    "lv": 2
+   },
+   {
+    "w": "policymaker",
+    "ipa": "/ˈpɑːləsimeɪkər/",
+    "m": "(n) nhà hoạch định chính sách",
+    "ex": "Policymakers met to discuss trade rules.",
+    "exVi": "Các nhà hoạch định chính sách họp bàn luật thương mại.",
+    "lv": 3
+   },
+   {
+    "w": "tax incentive",
+    "ipa": "/tæks ɪnˈsentɪv/",
+    "m": "(n) ưu đãi thuế",
+    "ex": "Tax incentives attracted foreign investors.",
+    "exVi": "Ưu đãi thuế thu hút nhà đầu tư nước ngoài.",
+    "lv": 2
+   },
+   {
+    "w": "tax credit",
+    "ipa": "/tæks ˈkredɪt/",
+    "m": "(n) khoản khấu trừ thuế (tín dụng thuế)",
+    "ex": "Companies receive a tax credit for training staff.",
+    "exVi": "Công ty được tín dụng thuế khi đào tạo nhân viên.",
+    "lv": 3
+   },
+   {
+    "w": "levy",
+    "ipa": "/ˈlevi/",
+    "m": "(n, v) khoản thuế/phí; đánh thuế",
+    "ex": "A new levy was placed on plastic bags.",
+    "exVi": "Một khoản phí mới áp lên túi nhựa.",
+    "lv": 3
+   },
+   {
+    "w": "subsidy",
+    "ipa": "/ˈsʌbsədi/",
+    "m": "(n) trợ cấp",
+    "ex": "Farmers receive government subsidies.",
+    "exVi": "Nông dân nhận trợ cấp của chính phủ.",
+    "lv": 3
+   },
+   {
+    "w": "fiscal policy",
+    "ipa": "/ˈfɪskl ˈpɑːləsi/",
+    "m": "(n) chính sách tài khóa",
+    "ex": "Fiscal policy affects interest rates.",
+    "exVi": "Chính sách tài khóa ảnh hưởng lãi suất.",
+    "lv": 3
+   },
+   {
+    "w": "lawmaker",
+    "ipa": "/ˈlɔːmeɪkər/",
+    "m": "(n) nhà lập pháp",
+    "ex": "Lawmakers approved the new budget.",
+    "exVi": "Các nhà lập pháp thông qua ngân sách mới.",
+    "lv": 2
+   },
+   {
+    "w": "ordinance",
+    "ipa": "/ˈɔːrdɪnəns/",
+    "m": "(n) quy định (của chính quyền địa phương)",
+    "ex": "A city ordinance bans parking on this street.",
+    "exVi": "Quy định của thành phố cấm đỗ xe trên phố này.",
+    "lv": 3
+   },
+   {
+    "w": "deregulation",
+    "ipa": "/diːˌreɡjəˈleɪʃn/",
+    "m": "(n) sự nới lỏng quản lý",
+    "ex": "Deregulation increased competition among airlines.",
+    "exVi": "Nới lỏng quản lý tăng cạnh tranh giữa các hãng bay.",
+    "lv": 3
+   },
+   {
+    "w": "amendment",
+    "ipa": "/əˈmendmənt/",
+    "m": "(n) sự sửa đổi (luật)",
+    "ex": "An amendment to the tax law was passed.",
+    "exVi": "Một sửa đổi luật thuế đã được thông qua.",
+    "lv": 3
+   },
+   {
+    "w": "impose",
+    "ipa": "/ɪmˈpoʊz/",
+    "m": "(v) áp đặt (thuế, quy định)",
+    "ex": "The government imposed a tariff on steel.",
+    "exVi": "Chính phủ áp thuế lên thép.",
+    "lv": 2
+   },
+   {
+    "w": "exemption",
+    "ipa": "/ɪɡˈzempʃn/",
+    "m": "(n) sự miễn trừ",
+    "ex": "Small businesses may apply for a tax exemption.",
+    "exVi": "Doanh nghiệp nhỏ có thể xin miễn thuế.",
+    "lv": 3
+   },
+   {
+    "w": "exempt",
+    "ipa": "/ɪɡˈzempt/",
+    "m": "(adj, v) được miễn; miễn",
+    "ex": "Medical supplies are exempt from the tax.",
+    "exVi": "Vật tư y tế được miễn thuế này.",
+    "lv": 3
+   },
+   {
+    "w": "tax bracket",
+    "ipa": "/tæks ˈbrækɪt/",
+    "m": "(n) bậc thuế",
+    "ex": "Her raise moved her into a higher tax bracket.",
+    "exVi": "Khoản tăng lương đưa cô lên bậc thuế cao hơn.",
+    "lv": 3
+   },
+   {
+    "w": "public consultation",
+    "ipa": "/ˈpʌblɪk ˌkɑːnslˈteɪʃn/",
+    "m": "(n) lấy ý kiến công chúng",
+    "ex": "The plan is open for public consultation.",
+    "exVi": "Kế hoạch đang được lấy ý kiến công chúng.",
+    "lv": 3
+   },
+   {
+    "w": "municipal",
+    "ipa": "/mjuːˈnɪsɪpl/",
+    "m": "(adj) thuộc thành phố (chính quyền đô thị)",
+    "ex": "Municipal elections are held every four years.",
+    "exVi": "Bầu cử thành phố tổ chức bốn năm một lần.",
+    "lv": 3
+   },
+   {
+    "w": "federal",
+    "ipa": "/ˈfedərəl/",
+    "m": "(adj) thuộc liên bang",
+    "ex": "The project received federal funding.",
+    "exVi": "Dự án nhận vốn liên bang.",
+    "lv": 2
+   },
+   {
+    "w": "legislator",
+    "ipa": "/ˈledʒɪsleɪtər/",
+    "m": "(n) nhà lập pháp",
+    "ex": "Legislators debated the bill for weeks.",
+    "exVi": "Các nhà lập pháp tranh luận dự luật nhiều tuần.",
+    "lv": 3
+   },
+   {
+    "w": "enact",
+    "ipa": "/ɪˈnækt/",
+    "m": "(v) ban hành (luật)",
+    "ex": "The law was enacted in 2024.",
+    "exVi": "Luật được ban hành năm 2024.",
+    "lv": 3
+   },
+   {
+    "w": "tax evasion",
+    "ipa": "/tæks ɪˈveɪʒn/",
+    "m": "(n) trốn thuế",
+    "ex": "The firm was fined for tax evasion.",
+    "exVi": "Công ty bị phạt vì trốn thuế.",
+    "lv": 3
+   },
+   {
+    "w": "tax relief",
+    "ipa": "/tæks rɪˈliːf/",
+    "m": "(n) giảm thuế",
+    "ex": "Families will receive tax relief next year.",
+    "exVi": "Các gia đình sẽ được giảm thuế năm sau.",
+    "lv": 2
+   },
+   {
+    "w": "excise tax",
+    "ipa": "/ˈeksaɪz tæks/",
+    "m": "(n) thuế tiêu thụ đặc biệt",
+    "ex": "The excise tax on fuel will rise.",
+    "exVi": "Thuế tiêu thụ đặc biệt với nhiên liệu sẽ tăng.",
+    "lv": 3
+   },
+   {
+    "w": "anti-dumping",
+    "ipa": "/ˌænti ˈdʌmpɪŋ/",
+    "m": "(adj) chống bán phá giá",
+    "ex": "Anti-dumping duties were placed on imported solar panels.",
+    "exVi": "Thuế chống bán phá giá áp lên pin mặt trời nhập khẩu.",
+    "lv": 3
+   },
+   {
+    "w": "trade barrier",
+    "ipa": "/treɪd ˈbæriər/",
+    "m": "(n) rào cản thương mại",
+    "ex": "The agreement removed many trade barriers.",
+    "exVi": "Hiệp định xóa bỏ nhiều rào cản thương mại.",
+    "lv": 2
+   }
+  ],
+  "listening": [
+   {
+    "part": 3,
+    "q": "What does the new ordinance do?",
+    "opts": [
+     "Creates new bus lanes",
+     "Restricts delivery times downtown",
+     "Bans trucks completely",
+     "Raises parking fees"
+    ],
+    "ans": 1,
+    "trans": "W: The city council just passed a new ordinance on delivery trucks.\nM: What does it say?\nW: Trucks can't make deliveries downtown between 7 and 9 A.M. anymore.",
+    "vi": "Cấm giao hàng 7–9 giờ sáng ở trung tâm → hạn chế giờ giao.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What will the man do?",
+    "opts": [
+     "Ask an accountant about requirements",
+     "Apply for a loan",
+     "Cancel the training",
+     "Hire new staff"
+    ],
+    "ans": 0,
+    "trans": "M: Did you know we may qualify for a tax credit for training new staff?\nW: Really? How much could we save?\nM: Up to two thousand dollars per employee. I'll ask our accountant to check the requirements.",
+    "vi": "'ask our accountant to check the requirements'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the woman suggest?",
+    "opts": [
+     "Buying steel now",
+     "Exporting more",
+     "Raising prices",
+     "Looking into domestic suppliers"
+    ],
+    "ans": 3,
+    "trans": "W: The government is imposing anti-dumping duties on imported steel.\nM: That will raise our material costs.\nW: Yes, so let's look into domestic suppliers before the duties take effect in March.",
+    "vi": "'look into domestic suppliers'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "Why is the woman concerned?",
+    "opts": [
+     "Their sales are falling.",
+     "The deadline has passed.",
+     "The tax could affect many of their products.",
+     "The factory may close."
+    ],
+    "ans": 2,
+    "trans": "M: The proposed tax on sugary drinks is open for public consultation.\nW: We should submit our comments. It could affect half our product line.\nM: I'll draft a response and send it to you by Friday.",
+    "vi": "'It could affect half our product line'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What can be inferred about the woman's company?",
+    "opts": [
+     "It is exempt.",
+     "It will hire more staff.",
+     "It has twenty employees.",
+     "It must pay the levy."
+    ],
+    "ans": 3,
+    "trans": "W: Is our company exempt from the new environmental levy?\nM: Only businesses with fewer than twenty employees are exempt.\nW: Then we'll have to pay it, since we have forty.",
+    "vi": "40 nhân viên > 20 → phải trả phí.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "Who will receive tax relief?",
+    "opts": [
+     "Large corporations",
+     "Government workers",
+     "Tobacco companies",
+     "Small businesses"
+    ],
+    "ans": 3,
+    "trans": "M: Good evening. In political news, lawmakers have approved an amendment to the federal tax code.\nM: Under the change, small businesses with annual sales below one million dollars will receive tax relief starting next year.\nM: The amendment also increases the excise tax on tobacco.\nM: Critics say the plan will reduce government revenue.",
+    "vi": "'small businesses ... will receive tax relief'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What concern do critics have?",
+    "opts": [
+     "Prices will rise.",
+     "Government revenue will fall.",
+     "Small businesses will close.",
+     "Jobs will be lost."
+    ],
+    "ans": 1,
+    "trans": "M: Good evening. In political news, lawmakers have approved an amendment to the federal tax code.\nM: Under the change, small businesses with annual sales below one million dollars will receive tax relief starting next year.\nM: The amendment also increases the excise tax on tobacco.\nM: Critics say the plan will reduce government revenue.",
+    "vi": "'reduce government revenue'.",
+    "lv": 3
+   },
+   {
+    "part": 4,
+    "q": "What will happen in July?",
+    "opts": [
+     "The office will close.",
+     "A new tax will start.",
+     "Food exports will be banned.",
+     "Most trade barriers will be removed."
+    ],
+    "ans": 3,
+    "trans": "W: Welcome to this briefing for exporters.\nW: As you know, the new trade agreement will remove most trade barriers with our neighbors from July.\nW: However, food products must still meet both countries' safety standards.\nW: Our advisers are available after the session to review your documents individually.",
+    "vi": "'remove most trade barriers ... from July'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What is offered after the session?",
+    "opts": [
+     "Free registration",
+     "Individual document reviews",
+     "A buffet lunch",
+     "A tour of the port"
+    ],
+    "ans": 1,
+    "trans": "W: Welcome to this briefing for exporters.\nW: As you know, the new trade agreement will remove most trade barriers with our neighbors from July.\nW: However, food products must still meet both countries' safety standards.\nW: Our advisers are available after the session to review your documents individually.",
+    "vi": "'review your documents individually'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker need from Ms. Duarte?",
+    "opts": [
+     "A signature",
+     "Copies of invoices",
+     "A payment",
+     "Her bank details"
+    ],
+    "ans": 1,
+    "trans": "M: Hi, Ms. Duarte. This is Felipe from Duarte and Sons' accounting firm.\nM: I've reviewed your tax return, and it seems you didn't claim the subsidy for your new energy-efficient equipment.\nM: That could save you around eight thousand dollars.\nM: I'll prepare the form, but I'll need copies of the purchase invoices.",
+    "vi": "'I'll need copies of the purchase invoices'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 5,
+    "q": "The tax was reduced; ______, government revenue actually increased.",
+    "opts": [
+     "consequently",
+     "likewise",
+     "therefore",
+     "paradoxically"
+    ],
+    "ans": 3,
+    "exp": "Kết quả trái với dự đoán → paradoxically (nghịch lý thay). 800+.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "______ the law was passed, many companies have moved their headquarters.",
+    "opts": [
+     "Even",
+     "Ever since",
+     "Whereas",
+     "As soon"
+    ],
+    "ans": 1,
+    "exp": "Ever since + mệnh đề (kể từ khi) đi với HTHT.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Small firms pay a 10 percent rate, ______ large firms pay 25 percent.",
+    "opts": [
+     "despite",
+     "whereas",
+     "otherwise",
+     "however"
+    ],
+    "ans": 1,
+    "exp": "whereas = trong khi (đối chiếu hai mệnh đề). however không nối 2 mệnh đề bằng dấu phẩy.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The new levy will apply to all retailers ______ of their size.",
+    "opts": [
+     "regardless",
+     "even though",
+     "irrespective to",
+     "despite"
+    ],
+    "ans": 0,
+    "exp": "regardless of = bất kể.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "______ the ordinance is approved, it will take effect in June.",
+    "opts": [
+     "Should",
+     "Despite",
+     "Unless",
+     "Assuming that"
+    ],
+    "ans": 3,
+    "exp": "Assuming that + mệnh đề = giả sử rằng. 'Should' cần V nguyên mẫu (Should the ordinance be approved); Unless sai nghĩa; Despite + N.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "Lawmakers debated the bill for months; ______, it was approved by a narrow margin.",
+    "opts": [
+     "eventually",
+     "conversely",
+     "meanwhile",
+     "previously"
+    ],
+    "ans": 0,
+    "exp": "eventually = cuối cùng (sau thời gian dài).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The subsidy is available only to farms ______ meet strict environmental standards.",
+    "opts": [
+     "where",
+     "whichever",
+     "that",
+     "what"
+    ],
+    "ans": 2,
+    "exp": "MĐQH xác định cho 'farms', làm chủ ngữ → that.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "The government lowered tariffs ______ encourage foreign investment.",
+    "opts": [
+     "such that",
+     "so that",
+     "so as to",
+     "in order that"
+    ],
+    "ans": 2,
+    "exp": "so as to + V nguyên mẫu. so that/in order that + mệnh đề.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "______ had the tax been introduced than prices began to rise.",
+    "opts": [
+     "Scarcely",
+     "Barely",
+     "Hardly",
+     "No sooner"
+    ],
+    "ans": 3,
+    "exp": "No sooner ... than (đảo ngữ). Hardly/Scarcely/Barely đi với when.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The proposal was rejected, ______ it had wide public support.",
+    "opts": [
+     "in spite of",
+     "even though",
+     "because of",
+     "as though"
+    ],
+    "ans": 1,
+    "exp": "even though + mệnh đề (nhượng bộ).",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "______ the amendment passes, small businesses will pay less tax.",
+    "opts": [
+     "If",
+     "Even",
+     "Whether",
+     "Unless"
+    ],
+    "ans": 0,
+    "exp": "If + HTĐ → will. Unless sai nghĩa.",
+    "lv": 1
+   },
+   {
+    "part": 5,
+    "q": "The tax relief will benefit families with children, ______ those with low incomes.",
+    "opts": [
+     "particularly",
+     "partly",
+     "partially",
+     "particular"
+    ],
+    "ans": 0,
+    "exp": "particularly = đặc biệt là (nhấn mạnh nhóm). partially = một phần.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The policy was ______ intended to protect small farms.",
+    "opts": [
+     "primarily",
+     "primacy",
+     "primary",
+     "prime"
+    ],
+    "ans": 0,
+    "exp": "Bổ nghĩa cho phân từ 'intended' → trạng từ.",
+    "lv": 2
+   },
+   {
+    "part": 5,
+    "q": "Not only ______ the tax rise, but they also cut public spending.",
+    "opts": [
+     "they announced",
+     "they did announce",
+     "did they announce",
+     "announced they"
+    ],
+    "ans": 2,
+    "exp": "Not only đứng đầu câu → đảo ngữ trợ động từ: did they announce.",
+    "lv": 3
+   },
+   {
+    "part": 5,
+    "q": "The ordinance will remain in force ______ it is repealed.",
+    "opts": [
+     "since",
+     "until",
+     "during",
+     "by"
+    ],
+    "ans": 1,
+    "exp": "until + mệnh đề = cho đến khi.",
+    "lv": 2
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Thông báo + Hóa đơn + E-mail",
+   "title": "Tuần 43 · Green Equipment Subsidy",
+   "text": "[Văn bản 1: Thông báo] Green Equipment Subsidy\nMINISTRY OF ENERGY — GREEN EQUIPMENT SUBSIDY\n\nBusinesses that install energy-efficient equipment between January 1 and December 31 may receive a subsidy covering 30 percent of the purchase price, up to a maximum of $15,000.\n\nEligibility:\n• Businesses with fewer than 100 employees\n• Equipment must be purchased from an approved supplier (see list at energy.gov/approved)\n\nApplications must be submitted within 60 days of purchase, together with the original invoice.\n\n[Văn bản 2: Hóa đơn] Invoice #2291\nBRIGHTWAVE SYSTEMS (approved supplier)\nInvoice #2291 — Date: March 2\n\nBill to: Corvo Bakery (45 employees)\nItem: Energy-efficient industrial oven (2 units) — $40,000\nInstallation — $2,000\nTotal: $42,000\n\n[Văn bản 3: E-mail] Subsidy application\nFrom: Elena Corvo, Corvo Bakery\nTo: Subsidy Office, Ministry of Energy\nDate: May 15\n\nDear Subsidy Office,\n\nI am writing to apply for the Green Equipment Subsidy for two ovens we purchased from Brightwave Systems. I have attached a copy of the invoice. I apologize for the delay in applying; I only learned about the program last week from my accountant.\n\nPlease let me know if any further information is required.\n\nElena Corvo",
+   "qs": [
+    {
+     "q": "What is the purpose of the subsidy?",
+     "opts": [
+      "To encourage energy-efficient equipment",
+      "To fund new bakeries",
+      "To lower import taxes",
+      "To help businesses hire staff"
+     ],
+     "ans": 0,
+     "exp": "Trợ cấp cho thiết bị tiết kiệm năng lượng.",
+     "lv": 1
+    },
+    {
+     "q": "What is indicated about Corvo Bakery?",
+     "opts": [
+      "It meets the size requirement.",
+      "It has received a subsidy before.",
+      "It has more than 100 employees.",
+      "It is a supplier."
+     ],
+     "ans": 0,
+     "exp": "45 nhân viên < 100 → đủ điều kiện quy mô.",
+     "lv": 2
+    },
+    {
+     "q": "If eligible, how much could Corvo Bakery receive?",
+     "opts": [
+      "$15,000",
+      "$12,000",
+      "$40,000",
+      "$12,600"
+     ],
+     "ans": 1,
+     "exp": "30% × $40,000 (giá mua thiết bị) = $12,000 (< mức trần $15,000). Bẫy: $12,600 nếu tính cả phí lắp đặt — trợ cấp tính trên 'purchase price'.",
+     "lv": 3
+    },
+    {
+     "q": "What problem might Ms. Corvo's application have?",
+     "opts": [
+      "The equipment is not eligible.",
+      "It was submitted too late.",
+      "The supplier is not approved.",
+      "The bakery is too large."
+     ],
+     "ans": 1,
+     "exp": "Mua 2/3, nộp 15/5 → hơn 60 ngày. Liên kết 3 văn bản.",
+     "lv": 3
+    },
+    {
+     "q": "What else might the Ministry ask Ms. Corvo to provide?",
+     "opts": [
+      "A list of employees",
+      "Photos of the bakery",
+      "A bank loan form",
+      "The original invoice"
+     ],
+     "ans": 3,
+     "exp": "Quy định yêu cầu hóa đơn GỐC; bà chỉ gửi bản sao ('a copy of the invoice').",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Thông báo",
+     "title": "Green Equipment Subsidy",
+     "text": "MINISTRY OF ENERGY — GREEN EQUIPMENT SUBSIDY\n\nBusinesses that install energy-efficient equipment between January 1 and December 31 may receive a subsidy covering 30 percent of the purchase price, up to a maximum of $15,000.\n\nEligibility:\n• Businesses with fewer than 100 employees\n• Equipment must be purchased from an approved supplier (see list at energy.gov/approved)\n\nApplications must be submitted within 60 days of purchase, together with the original invoice."
+    },
+    {
+     "type": "Hóa đơn",
+     "title": "Invoice #2291",
+     "text": "BRIGHTWAVE SYSTEMS (approved supplier)\nInvoice #2291 — Date: March 2\n\nBill to: Corvo Bakery (45 employees)\nItem: Energy-efficient industrial oven (2 units) — $40,000\nInstallation — $2,000\nTotal: $42,000"
+    },
+    {
+     "type": "E-mail",
+     "title": "Subsidy application",
+     "text": "From: Elena Corvo, Corvo Bakery\nTo: Subsidy Office, Ministry of Energy\nDate: May 15\n\nDear Subsidy Office,\n\nI am writing to apply for the Green Equipment Subsidy for two ovens we purchased from Brightwave Systems. I have attached a copy of the invoice. I apologize for the delay in applying; I only learned about the program last week from my accountant.\n\nPlease let me know if any further information is required.\n\nElena Corvo"
+    }
+   ]
+  }
+ },
+ {
+  "week": 44,
+  "level": "800+ (Chuyên sâu)",
+  "topic": "Đổi mới sáng tạo & Startup",
+  "grammarTopic": "Part 6: Tổng hợp từ vựng mức 800+",
+  "vocab": [
+   {
+    "w": "venture capital",
+    "ipa": "/ˈventʃər ˈkæpɪtl/",
+    "m": "(n) vốn đầu tư mạo hiểm",
+    "ex": "The startup raised $5 million in venture capital.",
+    "exVi": "Startup gọi được 5 triệu đô vốn mạo hiểm.",
+    "lv": 2
+   },
+   {
+    "w": "venture capitalist",
+    "ipa": "/ˈventʃər ˈkæpɪtəlɪst/",
+    "m": "(n) nhà đầu tư mạo hiểm",
+    "ex": "She pitched her idea to three venture capitalists.",
+    "exVi": "Cô trình bày ý tưởng với ba nhà đầu tư mạo hiểm.",
+    "lv": 3
+   },
+   {
+    "w": "angel investor",
+    "ipa": "/ˈeɪndʒl ɪnˈvestər/",
+    "m": "(n) nhà đầu tư thiên thần",
+    "ex": "An angel investor provided the first $200,000.",
+    "exVi": "Nhà đầu tư thiên thần góp 200.000 đô đầu tiên.",
+    "lv": 3
+   },
+   {
+    "w": "seed funding",
+    "ipa": "/siːd ˈfʌndɪŋ/",
+    "m": "(n) vốn hạt giống (vòng đầu)",
+    "ex": "The company is looking for seed funding.",
+    "exVi": "Công ty đang tìm vốn hạt giống.",
+    "lv": 3
+   },
+   {
+    "w": "scalable",
+    "ipa": "/ˈskeɪləbl/",
+    "m": "(adj) có khả năng mở rộng quy mô",
+    "ex": "Investors want a scalable business model.",
+    "exVi": "Nhà đầu tư muốn mô hình kinh doanh có thể mở rộng.",
+    "lv": 3
+   },
+   {
+    "w": "disruptive",
+    "ipa": "/dɪsˈrʌptɪv/",
+    "m": "(adj) mang tính đột phá (làm thay đổi ngành)",
+    "ex": "Streaming was a disruptive technology.",
+    "exVi": "Phát trực tuyến là công nghệ đột phá.",
+    "lv": 3
+   },
+   {
+    "w": "incubator",
+    "ipa": "/ˈɪŋkjubeɪtər/",
+    "m": "(n) vườn ươm doanh nghiệp",
+    "ex": "The university runs a startup incubator.",
+    "exVi": "Trường đại học có vườn ươm khởi nghiệp.",
+    "lv": 3
+   },
+   {
+    "w": "accelerator",
+    "ipa": "/əkˈseləreɪtər/",
+    "m": "(n) chương trình tăng tốc khởi nghiệp",
+    "ex": "The accelerator program lasts three months.",
+    "exVi": "Chương trình tăng tốc kéo dài ba tháng.",
+    "lv": 3
+   },
+   {
+    "w": "pitch",
+    "ipa": "/pɪtʃ/",
+    "m": "(n, v) bài thuyết trình gọi vốn; chào hàng",
+    "ex": "His pitch impressed the investors.",
+    "exVi": "Bài thuyết trình của anh gây ấn tượng với nhà đầu tư.",
+    "lv": 2
+   },
+   {
+    "w": "founder",
+    "ipa": "/ˈfaʊndər/",
+    "m": "(n) người sáng lập",
+    "ex": "The founder still runs the company.",
+    "exVi": "Người sáng lập vẫn điều hành công ty.",
+    "lv": 1
+   },
+   {
+    "w": "cofounder",
+    "ipa": "/ˌkoʊˈfaʊndər/",
+    "m": "(n) đồng sáng lập",
+    "ex": "Her cofounder handles the technology.",
+    "exVi": "Người đồng sáng lập phụ trách công nghệ.",
+    "lv": 2
+   },
+   {
+    "w": "burn rate",
+    "ipa": "/bɜːrn reɪt/",
+    "m": "(n) tốc độ tiêu tiền (của startup)",
+    "ex": "Our burn rate is $80,000 a month.",
+    "exVi": "Tốc độ đốt tiền là 80.000 đô mỗi tháng.",
+    "lv": 3
+   },
+   {
+    "w": "break even",
+    "ipa": "/breɪk ˈiːvn/",
+    "m": "(phr v) hòa vốn",
+    "ex": "We expect to break even next year.",
+    "exVi": "Chúng tôi dự kiến hòa vốn năm sau.",
+    "lv": 2
+   },
+   {
+    "w": "crowdfunding",
+    "ipa": "/ˈkraʊdfʌndɪŋ/",
+    "m": "(n) gọi vốn cộng đồng",
+    "ex": "The game was funded through crowdfunding.",
+    "exVi": "Trò chơi được tài trợ qua gọi vốn cộng đồng.",
+    "lv": 2
+   },
+   {
+    "w": "equity stake",
+    "ipa": "/ˈekwəti steɪk/",
+    "m": "(n) phần vốn sở hữu",
+    "ex": "The investor received a 10 percent equity stake.",
+    "exVi": "Nhà đầu tư nhận 10% cổ phần.",
+    "lv": 3
+   },
+   {
+    "w": "product-market fit",
+    "ipa": "/ˈprɑːdʌkt ˈmɑːrkɪt fɪt/",
+    "m": "(n) sự phù hợp sản phẩm-thị trường",
+    "ex": "We finally achieved product-market fit.",
+    "exVi": "Cuối cùng chúng tôi đạt được sự phù hợp sản phẩm-thị trường.",
+    "lv": 3
+   },
+   {
+    "w": "iterate",
+    "ipa": "/ˈɪtəreɪt/",
+    "m": "(v) cải tiến lặp lại",
+    "ex": "The team iterates on the design every week.",
+    "exVi": "Nhóm cải tiến thiết kế mỗi tuần.",
+    "lv": 3
+   },
+   {
+    "w": "beta version",
+    "ipa": "/ˈbeɪtə ˈvɜːrʒn/",
+    "m": "(n) bản thử nghiệm beta",
+    "ex": "The beta version is available to 500 users.",
+    "exVi": "Bản beta dành cho 500 người dùng.",
+    "lv": 2
+   },
+   {
+    "w": "user base",
+    "ipa": "/ˈjuːzər beɪs/",
+    "m": "(n) lượng người dùng",
+    "ex": "Our user base grew to one million.",
+    "exVi": "Lượng người dùng tăng lên một triệu.",
+    "lv": 2
+   },
+   {
+    "w": "monetize",
+    "ipa": "/ˈmɑːnɪtaɪz/",
+    "m": "(v) kiếm tiền từ (sản phẩm, dịch vụ)",
+    "ex": "The app plans to monetize through subscriptions.",
+    "exVi": "Ứng dụng định kiếm tiền qua gói thuê bao.",
+    "lv": 3
+   },
+   {
+    "w": "unicorn",
+    "ipa": "/ˈjuːnɪkɔːrn/",
+    "m": "(n) kỳ lân (startup định giá trên 1 tỷ đô)",
+    "ex": "The fintech startup became a unicorn.",
+    "exVi": "Startup fintech trở thành kỳ lân.",
+    "lv": 3
+   },
+   {
+    "w": "exit strategy",
+    "ipa": "/ˈeksɪt ˈstrætədʒi/",
+    "m": "(n) chiến lược thoái vốn",
+    "ex": "Investors asked about our exit strategy.",
+    "exVi": "Nhà đầu tư hỏi về chiến lược thoái vốn.",
+    "lv": 3
+   },
+   {
+    "w": "minimum viable product",
+    "ipa": "/ˈmɪnɪməm ˈvaɪəbl ˈprɑːdʌkt/",
+    "m": "(n) sản phẩm khả dụng tối thiểu (MVP)",
+    "ex": "We launched a minimum viable product in three months.",
+    "exVi": "Chúng tôi ra mắt MVP trong ba tháng.",
+    "lv": 3
+   },
+   {
+    "w": "runway",
+    "ipa": "/ˈrʌnweɪ/",
+    "m": "(n) thời gian còn hoạt động được (với vốn hiện có)",
+    "ex": "We have 18 months of runway.",
+    "exVi": "Chúng tôi còn đủ tiền hoạt động 18 tháng.",
+    "lv": 3
+   },
+   {
+    "w": "term sheet",
+    "ipa": "/tɜːrm ʃiːt/",
+    "m": "(n) bản điều khoản đầu tư sơ bộ",
+    "ex": "The investors sent us a term sheet.",
+    "exVi": "Nhà đầu tư gửi chúng tôi bản điều khoản.",
+    "lv": 3
+   }
+  ],
+  "listening": [
+   {
+    "part": 3,
+    "q": "What does the woman ask the man to prepare?",
+    "opts": [
+     "A new logo",
+     "A product demo",
+     "Financial figures",
+     "Customer reviews"
+    ],
+    "ans": 2,
+    "trans": "W: How did the pitch to the venture capitalists go?\nM: Very well. Two of them asked for a follow-up meeting.\nW: Great. Make sure you prepare detailed numbers on our burn rate.",
+    "vi": "'detailed numbers on our burn rate' → số liệu tài chính.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "What does the man suggest?",
+    "opts": [
+     "Interviewing users who left",
+     "Hiring a marketing firm",
+     "Raising prices",
+     "Launching immediately"
+    ],
+    "ans": 0,
+    "trans": "M: The beta version has two thousand users, but many stop using it after a week.\nW: Then we haven't reached product-market fit yet.\nM: Right. Let's interview some of those users to learn why they left.",
+    "vi": "'interview some of those users'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What will the startup receive?",
+    "opts": [
+     "A bank loan",
+     "A cash prize",
+     "Free advertising",
+     "Office space and mentoring"
+    ],
+    "ans": 3,
+    "trans": "W: We've been accepted into the city's startup accelerator.\nM: Fantastic. What do we get?\nW: Free office space for three months and weekly sessions with mentors.",
+    "vi": "'Free office space ... weekly sessions with mentors'.",
+    "lv": 2
+   },
+   {
+    "part": 3,
+    "q": "Why does the man want to raise funds now?",
+    "opts": [
+     "The founder is leaving.",
+     "Investors take months to decide.",
+     "Interest rates are rising.",
+     "A competitor launched."
+    ],
+    "ans": 1,
+    "trans": "M: Our runway is only six months at the current burn rate.\nW: Should we start raising funds now?\nM: Yes. Investors usually take three to four months to make a decision.",
+    "vi": "'Investors usually take three to four months'.",
+    "lv": 3
+   },
+   {
+    "part": 3,
+    "q": "What does the woman want to do?",
+    "opts": [
+     "Call the investors",
+     "Accept the offer immediately",
+     "Reject the offer",
+     "Have a lawyer review a document"
+    ],
+    "ans": 3,
+    "trans": "W: The investors sent over a term sheet this morning.\nM: What equity stake are they asking for?\nW: Twenty percent. I think we should have our lawyer review it before responding.",
+    "vi": "'have our lawyer review it'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "How long does each startup have to present?",
+    "opts": [
+     "Five minutes",
+     "Three minutes",
+     "Ten minutes",
+     "Eight minutes"
+    ],
+    "ans": 0,
+    "trans": "M: Welcome to Demo Day at the Riverside Incubator.\nM: Today, eight startups will each have five minutes to pitch to our panel of angel investors.\nM: After all the pitches, investors and founders can meet in the lounge.\nM: The winner of the audience vote will receive ten thousand dollars in seed funding.",
+    "vi": "'five minutes to pitch'.",
+    "lv": 1
+   },
+   {
+    "part": 4,
+    "q": "What will the audience vote winner receive?",
+    "opts": [
+     "Office space",
+     "Seed funding",
+     "A trophy",
+     "A trip"
+    ],
+    "ans": 1,
+    "trans": "M: Welcome to Demo Day at the Riverside Incubator.\nM: Today, eight startups will each have five minutes to pitch to our panel of angel investors.\nM: After all the pitches, investors and founders can meet in the lounge.\nM: The winner of the audience vote will receive ten thousand dollars in seed funding.",
+    "vi": "'ten thousand dollars in seed funding'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What does the speaker say about Fynco's users?",
+    "opts": [
+     "The number has tripled.",
+     "They pay a monthly fee.",
+     "Most are in Europe.",
+     "They are mainly businesses."
+    ],
+    "ans": 0,
+    "trans": "W: In technology news, Fynco, a payment app founded just four years ago, has become the region's newest unicorn.\nW: The company raised 200 million dollars yesterday, valuing it at 1.2 billion.\nW: Fynco's user base has tripled since last year.\nW: The founders say they will use the funds to expand into Europe.",
+    "vi": "'user base has tripled since last year'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "How will the founders use the new funds?",
+    "opts": [
+     "To expand into Europe",
+     "To buy a competitor",
+     "To pay off debt",
+     "To hire executives"
+    ],
+    "ans": 0,
+    "trans": "W: In technology news, Fynco, a payment app founded just four years ago, has become the region's newest unicorn.\nW: The company raised 200 million dollars yesterday, valuing it at 1.2 billion.\nW: Fynco's user base has tripled since last year.\nW: The founders say they will use the funds to expand into Europe.",
+    "vi": "'expand into Europe'.",
+    "lv": 2
+   },
+   {
+    "part": 4,
+    "q": "What is the speaker pleased about?",
+    "opts": [
+     "A new investor joined",
+     "A campaign reached its goal quickly",
+     "An award was won",
+     "A product was launched"
+    ],
+    "ans": 1,
+    "trans": "M: Hi, Grace. It's Omar.\nM: I just heard back from the crowdfunding platform.\nM: Our campaign reached its goal in only nine days, which is much faster than we expected.\nM: Let's discuss whether we should add a new reward level to keep the momentum going.",
+    "vi": "'reached its goal in only nine days'.",
+    "lv": 2
+   }
+  ],
+  "grammar": [
+   {
+    "part": 6,
+    "passage": "Dear Ms. Alvarez,\n\nThank you for presenting Nuvo Health at our investor event last week. Our partners were [1] impressed by your team's progress. [2]. Before we can make a final decision, we would like to review your financial forecasts and your plan to [3] your user base. We would also appreciate details on [4] you intend to monetize the app.\n\nBest regards,\nRidgeway Ventures",
+    "blank": 1,
+    "q": "Our partners were ______ impressed by your team's progress.",
+    "opts": [
+     "particular",
+     "particularly",
+     "particulars",
+     "particularity"
+    ],
+    "ans": 1,
+    "exp": "Bổ nghĩa cho phân từ/tính từ 'impressed' → trạng từ.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Alvarez,\n\nThank you for presenting Nuvo Health at our investor event last week. Our partners were [1] impressed by your team's progress. [2]. Before we can make a final decision, we would like to review your financial forecasts and your plan to [3] your user base. We would also appreciate details on [4] you intend to monetize the app.\n\nBest regards,\nRidgeway Ventures",
+    "blank": 2,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [2].",
+    "opts": [
+     "We do not invest in health technology.",
+     "Unfortunately, the event was canceled.",
+     "Our office will be closed next week.",
+     "We are interested in leading your next funding round."
+    ],
+    "ans": 3,
+    "exp": "Sau lời khen, trước 'Before we can make a final decision' → thể hiện quan tâm đầu tư là hợp lý. Loại câu mâu thuẫn.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Alvarez,\n\nThank you for presenting Nuvo Health at our investor event last week. Our partners were [1] impressed by your team's progress. [2]. Before we can make a final decision, we would like to review your financial forecasts and your plan to [3] your user base. We would also appreciate details on [4] you intend to monetize the app.\n\nBest regards,\nRidgeway Ventures",
+    "blank": 3,
+    "q": "your plan to ______ your user base.",
+    "opts": [
+     "rise",
+     "extend to",
+     "expand",
+     "enlarge into"
+    ],
+    "ans": 2,
+    "exp": "expand a user base = mở rộng lượng người dùng (collocation). rise là nội động từ.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Dear Ms. Alvarez,\n\nThank you for presenting Nuvo Health at our investor event last week. Our partners were [1] impressed by your team's progress. [2]. Before we can make a final decision, we would like to review your financial forecasts and your plan to [3] your user base. We would also appreciate details on [4] you intend to monetize the app.\n\nBest regards,\nRidgeway Ventures",
+    "blank": 4,
+    "q": "We would also appreciate details on ______ you intend to monetize the app.",
+    "opts": [
+     "that",
+     "which",
+     "how",
+     "what"
+    ],
+    "ans": 2,
+    "exp": "Sau giới từ 'on' + mệnh đề đầy đủ (you intend to monetize the app) → how (bằng cách nào).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "CALL FOR APPLICATIONS\n\nThe Harbor Startup Accelerator is now accepting applications for its spring program. Selected startups will receive $50,000 in seed funding in exchange for a 6 percent [1] stake. Applicants must have a working prototype or [2] viable product. [3]. Startups that complete the program will present to more than 100 investors at Demo Day. [4], all participants gain lifetime access to our mentor network.",
+    "blank": 1,
+    "q": "Selected startups will receive $50,000 in seed funding in exchange for a 6 percent ______ stake.",
+    "opts": [
+     "equation",
+     "equitable",
+     "equal",
+     "equity"
+    ],
+    "ans": 3,
+    "exp": "equity stake = phần vốn cổ phần (danh từ ghép).",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "CALL FOR APPLICATIONS\n\nThe Harbor Startup Accelerator is now accepting applications for its spring program. Selected startups will receive $50,000 in seed funding in exchange for a 6 percent [1] stake. Applicants must have a working prototype or [2] viable product. [3]. Startups that complete the program will present to more than 100 investors at Demo Day. [4], all participants gain lifetime access to our mentor network.",
+    "blank": 2,
+    "q": "Applicants must have a working prototype or ______ viable product.",
+    "opts": [
+     "minimally",
+     "minimum",
+     "minimize",
+     "minimal"
+    ],
+    "ans": 1,
+    "exp": "Thuật ngữ cố định: minimum viable product (MVP). Bẫy: minimal.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "CALL FOR APPLICATIONS\n\nThe Harbor Startup Accelerator is now accepting applications for its spring program. Selected startups will receive $50,000 in seed funding in exchange for a 6 percent [1] stake. Applicants must have a working prototype or [2] viable product. [3]. Startups that complete the program will present to more than 100 investors at Demo Day. [4], all participants gain lifetime access to our mentor network.",
+    "blank": 3,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [3].",
+    "opts": [
+     "Our building has free parking for visitors.",
+     "Applications closed last month.",
+     "The program runs for 12 weeks and includes weekly workshops.",
+     "Most startups fail within five years."
+    ],
+    "ans": 2,
+    "exp": "Mô tả chương trình trước khi nói về Demo Day cuối khóa → mạch lạc. Loại 'closed last month' (mâu thuẫn 'now accepting').",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "CALL FOR APPLICATIONS\n\nThe Harbor Startup Accelerator is now accepting applications for its spring program. Selected startups will receive $50,000 in seed funding in exchange for a 6 percent [1] stake. Applicants must have a working prototype or [2] viable product. [3]. Startups that complete the program will present to more than 100 investors at Demo Day. [4], all participants gain lifetime access to our mentor network.",
+    "blank": 4,
+    "q": "______, all participants gain lifetime access to our mentor network.",
+    "opts": [
+     "Otherwise",
+     "Instead",
+     "Nevertheless",
+     "Furthermore"
+    ],
+    "ans": 3,
+    "exp": "Bổ sung quyền lợi → Furthermore.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "INTERNAL MEMO\nFrom: Daniel Ruiz, Cofounder\n\nAs many of you know, our current runway will last about nine months. [1] we have attracted strong interest from investors, no term sheet has been signed yet. [2]. Therefore, effective immediately, all nonessential spending will be [3] hold. These measures are temporary and will be reviewed [4] we close the funding round.",
+    "blank": 1,
+    "q": "______ we have attracted strong interest from investors, no term sheet has been signed yet.",
+    "opts": [
+     "Unless",
+     "Although",
+     "Because",
+     "Since"
+    ],
+    "ans": 1,
+    "exp": "Đối lập (có quan tâm nhưng chưa ký) → Although.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "INTERNAL MEMO\nFrom: Daniel Ruiz, Cofounder\n\nAs many of you know, our current runway will last about nine months. [1] we have attracted strong interest from investors, no term sheet has been signed yet. [2]. Therefore, effective immediately, all nonessential spending will be [3] hold. These measures are temporary and will be reviewed [4] we close the funding round.",
+    "blank": 2,
+    "q": "[Chèn câu] Chọn câu phù hợp nhất cho chỗ trống [2].",
+    "opts": [
+     "We must reduce our burn rate to extend our runway.",
+     "The office party will be held on Friday.",
+     "Our product has won three design awards.",
+     "Our new logo will be revealed soon."
+    ],
+    "ans": 0,
+    "exp": "Câu sau bắt đầu bằng 'Therefore ... nonessential spending' → câu trước phải nêu nhu cầu giảm chi tiêu.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "INTERNAL MEMO\nFrom: Daniel Ruiz, Cofounder\n\nAs many of you know, our current runway will last about nine months. [1] we have attracted strong interest from investors, no term sheet has been signed yet. [2]. Therefore, effective immediately, all nonessential spending will be [3] hold. These measures are temporary and will be reviewed [4] we close the funding round.",
+    "blank": 3,
+    "q": "all nonessential spending will be ______ hold.",
+    "opts": [
+     "kept by",
+     "placed at",
+     "put on",
+     "put in"
+    ],
+    "ans": 2,
+    "exp": "put on hold = tạm hoãn. Ở bị động: will be put on hold.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "INTERNAL MEMO\nFrom: Daniel Ruiz, Cofounder\n\nAs many of you know, our current runway will last about nine months. [1] we have attracted strong interest from investors, no term sheet has been signed yet. [2]. Therefore, effective immediately, all nonessential spending will be [3] hold. These measures are temporary and will be reviewed [4] we close the funding round.",
+    "blank": 4,
+    "q": "These measures are temporary and will be reviewed ______ we close the funding round.",
+    "opts": [
+     "despite",
+     "once",
+     "during",
+     "by"
+    ],
+    "ans": 1,
+    "exp": "once + mệnh đề = ngay khi. during/by/despite + N.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Local Startup Becomes City's First Unicorn\n\nAgrilink, a farm-to-store logistics platform, has reached a valuation of $1.1 billion. The company, [1] was founded in a university incubator, now serves 4,000 farms. Its founders credit the success to [2] constantly on customer feedback. [3] its rapid growth, the company has not yet become profitable.",
+    "blank": 1,
+    "q": "The company, ______ was founded in a university incubator, now serves 4,000 farms.",
+    "opts": [
+     "who",
+     "what",
+     "which",
+     "that"
+    ],
+    "ans": 2,
+    "exp": "MĐQH không xác định (giữa hai dấu phẩy) cho vật → which.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Local Startup Becomes City's First Unicorn\n\nAgrilink, a farm-to-store logistics platform, has reached a valuation of $1.1 billion. The company, [1] was founded in a university incubator, now serves 4,000 farms. Its founders credit the success to [2] constantly on customer feedback. [3] its rapid growth, the company has not yet become profitable.",
+    "blank": 2,
+    "q": "Its founders credit the success to ______ constantly on customer feedback.",
+    "opts": [
+     "iterated",
+     "iteration",
+     "iterating",
+     "iterate"
+    ],
+    "ans": 2,
+    "exp": "credit sth to + V-ing ('to' là giới từ). Trạng từ 'constantly' bổ nghĩa cho động từ → V-ing, không dùng danh từ iteration.",
+    "lv": 3,
+    "time": 30
+   },
+   {
+    "part": 6,
+    "passage": "Local Startup Becomes City's First Unicorn\n\nAgrilink, a farm-to-store logistics platform, has reached a valuation of $1.1 billion. The company, [1] was founded in a university incubator, now serves 4,000 farms. Its founders credit the success to [2] constantly on customer feedback. [3] its rapid growth, the company has not yet become profitable.",
+    "blank": 3,
+    "q": "______ its rapid growth, the company has not yet become profitable.",
+    "opts": [
+     "Because of",
+     "Although",
+     "Since",
+     "Despite"
+    ],
+    "ans": 3,
+    "exp": "Đối lập + danh từ (its rapid growth) → Despite.",
+    "lv": 3,
+    "time": 30
+   }
+  ],
+  "reading": {
+   "type": "Đoạn ba: Quảng cáo + E-mail + Bài báo",
+   "title": "Tuần 44 · Spark Pitch Competition",
+   "text": "[Văn bản 1: Quảng cáo] Spark Pitch Competition\nSPARK PITCH COMPETITION 2027\nOrganized by the Northgate Business Council\n\nOpen to startups less than three years old with fewer than 15 employees.\nPrizes:\n• 1st place: $50,000 seed funding + 6 months free office space\n• 2nd place: $20,000 seed funding\n• Audience Choice: $5,000\n\nApplication deadline: February 28. Finalists will be announced March 15 and will pitch on April 5 at the Northgate Convention Center.\n\n[Văn bản 2: E-mail] Finalist notification\nFrom: Spark Competition Team\nTo: Ji-woo Han, Founder, Medly\nDate: March 15\n\nDear Ms. Han,\n\nCongratulations! Medly has been selected as one of eight finalists. Each finalist will have seven minutes to pitch, followed by three minutes of questions from the judges.\n\nPlease send your presentation slides by March 30. A rehearsal will be held at the venue on April 4 at 2 P.M.\n\nSpark Competition Team\n\n[Văn bản 3: Bài báo] Health app takes top prize\nNORTHGATE TIMES — April 6\n\nMedly, a two-year-old startup that helps patients manage their medications, won first place at yesterday's Spark Pitch Competition. Founder Ji-woo Han said the prize money would be used to hire two developers.\n\nThe Audience Choice award went to GreenBox, a food packaging company. Medly will move into its new office in May.",
+   "qs": [
+    {
+     "q": "Who is eligible for the competition?",
+     "opts": [
+      "Startups with venture capital",
+      "University students only",
+      "Young startups with fewer than 15 employees",
+      "Any company in Northgate"
+     ],
+     "ans": 2,
+     "exp": "'less than three years old with fewer than 15 employees'.",
+     "lv": 2
+    },
+    {
+     "q": "How long will each finalist's session last in total?",
+     "opts": [
+      "Ten minutes",
+      "Fifteen minutes",
+      "Seven minutes",
+      "Five minutes"
+     ],
+     "ans": 0,
+     "exp": "7 phút thuyết trình + 3 phút hỏi đáp = 10 phút.",
+     "lv": 2
+    },
+    {
+     "q": "Where will the rehearsal take place?",
+     "opts": [
+      "Online",
+      "At the Northgate Convention Center",
+      "At Medly's office",
+      "At the Business Council"
+     ],
+     "ans": 1,
+     "exp": "Liên kết VB2 ('at the venue') + VB1 (venue = Northgate Convention Center).",
+     "lv": 3
+    },
+    {
+     "q": "How much seed funding did Medly receive?",
+     "opts": [
+      "$55,000",
+      "$50,000",
+      "$5,000",
+      "$20,000"
+     ],
+     "ans": 1,
+     "exp": "Liên kết VB3 (first place) + VB1 (giải nhất $50,000).",
+     "lv": 3
+    },
+    {
+     "q": "What is suggested about Medly's new office?",
+     "opts": [
+      "It is in another city.",
+      "It will open in April.",
+      "It is provided free for six months.",
+      "It was bought with venture capital."
+     ],
+     "ans": 2,
+     "exp": "Giải nhất kèm 6 tháng văn phòng miễn phí (VB1) + Medly chuyển vào văn phòng mới tháng 5 (VB3). Liên kết 2 văn bản.",
+     "lv": 3
+    }
+   ],
+   "texts": [
+    {
+     "type": "Quảng cáo",
+     "title": "Spark Pitch Competition",
+     "text": "SPARK PITCH COMPETITION 2027\nOrganized by the Northgate Business Council\n\nOpen to startups less than three years old with fewer than 15 employees.\nPrizes:\n• 1st place: $50,000 seed funding + 6 months free office space\n• 2nd place: $20,000 seed funding\n• Audience Choice: $5,000\n\nApplication deadline: February 28. Finalists will be announced March 15 and will pitch on April 5 at the Northgate Convention Center."
+    },
+    {
+     "type": "E-mail",
+     "title": "Finalist notification",
+     "text": "From: Spark Competition Team\nTo: Ji-woo Han, Founder, Medly\nDate: March 15\n\nDear Ms. Han,\n\nCongratulations! Medly has been selected as one of eight finalists. Each finalist will have seven minutes to pitch, followed by three minutes of questions from the judges.\n\nPlease send your presentation slides by March 30. A rehearsal will be held at the venue on April 4 at 2 P.M.\n\nSpark Competition Team"
+    },
+    {
+     "type": "Bài báo",
+     "title": "Health app takes top prize",
+     "text": "NORTHGATE TIMES — April 6\n\nMedly, a two-year-old startup that helps patients manage their medications, won first place at yesterday's Spark Pitch Competition. Founder Ji-woo Han said the prize money would be used to hire two developers.\n\nThe Audience Choice award went to GreenBox, a food packaging company. Medly will move into its new office in May."
+    }
+   ]
+  }
+ }
+]
